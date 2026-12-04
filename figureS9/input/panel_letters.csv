@@ -1,0 +1,17 @@
+panel,setting,letter
+a,Hospital,a
+a,WWTP,b
+a,Community,c
+a,Wet market,d
+b,Hospital,a
+b,WWTP,b
+b,Community,c
+b,Wet market,b
+c,Hospital,a
+c,WWTP,b
+c,Community,c
+c,Wet market,d
+d,Hospital,a
+d,WWTP,b
+d,Community,a
+d,Wet market,b
