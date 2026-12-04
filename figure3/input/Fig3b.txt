@@ -1,0 +1,133 @@
+arg_type	compartment	setting	orf_count
+Multidrug	Chromosome	Hospital	46235
+Multidrug	Chromosome	WWTP	214730
+Multidrug	Chromosome	Community	66631
+Multidrug	Chromosome	Wet market	67681
+Multidrug	Plasmid	Hospital	16790
+Multidrug	Plasmid	WWTP	64087
+Multidrug	Plasmid	Community	23587
+Multidrug	Plasmid	Wet market	18322
+Multidrug	Phage	Hospital	6072
+Multidrug	Phage	WWTP	28536
+Multidrug	Phage	Community	9163
+Multidrug	Phage	Wet market	9486
+MLS	Chromosome	Hospital	17576
+MLS	Chromosome	WWTP	61267
+MLS	Chromosome	Community	19640
+MLS	Chromosome	Wet market	20405
+MLS	Plasmid	Hospital	15876
+MLS	Plasmid	WWTP	49792
+MLS	Plasmid	Community	16232
+MLS	Plasmid	Wet market	18464
+MLS	Phage	Hospital	3462
+MLS	Phage	WWTP	11659
+MLS	Phage	Community	3714
+MLS	Phage	Wet market	4545
+beta_lactam	Chromosome	Hospital	15162
+beta_lactam	Chromosome	WWTP	49842
+beta_lactam	Chromosome	Community	15411
+beta_lactam	Chromosome	Wet market	12855
+beta_lactam	Plasmid	Hospital	15815
+beta_lactam	Plasmid	WWTP	40989
+beta_lactam	Plasmid	Community	12741
+beta_lactam	Plasmid	Wet market	10099
+beta_lactam	Phage	Hospital	1743
+beta_lactam	Phage	WWTP	6156
+beta_lactam	Phage	Community	1982
+beta_lactam	Phage	Wet market	1561
+Aminoglycoside	Chromosome	Hospital	9548
+Aminoglycoside	Chromosome	WWTP	23729
+Aminoglycoside	Chromosome	Community	8465
+Aminoglycoside	Chromosome	Wet market	7054
+Aminoglycoside	Plasmid	Hospital	15472
+Aminoglycoside	Plasmid	WWTP	39932
+Aminoglycoside	Plasmid	Community	13762
+Aminoglycoside	Plasmid	Wet market	12940
+Aminoglycoside	Phage	Hospital	3204
+Aminoglycoside	Phage	WWTP	9105
+Aminoglycoside	Phage	Community	3028
+Aminoglycoside	Phage	Wet market	2599
+Bacitracin	Chromosome	Hospital	15792
+Bacitracin	Chromosome	WWTP	69419
+Bacitracin	Chromosome	Community	19994
+Bacitracin	Chromosome	Wet market	24628
+Bacitracin	Plasmid	Hospital	1656
+Bacitracin	Plasmid	WWTP	6247
+Bacitracin	Plasmid	Community	2258
+Bacitracin	Plasmid	Wet market	1602
+Bacitracin	Phage	Hospital	398
+Bacitracin	Phage	WWTP	1976
+Bacitracin	Phage	Community	631
+Bacitracin	Phage	Wet market	560
+Tetracycline	Chromosome	Hospital	9044
+Tetracycline	Chromosome	WWTP	25725
+Tetracycline	Chromosome	Community	9828
+Tetracycline	Chromosome	Wet market	9548
+Tetracycline	Plasmid	Hospital	11070
+Tetracycline	Plasmid	WWTP	34413
+Tetracycline	Plasmid	Community	12342
+Tetracycline	Plasmid	Wet market	12202
+Tetracycline	Phage	Hospital	3147
+Tetracycline	Phage	WWTP	8495
+Tetracycline	Phage	Community	3106
+Tetracycline	Phage	Wet market	2982
+Polymyxin	Chromosome	Hospital	7871
+Polymyxin	Chromosome	WWTP	35564
+Polymyxin	Chromosome	Community	12783
+Polymyxin	Chromosome	Wet market	9958
+Polymyxin	Plasmid	Hospital	2695
+Polymyxin	Plasmid	WWTP	11256
+Polymyxin	Plasmid	Community	4035
+Polymyxin	Plasmid	Wet market	3133
+Polymyxin	Phage	Hospital	1378
+Polymyxin	Phage	WWTP	6224
+Polymyxin	Phage	Community	2091
+Polymyxin	Phage	Wet market	1766
+Mupirocin	Chromosome	Hospital	3733
+Mupirocin	Chromosome	WWTP	10734
+Mupirocin	Chromosome	Community	4830
+Mupirocin	Chromosome	Wet market	2202
+Mupirocin	Plasmid	Hospital	436
+Mupirocin	Plasmid	WWTP	970
+Mupirocin	Plasmid	Community	569
+Mupirocin	Plasmid	Wet market	242
+Mupirocin	Phage	Hospital	3265
+Mupirocin	Phage	WWTP	9678
+Mupirocin	Phage	Community	4252
+Mupirocin	Phage	Wet market	1914
+Chloramphenicol	Chromosome	Hospital	2152
+Chloramphenicol	Chromosome	WWTP	6155
+Chloramphenicol	Chromosome	Community	2181
+Chloramphenicol	Chromosome	Wet market	1997
+Chloramphenicol	Plasmid	Hospital	3335
+Chloramphenicol	Plasmid	WWTP	8988
+Chloramphenicol	Plasmid	Community	3312
+Chloramphenicol	Plasmid	Wet market	2965
+Chloramphenicol	Phage	Hospital	705
+Chloramphenicol	Phage	WWTP	1775
+Chloramphenicol	Phage	Community	593
+Chloramphenicol	Phage	Wet market	602
+Trimethoprim	Chromosome	Hospital	991
+Trimethoprim	Chromosome	WWTP	3222
+Trimethoprim	Chromosome	Community	1100
+Trimethoprim	Chromosome	Wet market	968
+Trimethoprim	Plasmid	Hospital	2661
+Trimethoprim	Plasmid	WWTP	7458
+Trimethoprim	Plasmid	Community	2431
+Trimethoprim	Plasmid	Wet market	2416
+Trimethoprim	Phage	Hospital	660
+Trimethoprim	Phage	WWTP	2270
+Trimethoprim	Phage	Community	612
+Trimethoprim	Phage	Wet market	628
+Others	Chromosome	Hospital	8852
+Others	Chromosome	WWTP	27118
+Others	Chromosome	Community	9081
+Others	Chromosome	Wet market	8285
+Others	Plasmid	Hospital	11306
+Others	Plasmid	WWTP	27415
+Others	Plasmid	Community	9884
+Others	Plasmid	Wet market	8945
+Others	Phage	Hospital	999
+Others	Phage	WWTP	2837
+Others	Phage	Community	975
+Others	Phage	Wet market	1042

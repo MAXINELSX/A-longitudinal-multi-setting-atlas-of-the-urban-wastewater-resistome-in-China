@@ -1,0 +1,397 @@
+setting	row	species	n_mags	arg_type	positive_mags	mean_type_burden
+Hospital	5	Acinetobacter baumannii	10	Bacitracin	0	0
+Hospital	5	Acinetobacter baumannii	10	MLS	9	0.9
+Hospital	5	Acinetobacter baumannii	10	Multidrug	10	9.3
+Hospital	5	Acinetobacter baumannii	10	Others	9	2
+Hospital	5	Acinetobacter baumannii	10	Polymyxin	0	0
+Hospital	5	Acinetobacter baumannii	10	beta-lactam	9	1.8
+Hospital	11	Enterobacter cloacae_I	1	Bacitracin	0	0
+Hospital	11	Enterobacter cloacae_I	1	MLS	1	2
+Hospital	11	Enterobacter cloacae_I	1	Multidrug	1	11
+Hospital	11	Enterobacter cloacae_I	1	Others	1	1
+Hospital	11	Enterobacter cloacae_I	1	Polymyxin	1	1
+Hospital	11	Enterobacter cloacae_I	1	beta-lactam	1	1
+Hospital	4	Enterobacter cloacae_P	11	Bacitracin	11	1
+Hospital	4	Enterobacter cloacae_P	11	MLS	9	1.63636363636364
+Hospital	4	Enterobacter cloacae_P	11	Multidrug	11	12.1818181818182
+Hospital	4	Enterobacter cloacae_P	11	Others	7	0.818181818181818
+Hospital	4	Enterobacter cloacae_P	11	Polymyxin	10	2.63636363636364
+Hospital	4	Enterobacter cloacae_P	11	beta-lactam	11	2.27272727272727
+Hospital	7	Enterobacter hormaechei_C	3	Bacitracin	3	1
+Hospital	7	Enterobacter hormaechei_C	3	MLS	3	2
+Hospital	7	Enterobacter hormaechei_C	3	Multidrug	3	12.3333333333333
+Hospital	7	Enterobacter hormaechei_C	3	Others	3	1.66666666666667
+Hospital	7	Enterobacter hormaechei_C	3	Polymyxin	3	1.66666666666667
+Hospital	7	Enterobacter hormaechei_C	3	beta-lactam	2	0.666666666666667
+Hospital	12	Enterobacter kobei	1	Bacitracin	1	1
+Hospital	12	Enterobacter kobei	1	MLS	1	2
+Hospital	12	Enterobacter kobei	1	Multidrug	1	14
+Hospital	12	Enterobacter kobei	1	Others	1	3
+Hospital	12	Enterobacter kobei	1	Polymyxin	1	3
+Hospital	12	Enterobacter kobei	1	beta-lactam	1	3
+Hospital	8	Enterobacter roggenkampii	2	Bacitracin	2	1
+Hospital	8	Enterobacter roggenkampii	2	MLS	1	1
+Hospital	8	Enterobacter roggenkampii	2	Multidrug	2	10.5
+Hospital	8	Enterobacter roggenkampii	2	Others	1	1
+Hospital	8	Enterobacter roggenkampii	2	Polymyxin	2	1
+Hospital	8	Enterobacter roggenkampii	2	beta-lactam	2	2
+Hospital	13	Enterobacter vonholyi	1	Bacitracin	1	1
+Hospital	13	Enterobacter vonholyi	1	MLS	1	2
+Hospital	13	Enterobacter vonholyi	1	Multidrug	1	7
+Hospital	13	Enterobacter vonholyi	1	Others	1	2
+Hospital	13	Enterobacter vonholyi	1	Polymyxin	1	3
+Hospital	13	Enterobacter vonholyi	1	beta-lactam	1	1
+Hospital	1	Escherichia coli	250	Bacitracin	244	0.976
+Hospital	1	Escherichia coli	250	MLS	245	2.828
+Hospital	1	Escherichia coli	250	Multidrug	249	16.716
+Hospital	1	Escherichia coli	250	Others	238	1.016
+Hospital	1	Escherichia coli	250	Polymyxin	248	3.748
+Hospital	1	Escherichia coli	250	beta-lactam	239	1.344
+Hospital	6	Klebsiella michiganensis	5	Bacitracin	4	0.8
+Hospital	6	Klebsiella michiganensis	5	MLS	5	2
+Hospital	6	Klebsiella michiganensis	5	Multidrug	5	14.2
+Hospital	6	Klebsiella michiganensis	5	Others	5	3.8
+Hospital	6	Klebsiella michiganensis	5	Polymyxin	5	3
+Hospital	6	Klebsiella michiganensis	5	beta-lactam	4	1.8
+Hospital	3	Klebsiella ornithinolytica	15	Bacitracin	13	0.866666666666667
+Hospital	3	Klebsiella ornithinolytica	15	MLS	12	1.6
+Hospital	3	Klebsiella ornithinolytica	15	Multidrug	15	12.5333333333333
+Hospital	3	Klebsiella ornithinolytica	15	Others	15	3.26666666666667
+Hospital	3	Klebsiella ornithinolytica	15	Polymyxin	15	3.66666666666667
+Hospital	3	Klebsiella ornithinolytica	15	beta-lactam	15	2.06666666666667
+Hospital	2	Klebsiella pneumoniae	146	Bacitracin	143	0.979452054794521
+Hospital	2	Klebsiella pneumoniae	146	MLS	135	1.82191780821918
+Hospital	2	Klebsiella pneumoniae	146	Multidrug	146	13.1643835616438
+Hospital	2	Klebsiella pneumoniae	146	Others	146	2.83561643835616
+Hospital	2	Klebsiella pneumoniae	146	Polymyxin	144	3.52054794520548
+Hospital	2	Klebsiella pneumoniae	146	beta-lactam	138	1.74657534246575
+Hospital	14	Klebsiella terrigena	1	Bacitracin	1	1
+Hospital	14	Klebsiella terrigena	1	MLS	1	2
+Hospital	14	Klebsiella terrigena	1	Multidrug	1	14
+Hospital	14	Klebsiella terrigena	1	Others	1	4
+Hospital	14	Klebsiella terrigena	1	Polymyxin	1	4
+Hospital	14	Klebsiella terrigena	1	beta-lactam	1	2
+Hospital	9	Klebsiella variicola	2	Bacitracin	2	1
+Hospital	9	Klebsiella variicola	2	MLS	2	2
+Hospital	9	Klebsiella variicola	2	Multidrug	2	12.5
+Hospital	9	Klebsiella variicola	2	Others	2	3
+Hospital	9	Klebsiella variicola	2	Polymyxin	2	4
+Hospital	9	Klebsiella variicola	2	beta-lactam	2	1.5
+Hospital	10	Pseudomonas aeruginosa	2	Bacitracin	1	0.5
+Hospital	10	Pseudomonas aeruginosa	2	MLS	0	0
+Hospital	10	Pseudomonas aeruginosa	2	Multidrug	2	21.5
+Hospital	10	Pseudomonas aeruginosa	2	Others	2	3.5
+Hospital	10	Pseudomonas aeruginosa	2	Polymyxin	2	1
+Hospital	10	Pseudomonas aeruginosa	2	beta-lactam	2	1.5
+WWTP	4	Acinetobacter baumannii	31	Bacitracin	0	0
+WWTP	4	Acinetobacter baumannii	31	MLS	27	0.935483870967742
+WWTP	4	Acinetobacter baumannii	31	Multidrug	31	8.70967741935484
+WWTP	4	Acinetobacter baumannii	31	Others	20	1.2258064516129
+WWTP	4	Acinetobacter baumannii	31	Polymyxin	0	0
+WWTP	4	Acinetobacter baumannii	31	beta-lactam	28	1.87096774193548
+WWTP	7	Enterobacter cloacae	4	Bacitracin	4	1
+WWTP	7	Enterobacter cloacae	4	MLS	4	2
+WWTP	7	Enterobacter cloacae	4	Multidrug	4	11.75
+WWTP	7	Enterobacter cloacae	4	Others	4	1.5
+WWTP	7	Enterobacter cloacae	4	Polymyxin	3	2.25
+WWTP	7	Enterobacter cloacae	4	beta-lactam	4	1.75
+WWTP	8	Enterobacter cloacae_I	2	Bacitracin	2	1
+WWTP	8	Enterobacter cloacae_I	2	MLS	2	2
+WWTP	8	Enterobacter cloacae_I	2	Multidrug	2	9.5
+WWTP	8	Enterobacter cloacae_I	2	Others	2	1.5
+WWTP	8	Enterobacter cloacae_I	2	Polymyxin	2	2
+WWTP	8	Enterobacter cloacae_I	2	beta-lactam	2	1
+WWTP	3	Enterobacter cloacae_P	139	Bacitracin	130	0.935251798561151
+WWTP	3	Enterobacter cloacae_P	139	MLS	129	1.84172661870504
+WWTP	3	Enterobacter cloacae_P	139	Multidrug	137	11.9424460431655
+WWTP	3	Enterobacter cloacae_P	139	Others	111	1.10071942446043
+WWTP	3	Enterobacter cloacae_P	139	Polymyxin	134	2.32374100719424
+WWTP	3	Enterobacter cloacae_P	139	beta-lactam	133	2
+WWTP	10	Enterobacter ludwigii	1	Bacitracin	1	1
+WWTP	10	Enterobacter ludwigii	1	MLS	1	2
+WWTP	10	Enterobacter ludwigii	1	Multidrug	1	18
+WWTP	10	Enterobacter ludwigii	1	Others	1	4
+WWTP	10	Enterobacter ludwigii	1	Polymyxin	1	3
+WWTP	10	Enterobacter ludwigii	1	beta-lactam	1	3
+WWTP	11	Enterobacter mori	1	Bacitracin	1	1
+WWTP	11	Enterobacter mori	1	MLS	1	1
+WWTP	11	Enterobacter mori	1	Multidrug	1	7
+WWTP	11	Enterobacter mori	1	Others	1	1
+WWTP	11	Enterobacter mori	1	Polymyxin	1	2
+WWTP	11	Enterobacter mori	1	beta-lactam	1	1
+WWTP	5	Enterobacter roggenkampii	15	Bacitracin	15	1
+WWTP	5	Enterobacter roggenkampii	15	MLS	14	1.8
+WWTP	5	Enterobacter roggenkampii	15	Multidrug	15	11.4
+WWTP	5	Enterobacter roggenkampii	15	Others	13	1.26666666666667
+WWTP	5	Enterobacter roggenkampii	15	Polymyxin	15	2.06666666666667
+WWTP	5	Enterobacter roggenkampii	15	beta-lactam	14	1.73333333333333
+WWTP	1	Escherichia coli	880	Bacitracin	865	0.982954545454545
+WWTP	1	Escherichia coli	880	MLS	868	2.8625
+WWTP	1	Escherichia coli	880	Multidrug	878	17.3931818181818
+WWTP	1	Escherichia coli	880	Others	815	0.965909090909091
+WWTP	1	Escherichia coli	880	Polymyxin	876	3.8875
+WWTP	1	Escherichia coli	880	beta-lactam	860	1.23409090909091
+WWTP	12	Klebsiella electrica	1	Bacitracin	1	1
+WWTP	12	Klebsiella electrica	1	MLS	1	2
+WWTP	12	Klebsiella electrica	1	Multidrug	1	17
+WWTP	12	Klebsiella electrica	1	Others	1	3
+WWTP	12	Klebsiella electrica	1	Polymyxin	1	5
+WWTP	12	Klebsiella electrica	1	beta-lactam	1	1
+WWTP	13	Klebsiella huaxiensis	1	Bacitracin	1	1
+WWTP	13	Klebsiella huaxiensis	1	MLS	1	2
+WWTP	13	Klebsiella huaxiensis	1	Multidrug	1	11
+WWTP	13	Klebsiella huaxiensis	1	Others	1	3
+WWTP	13	Klebsiella huaxiensis	1	Polymyxin	1	4
+WWTP	13	Klebsiella huaxiensis	1	beta-lactam	1	1
+WWTP	6	Klebsiella ornithinolytica	14	Bacitracin	14	1
+WWTP	6	Klebsiella ornithinolytica	14	MLS	14	1.92857142857143
+WWTP	6	Klebsiella ornithinolytica	14	Multidrug	14	16
+WWTP	6	Klebsiella ornithinolytica	14	Others	14	3.14285714285714
+WWTP	6	Klebsiella ornithinolytica	14	Polymyxin	14	4.07142857142857
+WWTP	6	Klebsiella ornithinolytica	14	beta-lactam	13	2.71428571428571
+WWTP	2	Klebsiella pneumoniae	343	Bacitracin	341	0.994169096209913
+WWTP	2	Klebsiella pneumoniae	343	MLS	329	1.83673469387755
+WWTP	2	Klebsiella pneumoniae	343	Multidrug	342	12.2769679300292
+WWTP	2	Klebsiella pneumoniae	343	Others	340	2.45772594752187
+WWTP	2	Klebsiella pneumoniae	343	Polymyxin	330	2.99416909620991
+WWTP	2	Klebsiella pneumoniae	343	beta-lactam	305	1.69679300291545
+WWTP	9	Klebsiella quasipneumoniae	2	Bacitracin	2	1
+WWTP	9	Klebsiella quasipneumoniae	2	MLS	1	1
+WWTP	9	Klebsiella quasipneumoniae	2	Multidrug	2	9.5
+WWTP	9	Klebsiella quasipneumoniae	2	Others	2	2
+WWTP	9	Klebsiella quasipneumoniae	2	Polymyxin	1	2
+WWTP	9	Klebsiella quasipneumoniae	2	beta-lactam	2	1
+WWTP	14	Pseudomonas aeruginosa	1	Bacitracin	1	1
+WWTP	14	Pseudomonas aeruginosa	1	MLS	0	0
+WWTP	14	Pseudomonas aeruginosa	1	Multidrug	1	25
+WWTP	14	Pseudomonas aeruginosa	1	Others	1	2
+WWTP	14	Pseudomonas aeruginosa	1	Polymyxin	1	1
+WWTP	14	Pseudomonas aeruginosa	1	beta-lactam	1	1
+WWTP	15	Stenotrophomonas maltophilia	1	Bacitracin	0	0
+WWTP	15	Stenotrophomonas maltophilia	1	MLS	0	0
+WWTP	15	Stenotrophomonas maltophilia	1	Multidrug	1	6
+WWTP	15	Stenotrophomonas maltophilia	1	Others	1	1
+WWTP	15	Stenotrophomonas maltophilia	1	Polymyxin	0	0
+WWTP	15	Stenotrophomonas maltophilia	1	beta-lactam	1	1
+Community	4	Acinetobacter baumannii	12	Bacitracin	0	0
+Community	4	Acinetobacter baumannii	12	MLS	10	0.916666666666667
+Community	4	Acinetobacter baumannii	12	Multidrug	12	9.08333333333333
+Community	4	Acinetobacter baumannii	12	Others	8	1.25
+Community	4	Acinetobacter baumannii	12	Polymyxin	0	0
+Community	4	Acinetobacter baumannii	12	beta-lactam	12	1.91666666666667
+Community	11	Enterobacter asburiae_B	1	Bacitracin	1	1
+Community	11	Enterobacter asburiae_B	1	MLS	1	2
+Community	11	Enterobacter asburiae_B	1	Multidrug	1	9
+Community	11	Enterobacter asburiae_B	1	Others	1	2
+Community	11	Enterobacter asburiae_B	1	Polymyxin	1	2
+Community	11	Enterobacter asburiae_B	1	beta-lactam	1	1
+Community	10	Enterobacter cloacae	2	Bacitracin	2	1
+Community	10	Enterobacter cloacae	2	MLS	2	2
+Community	10	Enterobacter cloacae	2	Multidrug	2	11.5
+Community	10	Enterobacter cloacae	2	Others	2	1
+Community	10	Enterobacter cloacae	2	Polymyxin	2	4.5
+Community	10	Enterobacter cloacae	2	beta-lactam	2	2.5
+Community	12	Enterobacter cloacae_I	1	Bacitracin	1	1
+Community	12	Enterobacter cloacae_I	1	MLS	1	2
+Community	12	Enterobacter cloacae_I	1	Multidrug	1	14
+Community	12	Enterobacter cloacae_I	1	Others	1	2
+Community	12	Enterobacter cloacae_I	1	Polymyxin	1	1
+Community	12	Enterobacter cloacae_I	1	beta-lactam	1	2
+Community	13	Enterobacter cloacae_M	1	Bacitracin	1	1
+Community	13	Enterobacter cloacae_M	1	MLS	1	2
+Community	13	Enterobacter cloacae_M	1	Multidrug	1	9
+Community	13	Enterobacter cloacae_M	1	Others	1	2
+Community	13	Enterobacter cloacae_M	1	Polymyxin	1	1
+Community	13	Enterobacter cloacae_M	1	beta-lactam	0	0
+Community	3	Enterobacter cloacae_P	22	Bacitracin	22	1
+Community	3	Enterobacter cloacae_P	22	MLS	22	2
+Community	3	Enterobacter cloacae_P	22	Multidrug	22	12.6818181818182
+Community	3	Enterobacter cloacae_P	22	Others	17	1.40909090909091
+Community	3	Enterobacter cloacae_P	22	Polymyxin	22	2.63636363636364
+Community	3	Enterobacter cloacae_P	22	beta-lactam	22	2.5
+Community	6	Enterobacter hormaechei_C	5	Bacitracin	3	0.6
+Community	6	Enterobacter hormaechei_C	5	MLS	5	2
+Community	6	Enterobacter hormaechei_C	5	Multidrug	5	13.8
+Community	6	Enterobacter hormaechei_C	5	Others	5	1.8
+Community	6	Enterobacter hormaechei_C	5	Polymyxin	5	3
+Community	6	Enterobacter hormaechei_C	5	beta-lactam	5	2
+Community	14	Enterobacter intestinihominis	1	Bacitracin	0	0
+Community	14	Enterobacter intestinihominis	1	MLS	1	1
+Community	14	Enterobacter intestinihominis	1	Multidrug	1	8
+Community	14	Enterobacter intestinihominis	1	Others	1	1
+Community	14	Enterobacter intestinihominis	1	Polymyxin	1	1
+Community	14	Enterobacter intestinihominis	1	beta-lactam	1	3
+Community	15	Enterobacter kobei	1	Bacitracin	1	1
+Community	15	Enterobacter kobei	1	MLS	1	2
+Community	15	Enterobacter kobei	1	Multidrug	1	11
+Community	15	Enterobacter kobei	1	Others	1	2
+Community	15	Enterobacter kobei	1	Polymyxin	1	2
+Community	15	Enterobacter kobei	1	beta-lactam	1	4
+Community	7	Enterobacter ludwigii	5	Bacitracin	5	1
+Community	7	Enterobacter ludwigii	5	MLS	5	2
+Community	7	Enterobacter ludwigii	5	Multidrug	5	10.4
+Community	7	Enterobacter ludwigii	5	Others	5	1.6
+Community	7	Enterobacter ludwigii	5	Polymyxin	5	2.2
+Community	7	Enterobacter ludwigii	5	beta-lactam	4	1.6
+Community	5	Enterobacter roggenkampii	8	Bacitracin	7	0.875
+Community	5	Enterobacter roggenkampii	8	MLS	8	1.875
+Community	5	Enterobacter roggenkampii	8	Multidrug	8	10.375
+Community	5	Enterobacter roggenkampii	8	Others	6	1.375
+Community	5	Enterobacter roggenkampii	8	Polymyxin	7	1.625
+Community	5	Enterobacter roggenkampii	8	beta-lactam	8	2
+Community	1	Escherichia coli	304	Bacitracin	296	0.973684210526316
+Community	1	Escherichia coli	304	MLS	301	2.82565789473684
+Community	1	Escherichia coli	304	Multidrug	303	16.8486842105263
+Community	1	Escherichia coli	304	Others	284	0.976973684210526
+Community	1	Escherichia coli	304	Polymyxin	303	3.75657894736842
+Community	1	Escherichia coli	304	beta-lactam	297	1.23026315789474
+Community	16	Klebsiella aerogenes	1	Bacitracin	1	1
+Community	16	Klebsiella aerogenes	1	MLS	1	2
+Community	16	Klebsiella aerogenes	1	Multidrug	1	11
+Community	16	Klebsiella aerogenes	1	Others	1	2
+Community	16	Klebsiella aerogenes	1	Polymyxin	1	4
+Community	16	Klebsiella aerogenes	1	beta-lactam	0	0
+Community	17	Klebsiella michiganensis	1	Bacitracin	1	1
+Community	17	Klebsiella michiganensis	1	MLS	1	2
+Community	17	Klebsiella michiganensis	1	Multidrug	1	14
+Community	17	Klebsiella michiganensis	1	Others	1	3
+Community	17	Klebsiella michiganensis	1	Polymyxin	1	3
+Community	17	Klebsiella michiganensis	1	beta-lactam	1	1
+Community	9	Klebsiella ornithinolytica	4	Bacitracin	4	1
+Community	9	Klebsiella ornithinolytica	4	MLS	3	1.5
+Community	9	Klebsiella ornithinolytica	4	Multidrug	4	13.25
+Community	9	Klebsiella ornithinolytica	4	Others	4	3.5
+Community	9	Klebsiella ornithinolytica	4	Polymyxin	4	4
+Community	9	Klebsiella ornithinolytica	4	beta-lactam	4	2.5
+Community	2	Klebsiella pneumoniae	214	Bacitracin	210	0.981308411214953
+Community	2	Klebsiella pneumoniae	214	MLS	198	1.81775700934579
+Community	2	Klebsiella pneumoniae	214	Multidrug	214	12.6915887850467
+Community	2	Klebsiella pneumoniae	214	Others	212	2.64018691588785
+Community	2	Klebsiella pneumoniae	214	Polymyxin	210	3.35981308411215
+Community	2	Klebsiella pneumoniae	214	beta-lactam	190	1.63551401869159
+Community	8	Klebsiella quasipneumoniae	5	Bacitracin	5	1
+Community	8	Klebsiella quasipneumoniae	5	MLS	5	2
+Community	8	Klebsiella quasipneumoniae	5	Multidrug	5	11.6
+Community	8	Klebsiella quasipneumoniae	5	Others	5	2.4
+Community	8	Klebsiella quasipneumoniae	5	Polymyxin	5	3.6
+Community	8	Klebsiella quasipneumoniae	5	beta-lactam	5	1.8
+Community	18	Klebsiella terrigena	1	Bacitracin	1	1
+Community	18	Klebsiella terrigena	1	MLS	0	0
+Community	18	Klebsiella terrigena	1	Multidrug	1	8
+Community	18	Klebsiella terrigena	1	Others	1	3
+Community	18	Klebsiella terrigena	1	Polymyxin	1	3
+Community	18	Klebsiella terrigena	1	beta-lactam	0	0
+Community	19	Klebsiella variicola	1	Bacitracin	1	1
+Community	19	Klebsiella variicola	1	MLS	1	2
+Community	19	Klebsiella variicola	1	Multidrug	1	12
+Community	19	Klebsiella variicola	1	Others	1	4
+Community	19	Klebsiella variicola	1	Polymyxin	1	1
+Community	19	Klebsiella variicola	1	beta-lactam	1	1
+Community	20	Pseudomonas aeruginosa	1	Bacitracin	1	1
+Community	20	Pseudomonas aeruginosa	1	MLS	0	0
+Community	20	Pseudomonas aeruginosa	1	Multidrug	1	29
+Community	20	Pseudomonas aeruginosa	1	Others	1	4
+Community	20	Pseudomonas aeruginosa	1	Polymyxin	1	1
+Community	20	Pseudomonas aeruginosa	1	beta-lactam	1	2
+Community	21	Salmonella enterica	1	Bacitracin	1	1
+Community	21	Salmonella enterica	1	MLS	1	2
+Community	21	Salmonella enterica	1	Multidrug	1	19
+Community	21	Salmonella enterica	1	Others	1	2
+Community	21	Salmonella enterica	1	Polymyxin	1	5
+Community	21	Salmonella enterica	1	beta-lactam	1	1
+Community	22	Stenotrophomonas maltophilia	1	Bacitracin	0	0
+Community	22	Stenotrophomonas maltophilia	1	MLS	0	0
+Community	22	Stenotrophomonas maltophilia	1	Multidrug	1	5
+Community	22	Stenotrophomonas maltophilia	1	Others	1	2
+Community	22	Stenotrophomonas maltophilia	1	Polymyxin	0	0
+Community	22	Stenotrophomonas maltophilia	1	beta-lactam	1	1
+Wet market	3	Acinetobacter baumannii	15	Bacitracin	0	0
+Wet market	3	Acinetobacter baumannii	15	MLS	12	0.8
+Wet market	3	Acinetobacter baumannii	15	Multidrug	15	8.26666666666667
+Wet market	3	Acinetobacter baumannii	15	Others	12	1.2
+Wet market	3	Acinetobacter baumannii	15	Polymyxin	0	0
+Wet market	3	Acinetobacter baumannii	15	beta-lactam	15	1.8
+Wet market	12	Enterobacter bugandensis	1	Bacitracin	0	0
+Wet market	12	Enterobacter bugandensis	1	MLS	1	2
+Wet market	12	Enterobacter bugandensis	1	Multidrug	1	13
+Wet market	12	Enterobacter bugandensis	1	Others	1	1
+Wet market	12	Enterobacter bugandensis	1	Polymyxin	1	2
+Wet market	12	Enterobacter bugandensis	1	beta-lactam	1	1
+Wet market	13	Enterobacter cloacae	1	Bacitracin	1	1
+Wet market	13	Enterobacter cloacae	1	MLS	1	2
+Wet market	13	Enterobacter cloacae	1	Multidrug	1	11
+Wet market	13	Enterobacter cloacae	1	Others	1	2
+Wet market	13	Enterobacter cloacae	1	Polymyxin	1	4
+Wet market	13	Enterobacter cloacae	1	beta-lactam	1	3
+Wet market	9	Enterobacter cloacae_P	2	Bacitracin	2	1
+Wet market	9	Enterobacter cloacae_P	2	MLS	2	2
+Wet market	9	Enterobacter cloacae_P	2	Multidrug	2	12
+Wet market	9	Enterobacter cloacae_P	2	Others	1	0.5
+Wet market	9	Enterobacter cloacae_P	2	Polymyxin	2	2.5
+Wet market	9	Enterobacter cloacae_P	2	beta-lactam	2	2
+Wet market	14	Enterobacter intestinihominis	1	Bacitracin	1	1
+Wet market	14	Enterobacter intestinihominis	1	MLS	1	2
+Wet market	14	Enterobacter intestinihominis	1	Multidrug	1	14
+Wet market	14	Enterobacter intestinihominis	1	Others	1	2
+Wet market	14	Enterobacter intestinihominis	1	Polymyxin	1	2
+Wet market	14	Enterobacter intestinihominis	1	beta-lactam	1	2
+Wet market	7	Enterobacter kobei	3	Bacitracin	3	1
+Wet market	7	Enterobacter kobei	3	MLS	3	2
+Wet market	7	Enterobacter kobei	3	Multidrug	3	13
+Wet market	7	Enterobacter kobei	3	Others	3	1.33333333333333
+Wet market	7	Enterobacter kobei	3	Polymyxin	3	3
+Wet market	7	Enterobacter kobei	3	beta-lactam	3	3
+Wet market	5	Enterobacter ludwigii	6	Bacitracin	5	0.833333333333333
+Wet market	5	Enterobacter ludwigii	6	MLS	5	1.66666666666667
+Wet market	5	Enterobacter ludwigii	6	Multidrug	6	10.8333333333333
+Wet market	5	Enterobacter ludwigii	6	Others	6	1.83333333333333
+Wet market	5	Enterobacter ludwigii	6	Polymyxin	6	3.33333333333333
+Wet market	5	Enterobacter ludwigii	6	beta-lactam	5	2.66666666666667
+Wet market	6	Enterobacter roggenkampii	6	Bacitracin	6	1
+Wet market	6	Enterobacter roggenkampii	6	MLS	6	1.83333333333333
+Wet market	6	Enterobacter roggenkampii	6	Multidrug	6	10.3333333333333
+Wet market	6	Enterobacter roggenkampii	6	Others	5	1.16666666666667
+Wet market	6	Enterobacter roggenkampii	6	Polymyxin	6	2.33333333333333
+Wet market	6	Enterobacter roggenkampii	6	beta-lactam	5	1.16666666666667
+Wet market	1	Escherichia coli	240	Bacitracin	232	0.966666666666667
+Wet market	1	Escherichia coli	240	MLS	237	2.84583333333333
+Wet market	1	Escherichia coli	240	Multidrug	240	17.3875
+Wet market	1	Escherichia coli	240	Others	227	1.01666666666667
+Wet market	1	Escherichia coli	240	Polymyxin	237	3.87916666666667
+Wet market	1	Escherichia coli	240	beta-lactam	229	1.2125
+Wet market	8	Klebsiella aerogenes	3	Bacitracin	3	1
+Wet market	8	Klebsiella aerogenes	3	MLS	3	2
+Wet market	8	Klebsiella aerogenes	3	Multidrug	3	10.6666666666667
+Wet market	8	Klebsiella aerogenes	3	Others	3	3.33333333333333
+Wet market	8	Klebsiella aerogenes	3	Polymyxin	3	4
+Wet market	8	Klebsiella aerogenes	3	beta-lactam	2	0.666666666666667
+Wet market	4	Klebsiella ornithinolytica	8	Bacitracin	8	1
+Wet market	4	Klebsiella ornithinolytica	8	MLS	8	2
+Wet market	4	Klebsiella ornithinolytica	8	Multidrug	8	15.5
+Wet market	4	Klebsiella ornithinolytica	8	Others	8	4.125
+Wet market	4	Klebsiella ornithinolytica	8	Polymyxin	8	4.125
+Wet market	4	Klebsiella ornithinolytica	8	beta-lactam	7	4.125
+Wet market	2	Klebsiella pneumoniae	94	Bacitracin	91	0.968085106382979
+Wet market	2	Klebsiella pneumoniae	94	MLS	85	1.69148936170213
+Wet market	2	Klebsiella pneumoniae	94	Multidrug	94	12.0212765957447
+Wet market	2	Klebsiella pneumoniae	94	Others	93	2.63829787234043
+Wet market	2	Klebsiella pneumoniae	94	Polymyxin	89	3.24468085106383
+Wet market	2	Klebsiella pneumoniae	94	beta-lactam	82	1.47872340425532
+Wet market	10	Klebsiella quasipneumoniae	2	Bacitracin	2	1
+Wet market	10	Klebsiella quasipneumoniae	2	MLS	2	2
+Wet market	10	Klebsiella quasipneumoniae	2	Multidrug	2	9.5
+Wet market	10	Klebsiella quasipneumoniae	2	Others	2	1
+Wet market	10	Klebsiella quasipneumoniae	2	Polymyxin	2	1.5
+Wet market	10	Klebsiella quasipneumoniae	2	beta-lactam	2	2
+Wet market	11	Klebsiella variicola	2	Bacitracin	2	1
+Wet market	11	Klebsiella variicola	2	MLS	2	2
+Wet market	11	Klebsiella variicola	2	Multidrug	2	17
+Wet market	11	Klebsiella variicola	2	Others	2	2.5
+Wet market	11	Klebsiella variicola	2	Polymyxin	2	5
+Wet market	11	Klebsiella variicola	2	beta-lactam	2	3
+Wet market	15	Pseudomonas aeruginosa	1	Bacitracin	1	1
+Wet market	15	Pseudomonas aeruginosa	1	MLS	0	0
+Wet market	15	Pseudomonas aeruginosa	1	Multidrug	1	29
+Wet market	15	Pseudomonas aeruginosa	1	Others	1	4
+Wet market	15	Pseudomonas aeruginosa	1	Polymyxin	1	1
+Wet market	15	Pseudomonas aeruginosa	1	beta-lactam	1	2
