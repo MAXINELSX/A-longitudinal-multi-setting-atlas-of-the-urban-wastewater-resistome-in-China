@@ -1,0 +1,12 @@
+metric	value
+clinical_genomes	342
+wastewater_MAGs	356
+ANI_min_percent	99.5
+mixed_ANI_clusters	17
+clinical_cluster_members	221
+wastewater_cluster_members	25
+candidate_pairs	155
+assessed_pairs	155
+direct_remap_pairs	155
+partial_inStrain_pairs	155
+mean_shared_ARGs_per_pair	24.741935483870968

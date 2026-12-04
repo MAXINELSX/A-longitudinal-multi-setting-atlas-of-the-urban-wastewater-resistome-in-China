@@ -1,0 +1,26 @@
+setting	clinical_id	specimen	site	same_city	ANI_min	fixed_SNP_Mbp	callable_fraction	direct_remap	inStrain_partial	clinical_ARG_count	wastewater_ARG_count	shared_ARG_count	shared_ARG_label	clinical_only_ARG_label
+Community	C_CQ_07	Sputum	HFA1	No	99.7	22.9	0.5	1	1	27	18	18		
+Community	C_BJ_43	Oropharyngeal swab	NJ11	No	99.6	33.9	0.8	1	1	27	27	25		
+Community	C_HF_06	Sputum	NJ07	No	99.7	36.8	0.9	1	1	27	25	25		
+Community	C_BJ_30	Oropharyngeal swab	NJ11	No	99.5	43.3	0.8	1	1	27	28	25		
+Community	C_ZB_10		NJ11	No	99.6	48.3	0.8	1	1	27	26	26		
+Community	C_HF_06	Sputum	NJ11	No	99.8	50	0.9	1	1	27	26	26		
+Community	C_HF_30		HFA2	Yes	99.5	60.2	0.8	1	1	29	25	25		QnrS1
+Community	C_BJ_12	Oropharyngeal swab	NJ06	No	99.5	61.5	0.7	1	1	28	24	23		
+Community	C_BJ_36	Oropharyngeal swab	NJ11	No	99.4	115.9	0.8	1	1	28	26	25		
+Community	C_SZ_01		NJ10	No	99.5	127.1	0.8	1	1	39	26	25		CTX-M-15, OXA-1, QnrB1
+Community	C_HF_25		GY07	No	99.6	146.7	0.6	1	1	27	22	22		
+Community	C_HF_14		HR04	No	99.5	245.2	0.9	1	1	27	27	26		
+Community	C_HF_12		ZB12	No	99.6	338.7	0.9	1	1	32	26	25		QnrB4
+Community	C_HF_17		GY07	No	99.6	472.2	0.9	1	1	34	26	25		CTX-M-14, QnrS1
+Hospital	C_BJ_32	Oropharyngeal swab	ZB11	No	99.8	7.9	0.9	1	1	27	26	26		
+Hospital	C_HR_03		GY09	No	99.5	53.6	0.8	1	1	38	24	21	FosA3	rmtB, KPC-2, QnrS1
+Hospital	C_HF_30		ZB11	No	99.6	60.3	0.8	1	1	29	26	26		QnrS1
+Hospital	C_BJ_14	Oropharyngeal swab	HFA6	No	99.5	105.7	0.8	1	1	28	27	25		
+Hospital	C_HF_30		ZB11	No	99.5	107.2	0.8	1	1	29	26	26		QnrS1
+Hospital	C_BJ_01	Oropharyngeal swab	XA19	No	99.5	164.5	0.9	1	1	38	25	25		CTX-M-15, OXA-1
+Hospital	C_SZ_04		XA13	No	99.5	264.4	0.8	1	1	43	26	24		CTX-M-55, QnrB4
+Hospital	C_BJ_15	Oropharyngeal swab	ZB11	No	99.6	755.2	0.8	1	1	27	25	25		
+Wet market	C_HF_10	Sputum	HFA3	Yes	99.9	24.4	0.9	1	1	25	24	24		
+Wet market	C_HF_26		HFA4	Yes	99.5	59.3	0.8	1	1	27	27	26		
+Wet market	C_ZB_09	Sputum	NJ14	No	99.5	180.3	0.8	1	1	27	26	24		

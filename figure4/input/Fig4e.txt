@@ -1,0 +1,19 @@
+section	item	group	value
+evidence	KPC-2	Clinical	1
+evidence	KPC-2	Wastewater	1
+evidence	KPC-2	Shared	0
+evidence	KPC-2	MAG host	0
+evidence	OXA-48	Clinical	1
+evidence	OXA-48	Wastewater	1
+evidence	OXA-48	Shared	0
+evidence	OXA-48	MAG host	0
+context	Chromosome		5754
+context	Plasmid		5927
+context	Phage		305
+taxonomy	Klebsiella pneumoniae		198
+taxonomy	Pseudomonas aeruginosa		322
+taxonomy	Enterobacter hormaechei		338
+taxonomy	Klebsiella quasipneumoniae		591
+taxonomy	Aeromonas spp.		1096
+taxonomy	Acinetobacter baumannii		1305
+taxonomy	Other identified taxa		3070

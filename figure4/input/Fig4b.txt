@@ -1,0 +1,699 @@
+display_order	tip_id	source	wastewater_setting	ani_cluster
+1	CLN000342	Clinical		Cluster 1
+2	CLN000001	Clinical		Cluster 1
+3	CLN000341	Clinical		Cluster 1
+4	CLN000340	Clinical		Cluster 1
+5	CLN000339	Clinical		Cluster 1
+6	CLN000338	Clinical		Cluster 1
+7	CLN000337	Clinical		Cluster 1
+8	CLN000336	Clinical		Cluster 1
+9	CLN000335	Clinical		Cluster 1
+10	CLN000334	Clinical		Cluster 1
+11	CLN000333	Clinical		Cluster 1
+12	CLN000332	Clinical		Cluster 1
+13	CLN000331	Clinical		Cluster 1
+14	CLN000330	Clinical		Cluster 1
+15	CLN000329	Clinical		Cluster 1
+16	CLN000328	Clinical		Cluster 1
+17	CLN000327	Clinical		Cluster 1
+18	CLN000326	Clinical		Cluster 1
+19	CLN000325	Clinical		Cluster 1
+20	CLN000324	Clinical		Cluster 1
+21	CLN000323	Clinical		Cluster 1
+22	CLN000322	Clinical		Cluster 1
+23	CLN000321	Clinical		Cluster 1
+24	CLN000320	Clinical		Cluster 1
+25	CLN000319	Clinical		Cluster 1
+26	CLN000318	Clinical		Cluster 1
+27	CLN000317	Clinical		Cluster 1
+28	CLN000316	Clinical		Cluster 1
+29	CLN000315	Clinical		Cluster 1
+30	CLN000314	Clinical		Cluster 1
+31	CLN000313	Clinical		Cluster 1
+32	CLN000312	Clinical		Cluster 1
+33	CLN000311	Clinical		Cluster 1
+34	CLN000310	Clinical		Cluster 1
+35	CLN000309	Clinical		Cluster 1
+36	CLN000308	Clinical		Cluster 1
+37	CLN000307	Clinical		Cluster 1
+38	CLN000306	Clinical		Cluster 1
+39	CLN000305	Clinical		Cluster 1
+40	CLN000304	Clinical		Cluster 1
+41	CLN000303	Clinical		Cluster 1
+42	CLN000302	Clinical		Cluster 1
+43	CLN000301	Clinical		Cluster 1
+44	CLN000300	Clinical		Cluster 1
+45	CLN000299	Clinical		Cluster 1
+46	CLN000298	Clinical		Cluster 1
+47	CLN000297	Clinical		Cluster 1
+48	CLN000296	Clinical		Cluster 1
+49	CLN000295	Clinical		Cluster 1
+50	CLN000294	Clinical		Cluster 1
+51	CLN000293	Clinical		Cluster 1
+52	CLN000292	Clinical		Cluster 1
+53	CLN000291	Clinical		Cluster 1
+54	CLN000290	Clinical		Cluster 1
+55	CLN000289	Clinical		Cluster 1
+56	CLN000288	Clinical		Cluster 1
+57	CLN000287	Clinical		Cluster 1
+58	CLN000286	Clinical		Cluster 1
+59	CLN000285	Clinical		Cluster 1
+60	CLN000284	Clinical		Cluster 1
+61	CLN000283	Clinical		Cluster 1
+62	CLN000282	Clinical		Cluster 1
+63	CLN000281	Clinical		Cluster 1
+64	CLN000280	Clinical		Cluster 1
+65	CLN000279	Clinical		Cluster 1
+66	WWM000546	Wastewater	Hospital	Cluster 1
+67	CLN000278	Clinical		Cluster 1
+68	CLN000277	Clinical		Cluster 1
+69	CLN000276	Clinical		Cluster 1
+70	CLN000275	Clinical		Cluster 1
+71	CLN000274	Clinical		Cluster 1
+72	CLN000273	Clinical		Cluster 1
+73	CLN000272	Clinical		Cluster 1
+74	CLN000271	Clinical		Cluster 1
+75	CLN000270	Clinical		Cluster 1
+76	CLN000269	Clinical		Cluster 1
+77	CLN000268	Clinical		Cluster 1
+78	CLN000267	Clinical		Cluster 1
+79	CLN000266	Clinical		Cluster 1
+80	CLN000265	Clinical		
+81	CLN000264	Clinical		
+82	CLN000263	Clinical		
+83	CLN000262	Clinical		
+84	CLN000261	Clinical		
+85	WWM000316	Wastewater	Community	
+86	WWM000319	Wastewater	Community	
+87	WWM000647	Wastewater	Community	
+88	WWM000606	Wastewater	Wet market	
+89	WWM000274	Wastewater	Wet market	
+90	WWM000712	Wastewater	Hospital	
+91	CLN000260	Clinical		
+92	CLN000259	Clinical		
+93	CLN000258	Clinical		
+94	CLN000257	Clinical		
+95	CLN000256	Clinical		
+96	CLN000255	Clinical		
+97	CLN000254	Clinical		
+98	CLN000253	Clinical		
+99	CLN000252	Clinical		
+100	CLN000251	Clinical		
+101	CLN000250	Clinical		
+102	WWM000253	Wastewater	Community	
+103	WWM000562	Wastewater	WWTP	
+104	WWM000172	Wastewater	WWTP	
+105	WWM000076	Wastewater	Community	
+106	WWM000141	Wastewater	Community	
+107	WWM000108	Wastewater	WWTP	
+108	WWM000195	Wastewater	Wet market	
+109	WWM000062	Wastewater	Hospital	
+110	WWM000624	Wastewater	WWTP	
+111	WWM000310	Wastewater	WWTP	
+112	WWM000801	Wastewater	WWTP	
+113	WWM000538	Wastewater	Community	
+114	WWM000550	Wastewater	Wet market	
+115	WWM000244	Wastewater	Community	
+116	WWM000638	Wastewater	Community	
+117	WWM000256	Wastewater	Community	Cluster 12
+118	WWM000323	Wastewater	Community	
+119	WWM000114	Wastewater	WWTP	
+120	WWM000799	Wastewater	Community	
+121	WWM000473	Wastewater	Hospital	
+122	WWM000096	Wastewater	Hospital	
+123	WWM000750	Wastewater	Community	
+124	WWM000271	Wastewater	Wet market	
+125	WWM000248	Wastewater	Community	Cluster 7
+126	WWM000235	Wastewater	Community	Cluster 7
+127	WWM000306	Wastewater	Community	
+128	WWM000612	Wastewater	Community	
+129	WWM000565	Wastewater	WWTP	
+130	WWM000657	Wastewater	Hospital	
+131	WWM000343	Wastewater	Hospital	
+132	WWM000440	Wastewater	WWTP	
+133	WWM000166	Wastewater	Hospital	
+134	WWM000345	Wastewater	Hospital	Cluster 17
+135	WWM000107	Wastewater	WWTP	
+136	WWM000661	Wastewater	Wet market	
+137	WWM000653	Wastewater	WWTP	
+138	WWM000272	Wastewater	Wet market	
+139	WWM000097	Wastewater	Hospital	
+140	WWM000787	Wastewater	Hospital	
+141	WWM000628	Wastewater	Community	
+142	WWM000685	Wastewater	Wet market	
+143	WWM000354	Wastewater	WWTP	
+144	WWM000704	Wastewater	Community	
+145	WWM000597	Wastewater	Hospital	
+146	WWM000479	Wastewater	Community	
+147	WWM000369	Wastewater	Hospital	
+148	WWM000382	Wastewater	Community	
+149	WWM000209	Wastewater	WWTP	
+150	WWM000225	Wastewater	WWTP	
+151	WWM000721	Wastewater	Community	
+152	WWM000683	Wastewater	Community	
+153	WWM000465	Wastewater	Hospital	
+154	WWM000459	Wastewater	Community	
+155	WWM000621	Wastewater	WWTP	
+156	WWM000300	Wastewater	Community	
+157	WWM000152	Wastewater	Community	
+158	WWM000693	Wastewater	Hospital	Cluster 5
+159	WWM000466	Wastewater	Hospital	
+160	WWM000449	Wastewater	WWTP	
+161	WWM000706	Wastewater	Wet market	
+162	WWM000462	Wastewater	Community	
+163	WWM000433	Wastewater	WWTP	
+164	WWM000240	Wastewater	Community	
+165	WWM000804	Wastewater	Community	
+166	WWM000627	Wastewater	Community	
+167	WWM000746	Wastewater	Hospital	
+168	WWM000475	Wastewater	Hospital	Cluster 5
+169	WWM000243	Wastewater	Community	
+170	WWM000756	Wastewater	Community	
+171	WWM000262	Wastewater	Hospital	
+172	WWM000593	Wastewater	Hospital	
+173	WWM000228	Wastewater	WWTP	
+174	WWM000001	Wastewater	WWTP	
+175	CLN000249	Clinical		
+176	CLN000248	Clinical		
+177	CLN000245	Clinical		
+178	CLN000244	Clinical		
+179	CLN000247	Clinical		
+180	WWM000381	Wastewater	Community	
+181	CLN000246	Clinical		
+182	WWM000383	Wastewater	Community	
+183	WWM000082	Wastewater	Community	
+184	CLN000243	Clinical		
+185	CLN000242	Clinical		
+186	CLN000240	Clinical		
+187	CLN000241	Clinical		
+188	WWM000634	Wastewater	Community	
+189	WWM000350	Wastewater	WWTP	
+190	WWM000139	Wastewater	Community	
+191	WWM000170	Wastewater	Hospital	
+192	WWM000707	Wastewater	Hospital	
+193	WWM000124	Wastewater	WWTP	
+194	WWM000641	Wastewater	WWTP	
+195	WWM000572	Wastewater	WWTP	
+196	WWM000439	Wastewater	WWTP	
+197	WWM000254	Wastewater	Community	Cluster 2
+198	WWM000393	Wastewater	WWTP	
+199	WWM000237	Wastewater	Community	
+200	CLN000239	Clinical		
+201	CLN000238	Clinical		Cluster 2
+202	CLN000237	Clinical		Cluster 2
+203	CLN000236	Clinical		Cluster 2
+204	CLN000235	Clinical		Cluster 2
+205	CLN000234	Clinical		Cluster 2
+206	CLN000233	Clinical		Cluster 2
+207	CLN000232	Clinical		Cluster 2
+208	CLN000231	Clinical		Cluster 2
+209	CLN000230	Clinical		Cluster 2
+210	CLN000229	Clinical		Cluster 2
+211	CLN000228	Clinical		Cluster 2
+212	CLN000227	Clinical		Cluster 2
+213	CLN000226	Clinical		Cluster 2
+214	CLN000225	Clinical		Cluster 2
+215	CLN000224	Clinical		Cluster 2
+216	WWM000222	Wastewater	WWTP	
+217	WWM000754	Wastewater	WWTP	
+218	CLN000223	Clinical		Cluster 2
+219	CLN000222	Clinical		Cluster 2
+220	CLN000219	Clinical		Cluster 2
+221	CLN000221	Clinical		Cluster 2
+222	CLN000220	Clinical		Cluster 2
+223	CLN000218	Clinical		Cluster 2
+224	CLN000217	Clinical		Cluster 2
+225	CLN000216	Clinical		Cluster 2
+226	CLN000215	Clinical		Cluster 2
+227	CLN000214	Clinical		Cluster 2
+228	CLN000213	Clinical		Cluster 2
+229	CLN000212	Clinical		Cluster 2
+230	CLN000211	Clinical		Cluster 2
+231	CLN000210	Clinical		Cluster 2
+232	CLN000209	Clinical		Cluster 2
+233	CLN000208	Clinical		Cluster 2
+234	CLN000207	Clinical		Cluster 2
+235	CLN000206	Clinical		Cluster 2
+236	CLN000205	Clinical		Cluster 2
+237	CLN000204	Clinical		Cluster 2
+238	CLN000203	Clinical		Cluster 2
+239	CLN000202	Clinical		Cluster 2
+240	CLN000201	Clinical		Cluster 2
+241	CLN000200	Clinical		Cluster 2
+242	CLN000199	Clinical		Cluster 2
+243	CLN000198	Clinical		Cluster 2
+244	CLN000197	Clinical		Cluster 2
+245	CLN000196	Clinical		Cluster 2
+246	WWM000471	Wastewater	WWTP	
+247	CLN000195	Clinical		
+248	CLN000194	Clinical		
+249	CLN000193	Clinical		
+250	WWM000128	Wastewater	WWTP	
+251	WWM000482	Wastewater	WWTP	
+252	WWM000461	Wastewater	Community	
+253	WWM000040	Wastewater	Community	
+254	WWM000613	Wastewater	Community	
+255	WWM000600	Wastewater	Hospital	
+256	WWM000426	Wastewater	Wet market	
+257	WWM000755	Wastewater	Community	
+258	WWM000749	Wastewater	Community	
+259	CLN000192	Clinical		
+260	CLN000191	Clinical		
+261	CLN000190	Clinical		
+262	CLN000189	Clinical		
+263	CLN000188	Clinical		
+264	CLN000187	Clinical		Cluster 14
+265	CLN000186	Clinical		
+266	CLN000185	Clinical		
+267	CLN000184	Clinical		
+268	CLN000183	Clinical		
+269	CLN000182	Clinical		Cluster 5
+270	WWM000245	Wastewater	Community	
+271	CLN000181	Clinical		
+272	WWM000234	Wastewater	Community	Cluster 8
+273	WWM000792	Wastewater	Community	Cluster 8
+274	WWM000736	Wastewater	Wet market	
+275	CLN000180	Clinical		Cluster 8
+276	CLN000174	Clinical		Cluster 8
+277	CLN000173	Clinical		Cluster 8
+278	CLN000179	Clinical		Cluster 8
+279	CLN000178	Clinical		Cluster 8
+280	CLN000177	Clinical		Cluster 8
+281	CLN000176	Clinical		Cluster 8
+282	CLN000175	Clinical		Cluster 8
+283	WWM000314	Wastewater	Community	
+284	CLN000172	Clinical		
+285	WWM000125	Wastewater	WWTP	
+286	CLN000171	Clinical		
+287	CLN000170	Clinical		
+288	CLN000169	Clinical		
+289	WWM000282	Wastewater	Wet market	
+290	WWM000144	Wastewater	Community	
+291	WWM000610	Wastewater	WWTP	
+292	WWM000121	Wastewater	WWTP	
+293	CLN000168	Clinical		Cluster 10
+294	CLN000167	Clinical		
+295	CLN000166	Clinical		Cluster 13
+296	CLN000165	Clinical		
+297	CLN000164	Clinical		
+298	CLN000163	Clinical		Cluster 7
+299	CLN000162	Clinical		
+300	CLN000161	Clinical		Cluster 5
+301	CLN000160	Clinical		Cluster 14
+302	CLN000159	Clinical		Cluster 11
+303	CLN000158	Clinical		
+304	CLN000157	Clinical		Cluster 7
+305	CLN000156	Clinical		Cluster 17
+306	CLN000155	Clinical		
+307	CLN000154	Clinical		
+308	WWM000703	Wastewater	Hospital	
+309	CLN000153	Clinical		
+310	CLN000152	Clinical		Cluster 5
+311	WWM000137	Wastewater	WWTP	
+312	WWM000367	Wastewater	Hospital	
+313	WWM000158	Wastewater	Wet market	
+314	CLN000151	Clinical		Cluster 3
+315	CLN000150	Clinical		Cluster 3
+316	CLN000149	Clinical		Cluster 3
+317	CLN000148	Clinical		Cluster 3
+318	CLN000147	Clinical		
+319	CLN000146	Clinical		Cluster 5
+320	CLN000145	Clinical		
+321	CLN000144	Clinical		
+322	WWM000529	Wastewater	Wet market	
+323	WWM000548	Wastewater	Hospital	
+324	CLN000143	Clinical		Cluster 4
+325	CLN000142	Clinical		Cluster 15
+326	CLN000141	Clinical		Cluster 15
+327	CLN000140	Clinical		Cluster 15
+328	CLN000139	Clinical		
+329	CLN000138	Clinical		
+330	CLN000137	Clinical		Cluster 11
+331	CLN000136	Clinical		
+332	CLN000135	Clinical		
+333	CLN000134	Clinical		Cluster 7
+334	CLN000133	Clinical		Cluster 7
+335	CLN000132	Clinical		Cluster 4
+336	CLN000131	Clinical		Cluster 14
+337	CLN000130	Clinical		Cluster 5
+338	CLN000129	Clinical		
+339	CLN000128	Clinical		
+340	CLN000127	Clinical		Cluster 9
+341	CLN000126	Clinical		Cluster 14
+342	CLN000125	Clinical		Cluster 9
+343	CLN000124	Clinical		
+344	CLN000123	Clinical		Cluster 4
+345	CLN000122	Clinical		
+346	CLN000121	Clinical		
+347	CLN000120	Clinical		
+348	CLN000119	Clinical		Cluster 4
+349	CLN000118	Clinical		
+350	CLN000117	Clinical		Cluster 10
+351	CLN000116	Clinical		Cluster 11
+352	CLN000115	Clinical		Cluster 11
+353	CLN000114	Clinical		
+354	CLN000113	Clinical		Cluster 9
+355	CLN000112	Clinical		
+356	CLN000111	Clinical		
+357	CLN000110	Clinical		Cluster 4
+358	CLN000109	Clinical		Cluster 9
+359	CLN000108	Clinical		Cluster 10
+360	CLN000107	Clinical		Cluster 5
+361	CLN000106	Clinical		
+362	CLN000105	Clinical		Cluster 11
+363	CLN000104	Clinical		Cluster 4
+364	CLN000103	Clinical		
+365	CLN000102	Clinical		
+366	CLN000101	Clinical		
+367	CLN000100	Clinical		
+368	CLN000099	Clinical		Cluster 9
+369	CLN000098	Clinical		Cluster 4
+370	CLN000097	Clinical		
+371	CLN000096	Clinical		
+372	CLN000095	Clinical		Cluster 4
+373	CLN000094	Clinical		Cluster 7
+374	CLN000093	Clinical		
+375	CLN000092	Clinical		Cluster 5
+376	CLN000091	Clinical		Cluster 5
+377	CLN000090	Clinical		
+378	CLN000089	Clinical		
+379	CLN000088	Clinical		Cluster 14
+380	CLN000087	Clinical		Cluster 7
+381	CLN000086	Clinical		Cluster 4
+382	CLN000085	Clinical		
+383	CLN000084	Clinical		Cluster 10
+384	CLN000083	Clinical		Cluster 9
+385	WWM000435	Wastewater	WWTP	
+386	WWM000122	Wastewater	WWTP	
+387	WWM000441	Wastewater	WWTP	
+388	WWM000697	Wastewater	Community	
+389	WWM000143	Wastewater	Community	
+390	WWM000215	Wastewater	Hospital	
+391	WWM000113	Wastewater	WWTP	
+392	WWM000762	Wastewater	Hospital	Cluster 9
+393	WWM000437	Wastewater	WWTP	
+394	WWM000559	Wastewater	WWTP	
+395	WWM000436	Wastewater	WWTP	
+396	WWM000464	Wastewater	Hospital	
+397	WWM000686	Wastewater	WWTP	
+398	WWM000405	Wastewater	WWTP	
+399	WWM000554	Wastewater	WWTP	
+400	WWM000324	Wastewater	Community	
+401	WWM000547	Wastewater	Hospital	
+402	WWM000261	Wastewater	Wet market	
+403	WWM000287	Wastewater	Community	
+404	WWM000071	Wastewater	Community	
+405	WWM000247	Wastewater	Wet market	
+406	WWM000698	Wastewater	Wet market	
+407	WWM000636	Wastewater	Community	
+408	WWM000726	Wastewater	Hospital	
+409	WWM000740	Wastewater	Community	
+410	WWM000481	Wastewater	Community	
+411	WWM000582	Wastewater	Community	
+412	WWM000019	Wastewater	Community	
+413	WWM000448	Wastewater	WWTP	
+414	WWM000334	Wastewater	Hospital	
+415	WWM000149	Wastewater	Community	
+416	WWM000167	Wastewater	Hospital	
+417	WWM000646	Wastewater	Community	
+418	WWM000596	Wastewater	Hospital	Cluster 16
+419	WWM000070	Wastewater	Community	
+420	WWM000700	Wastewater	Community	
+421	WWM000151	Wastewater	Community	
+422	WWM000654	Wastewater	WWTP	
+423	WWM000342	Wastewater	Hospital	
+424	WWM000772	Wastewater	Hospital	
+425	WWM000307	Wastewater	Community	
+426	WWM000168	Wastewater	Hospital	
+427	WWM000715	Wastewater	WWTP	
+428	WWM000616	Wastewater	WWTP	
+429	WWM000576	Wastewater	Community	
+430	WWM000146	Wastewater	Community	
+431	WWM000649	Wastewater	WWTP	
+432	WWM000682	Wastewater	Community	
+433	WWM000376	Wastewater	Hospital	
+434	WWM000733	Wastewater	Community	
+435	WWM000217	Wastewater	WWTP	
+436	WWM000803	Wastewater	Wet market	
+437	WWM000386	Wastewater	Community	
+438	WWM000371	Wastewater	Hospital	
+439	WWM000273	Wastewater	Wet market	
+440	WWM000252	Wastewater	Community	
+441	WWM000681	Wastewater	Community	
+442	WWM000644	Wastewater	Community	
+443	WWM000325	Wastewater	Community	
+444	WWM000695	Wastewater	Hospital	
+445	WWM000199	Wastewater	WWTP	
+446	WWM000798	Wastewater	Hospital	
+447	WWM000153	Wastewater	Community	Cluster 5
+448	WWM000266	Wastewater	Wet market	Cluster 3
+449	WWM000280	Wastewater	Wet market	
+450	WWM000640	Wastewater	WWTP	
+451	WWM000694	Wastewater	Hospital	
+452	WWM000807	Wastewater	Community	
+453	WWM000093	Wastewater	Hospital	
+454	WWM000422	Wastewater	Community	
+455	WWM000317	Wastewater	Community	
+456	WWM000236	Wastewater	Community	Cluster 6
+457	WWM000705	Wastewater	WWTP	
+458	WWM000377	Wastewater	Hospital	
+459	WWM000264	Wastewater	Hospital	
+460	WWM000239	Wastewater	Community	
+461	WWM000238	Wastewater	Community	
+462	WWM000770	Wastewater	Community	
+463	WWM000075	Wastewater	Community	
+464	WWM000515	Wastewater	Community	
+465	CLN000082	Clinical		
+466	WWM000761	Wastewater	Hospital	
+467	WWM000553	Wastewater	Hospital	
+468	WWM000094	Wastewater	Hospital	
+469	WWM000688	Wastewater	Hospital	
+470	WWM000374	Wastewater	Hospital	Cluster 6
+471	CLN000069	Clinical		Cluster 6
+472	CLN000068	Clinical		Cluster 6
+473	CLN000067	Clinical		Cluster 6
+474	CLN000066	Clinical		Cluster 6
+475	CLN000065	Clinical		Cluster 6
+476	CLN000064	Clinical		Cluster 6
+477	CLN000063	Clinical		Cluster 6
+478	CLN000062	Clinical		Cluster 6
+479	CLN000061	Clinical		Cluster 6
+480	CLN000060	Clinical		Cluster 6
+481	CLN000081	Clinical		
+482	WWM000249	Wastewater	Community	
+483	CLN000078	Clinical		Cluster 3
+484	CLN000080	Clinical		
+485	CLN000079	Clinical		
+486	WWM000133	Wastewater	WWTP	
+487	WWM000032	Wastewater	Hospital	
+488	CLN000077	Clinical		Cluster 3
+489	CLN000070	Clinical		Cluster 3
+490	CLN000076	Clinical		
+491	WWM000584	Wastewater	Wet market	Cluster 3
+492	CLN000074	Clinical		Cluster 3
+493	WWM000734	Wastewater	Community	
+494	CLN000075	Clinical		Cluster 3
+495	CLN000073	Clinical		Cluster 3
+496	CLN000072	Clinical		Cluster 3
+497	CLN000071	Clinical		Cluster 3
+498	WWM000763	Wastewater	Community	Cluster 4
+499	WWM000454	Wastewater	WWTP	
+500	WWM000055	Wastewater	WWTP	
+501	WWM000227	Wastewater	WWTP	
+502	WWM000783	Wastewater	Community	
+503	WWM000586	Wastewater	Wet market	
+504	WWM000106	Wastewater	WWTP	
+505	WWM000589	Wastewater	Wet market	
+506	WWM000730	Wastewater	Hospital	
+507	WWM000111	Wastewater	WWTP	
+508	WWM000447	Wastewater	WWTP	
+509	WWM000563	Wastewater	WWTP	
+510	WWM000758	Wastewater	Wet market	
+511	WWM000301	Wastewater	Community	
+512	WWM000642	Wastewater	WWTP	
+513	WWM000598	Wastewater	Hospital	
+514	WWM000059	Wastewater	Hospital	
+515	WWM000276	Wastewater	Wet market	
+516	WWM000231	Wastewater	WWTP	
+517	WWM000748	Wastewater	Community	
+518	WWM000680	Wastewater	Community	
+519	WWM000786	Wastewater	Hospital	
+520	WWM000784	Wastewater	Community	
+521	WWM000518	Wastewater	WWTP	
+522	WWM000450	Wastewater	WWTP	
+523	CLN000002	Clinical		
+524	WWM000320	Wastewater	Community	
+525	WWM000224	Wastewater	WWTP	
+526	WWM000027	Wastewater	Hospital	
+527	WWM000132	Wastewater	WWTP	
+528	WWM000078	Wastewater	Community	
+529	CLN000059	Clinical		
+530	CLN000058	Clinical		Cluster 5
+531	CLN000057	Clinical		
+532	CLN000056	Clinical		
+533	CLN000055	Clinical		
+534	CLN000054	Clinical		
+535	CLN000053	Clinical		
+536	WWM000341	Wastewater	Hospital	
+537	WWM000250	Wastewater	Community	
+538	CLN000052	Clinical		Cluster 5
+539	CLN000050	Clinical		
+540	WWM000368	Wastewater	Hospital	
+541	CLN000051	Clinical		
+542	WWM000255	Wastewater	Community	
+543	CLN000049	Clinical		Cluster 4
+544	CLN000048	Clinical		Cluster 4
+545	WWM000242	Wastewater	Community	
+546	CLN000047	Clinical		
+547	CLN000046	Clinical		
+548	WWM000241	Wastewater	Community	
+549	CLN000045	Clinical		
+550	CLN000044	Clinical		
+551	CLN000043	Clinical		
+552	CLN000042	Clinical		Cluster 4
+553	CLN000041	Clinical		Cluster 11
+554	CLN000040	Clinical		
+555	CLN000039	Clinical		
+556	CLN000038	Clinical		
+557	CLN000037	Clinical		Cluster 10
+558	WWM000336	Wastewater	Hospital	
+559	CLN000036	Clinical		
+560	WWM000304	Wastewater	WWTP	
+561	WWM000656	Wastewater	Hospital	
+562	CLN000035	Clinical		
+563	CLN000014	Clinical		
+564	CLN000013	Clinical		Cluster 10
+565	CLN000012	Clinical		
+566	CLN000011	Clinical		
+567	CLN000010	Clinical		
+568	CLN000009	Clinical		
+569	CLN000008	Clinical		Cluster 9
+570	CLN000007	Clinical		Cluster 10
+571	CLN000006	Clinical		Cluster 11
+572	CLN000005	Clinical		
+573	CLN000004	Clinical		
+574	CLN000003	Clinical		
+575	CLN000034	Clinical		
+576	WWM000212	Wastewater	Community	
+577	CLN000033	Clinical		Cluster 13
+578	CLN000032	Clinical		Cluster 13
+579	CLN000031	Clinical		
+580	CLN000028	Clinical		Cluster 13
+581	CLN000027	Clinical		Cluster 13
+582	CLN000029	Clinical		
+583	CLN000030	Clinical		
+584	WWM000771	Wastewater	Community	Cluster 15
+585	WWM000313	Wastewater	Community	
+586	WWM000213	Wastewater	Community	
+587	WWM000101	Wastewater	Hospital	
+588	WWM000476	Wastewater	Hospital	Cluster 13
+589	WWM000103	Wastewater	WWTP	
+590	CLN000015	Clinical		
+591	WWM000279	Wastewater	Wet market	
+592	WWM000528	Wastewater	Wet market	
+593	CLN000016	Clinical		Cluster 16
+594	CLN000021	Clinical		
+595	WWM000115	Wastewater	WWTP	
+596	WWM000384	Wastewater	Community	
+597	WWM000257	Wastewater	Community	Cluster 12
+598	CLN000020	Clinical		Cluster 12
+599	CLN000018	Clinical		Cluster 12
+600	CLN000017	Clinical		Cluster 12
+601	CLN000019	Clinical		Cluster 12
+602	WWM000724	Wastewater	Wet market	
+603	WWM000155	Wastewater	Wet market	
+604	CLN000026	Clinical		
+605	CLN000025	Clinical		
+606	CLN000024	Clinical		Cluster 7
+607	WWM000595	Wastewater	Hospital	
+608	CLN000022	Clinical		
+609	WWM000265	Wastewater	Wet market	
+610	WWM000791	Wastewater	Community	
+611	WWM000643	Wastewater	Community	
+612	WWM000469	Wastewater	WWTP	
+613	WWM000322	Wastewater	Community	
+614	WWM000626	Wastewater	Community	
+615	WWM000140	Wastewater	Community	
+616	WWM000684	Wastewater	Community	
+617	WWM000409	Wastewater	WWTP	
+618	WWM000372	Wastewater	Hospital	
+619	WWM000318	Wastewater	Community	
+620	WWM000105	Wastewater	WWTP	
+621	WWM000041	Wastewater	Community	
+622	WWM000567	Wastewater	WWTP	
+623	WWM000002	Wastewater	WWTP	
+624	WWM000737	Wastewater	Wet market	
+625	WWM000210	Wastewater	WWTP	
+626	WWM000328	Wastewater	WWTP	
+627	WWM000536	Wastewater	WWTP	
+628	WWM000425	Wastewater	Wet market	
+629	WWM000379	Wastewater	Community	
+630	WWM000060	Wastewater	Hospital	
+631	WWM000648	Wastewater	WWTP	
+632	WWM000095	Wastewater	Hospital	
+633	WWM000569	Wastewater	WWTP	
+634	WWM000160	Wastewater	Wet market	Cluster 9
+635	WWM000581	Wastewater	Community	
+636	WWM000120	Wastewater	WWTP	
+637	WWM000180	Wastewater	WWTP	
+638	WWM000177	Wastewater	WWTP	
+639	WWM000590	Wastewater	Wet market	
+640	WWM000174	Wastewater	WWTP	
+641	WWM000340	Wastewater	Hospital	
+642	WWM000802	Wastewater	Wet market	
+643	WWM000432	Wastewater	Community	
+644	WWM000387	Wastewater	Community	
+645	WWM000375	Wastewater	Hospital	
+646	WWM000620	Wastewater	WWTP	
+647	WWM000790	Wastewater	Community	
+648	WWM000286	Wastewater	Community	
+649	WWM000294	Wastewater	Community	
+650	WWM000102	Wastewater	Wet market	
+651	WWM000539	Wastewater	Community	
+652	WWM000150	Wastewater	Community	
+653	WWM000085	Wastewater	Hospital	
+654	WWM000679	Wastewater	WWTP	
+655	WWM000339	Wastewater	Hospital	
+656	WWM000080	Wastewater	Community	
+657	WWM000710	Wastewater	Community	
+658	WWM000587	Wastewater	Wet market	
+659	WWM000226	Wastewater	WWTP	
+660	WWM000742	Wastewater	Hospital	
+661	WWM000664	Wastewater	Community	
+662	CLN000023	Clinical		Cluster 4
+663	WWM000544	Wastewater	Hospital	
+664	WWM000625	Wastewater	WWTP	
+665	WWM000541	Wastewater	Community	
+666	WWM000298	Wastewater	Hospital	
+667	WWM000780	Wastewater	WWTP	
+668	WWM000400	Wastewater	WWTP	
+669	WWM000429	Wastewater	Community	
+670	WWM000147	Wastewater	Community	
+671	WWM000131	Wastewater	WWTP	
+672	WWM000214	Wastewater	Community	
+673	WWM000344	Wastewater	Hospital	
+674	WWM000793	Wastewater	Wet market	
+675	WWM000417	Wastewater	Community	
+676	WWM000619	Wastewater	WWTP	
+677	WWM000161	Wastewater	Wet market	
+678	WWM000090	Wastewater	Hospital	
+679	WWM000251	Wastewater	Community	
+680	WWM000438	Wastewater	WWTP	
+681	WWM000079	Wastewater	Community	Cluster 10
+682	WWM000782	Wastewater	Community	
+683	WWM000309	Wastewater	Wet market	
+684	WWM000363	Wastewater	Wet market	
+685	WWM000614	Wastewater	Hospital	
+686	WWM000171	Wastewater	Hospital	
+687	WWM000577	Wastewater	Community	Cluster 11
+688	WWM000297	Wastewater	Hospital	
+689	WWM000463	Wastewater	Community	
+690	WWM000747	Wastewater	Hospital	
+691	WWM000263	Wastewater	Hospital	
+692	WWM000713	Wastewater	Community	
+693	WWM000637	Wastewater	Community	
+694	WWM000480	Wastewater	Community	
+695	WWM000729	Wastewater	Community	Cluster 14
+696	WWM000031	Wastewater	Hospital	
+697	WWM000722	Wastewater	Community	
+698	WWM000246	Wastewater	Community	

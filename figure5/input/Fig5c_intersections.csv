@@ -1,0 +1,32 @@
+Settings,ARG_class,Subtypes
+Hospital,Beta-lactam,6
+Community,Fosfomycin,1
+Community,Beta-lactam,1
+Wet Market,Chloramphenicol,1
+Hospital + WWTP,Quinolone,1
+Hospital + WWTP,Trimethoprim,2
+Hospital + Community,Beta-lactam,1
+Hospital + Wet Market,Aminoglycoside,2
+WWTP + Community,Quinolone,1
+WWTP + Community,Trimethoprim,1
+Community + Wet Market,MLS,1
+Hospital + WWTP + Community,Aminoglycoside,2
+Hospital + WWTP + Community,MLS,1
+Hospital + WWTP + Community,Quinolone,1
+Hospital + WWTP + Community,Beta-lactam,3
+WWTP + Community + Wet Market,MLS,2
+WWTP + Community + Wet Market,Quinolone,1
+WWTP + Community + Wet Market,Streptothricin,1
+Hospital + WWTP + Community + Wet Market,Aminoglycoside,28
+Hospital + WWTP + Community + Wet Market,Bleomycin,1
+Hospital + WWTP + Community + Wet Market,Chloramphenicol,6
+Hospital + WWTP + Community + Wet Market,Florfenicol,1
+Hospital + WWTP + Community + Wet Market,MLS,8
+Hospital + WWTP + Community + Wet Market,Multidrug,1
+Hospital + WWTP + Community + Wet Market,Polymyxin,2
+Hospital + WWTP + Community + Wet Market,Quinolone,4
+Hospital + WWTP + Community + Wet Market,Rifamycin,2
+Hospital + WWTP + Community + Wet Market,Sulfonamide,1
+Hospital + WWTP + Community + Wet Market,Tetracycline,4
+Hospital + WWTP + Community + Wet Market,Trimethoprim,7
+Hospital + WWTP + Community + Wet Market,Beta-lactam,8
