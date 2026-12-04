@@ -1,0 +1,29 @@
+arg_type_raw	ARG_type	plot_order	color	show_in_legend
+multidrug	Multidrug	1	#FF9DA7	1
+macrolide-lincosamide-streptogramin	MLS	2	#7F7F7F	0
+beta_lactam	beta_lactam	3	#7F7F7F	0
+bacitracin	Bacitracin	4	#7F7F7F	0
+aminoglycoside	Aminoglycoside	5	#4E79A7	1
+tetracycline	Tetracycline	6	#F28E2B	1
+polymyxin	Polymyxin	7	#86BCB6	1
+mupirocin	Mupirocin	8	#7F7F7F	0
+chloramphenicol	Chloramphenicol	9	#B07AA1	1
+trimethoprim	Trimethoprim	10	#59A14F	1
+other_peptide_antibiotics	Other peptide antibiotics	11	#7F7F7F	0
+sulfonamide	Sulfonamide	12	#8CD17D	1
+florfenicol	Florfenicol	13	#D37295	1
+quinolone	Quinolone	14	#76B7B2	1
+rifamycin	Rifamycin	15	#9C755F	1
+fosfomycin	Fosfomycin	16	#499894	1
+vancomycin	Vancomycin	17	#7F7F7F	0
+streptothricin	Streptothricin	18	#BAB0AC	1
+pleuromutilin_tiamulin	Pleuromutilin/Tiamulin	19	#7F7F7F	0
+bleomycin	Bleomycin	20	#79706E	1
+novobiocin	Novobiocin	21	#7F7F7F	0
+defensin	Defensin	22	#7F7F7F	0
+antibacterial_fatty_acid	Antibacterial fatty acid	23	#7F7F7F	0
+fusidic_acid	Fusidic acid	24	#7F7F7F	0
+bicyclomycin	Bicyclomycin	25	#7F7F7F	0
+tunicamycin	Tunicamycin	26	#7F7F7F	0
+tetracenomycin_C	Tetracenomycin C	27	#7F7F7F	0
+edeine	Edeine	28	#7F7F7F	0

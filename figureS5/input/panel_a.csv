@@ -1,0 +1,45 @@
+﻿ARG_group,setting,city,outlier_rate,evidence
+Fosfomycin,Hospital,HF,0.341463414634146,High
+Fosfomycin,WWTP,GZ,0.327272727272727,High
+Fosfomycin,Community,HF,0.261904761904762,High
+Fosfomycin,Wet market,HF,0.375,High
+Aminoglycoside,Hospital,SZ,0.395348837209302,High
+Aminoglycoside,WWTP,XM,0.284671532846715,High
+Aminoglycoside,Community,SZ,0.463414634146341,High
+Aminoglycoside,Wet market,SZ,0.465116279069767,High
+Fluoroquinolone,Hospital,XM,0.27906976744186,High
+Fluoroquinolone,WWTP,SZ,0.353982300884956,High
+Fluoroquinolone,Community,SZ,0.439024390243902,High
+Fluoroquinolone,Wet market,HF,0.325,High
+tet(X),Hospital,SZ,0.348837209302326,High
+tet(X),WWTP,XM,0.204379562043796,High
+tet(X),Community,SZ,0.48780487804878,High
+tet(X),Wet market,SZ,0.488372093023256,High
+Oxazolidinone,Hospital,GY,0.351851851851852,High
+Oxazolidinone,WWTP,HF,0.330769230769231,High
+Oxazolidinone,Community,GY,0.333333333333333,High
+Oxazolidinone,Wet market,GY,0.442307692307692,High
+Vancomycin,Hospital,GY,0.388888888888889,High
+Vancomycin,WWTP,HR,0.154761904761905,Low
+Vancomycin,Community,BJ,0.368421052631579,High
+Vancomycin,Wet market,HF,0.225,High
+Colistin,Hospital,SZ,0.558139534883721,High
+Colistin,WWTP,SZ,0.47787610619469,High
+Colistin,Community,SZ,0.51219512195122,High
+Colistin,Wet market,XM,0.418604651162791,High
+Other beta-lactam,Hospital,SZ,0.372093023255814,High
+Other beta-lactam,WWTP,XM,0.394160583941606,High
+Other beta-lactam,Community,SZ,0.51219512195122,High
+Other beta-lactam,Wet market,GZ,0.333333333333333,Low
+AmpC beta-lactam,Hospital,CQ,0.27027027027027,High
+AmpC beta-lactam,WWTP,GZ,0.327272727272727,High
+AmpC beta-lactam,Community,BJ,0.263157894736842,High
+AmpC beta-lactam,Wet market,HF,0.4,High
+ESBL-related beta-lactam,Hospital,SZ,0.465116279069767,High
+ESBL-related beta-lactam,WWTP,XM,0.299270072992701,High
+ESBL-related beta-lactam,Community,SZ,0.536585365853659,High
+ESBL-related beta-lactam,Wet market,HF,0.425,High
+Carbapenemase,Hospital,SZ,0.348837209302326,High
+Carbapenemase,WWTP,HR,0.404761904761905,High
+Carbapenemase,Community,BJ,0.552631578947368,High
+Carbapenemase,Wet market,XM,0.255813953488372,High

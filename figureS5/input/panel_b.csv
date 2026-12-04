@@ -1,0 +1,49 @@
+﻿ARG_group,city,n_settings,max_outlier_rate
+Fosfomycin,HF,3,0.375
+Fosfomycin,CQ,1,0.243243243243243
+Fosfomycin,GZ,1,0.327272727272727
+Aminoglycoside,GY,1,0.288461538461538
+Aminoglycoside,HF,1,0.176923076923077
+Aminoglycoside,SZ,3,0.465116279069767
+Aminoglycoside,XA,1,0.232142857142857
+Aminoglycoside,XM,1,0.284671532846715
+Fluoroquinolone,HF,1,0.325
+Fluoroquinolone,GZ,1,0.254545454545455
+Fluoroquinolone,SZ,3,0.439024390243902
+Fluoroquinolone,XM,4,0.284671532846715
+tet(X),HR,1,0.454545454545455
+tet(X),GZ,1,0.571428571428571
+tet(X),SZ,3,0.488372093023256
+tet(X),XM,3,0.418604651162791
+Oxazolidinone,GY,3,0.442307692307692
+Oxazolidinone,HF,2,0.330769230769231
+Oxazolidinone,GZ,1,0.666666666666667
+Oxazolidinone,SZ,1,0.372093023255814
+Oxazolidinone,XA,1,0.267857142857143
+Vancomycin,GY,1,0.388888888888889
+Vancomycin,BJ,1,0.368421052631579
+Vancomycin,HF,1,0.225
+Vancomycin,NJ,1,0.212765957446809
+Vancomycin,XA,1,0.181818181818182
+Colistin,GZ,2,0.6
+Colistin,SZ,3,0.558139534883721
+Colistin,XM,3,0.418604651162791
+Other beta-lactam,GZ,1,0.272727272727273
+Other beta-lactam,SZ,3,0.51219512195122
+Other beta-lactam,XM,3,0.394160583941606
+AmpC beta-lactam,BJ,3,0.324324324324324
+AmpC beta-lactam,HF,1,0.4
+AmpC beta-lactam,CQ,1,0.27027027027027
+AmpC beta-lactam,GZ,1,0.327272727272727
+AmpC beta-lactam,SZ,1,0.20353982300885
+ESBL-related beta-lactam,HF,1,0.425
+ESBL-related beta-lactam,HK,2,0.333333333333333
+ESBL-related beta-lactam,GZ,1,0.309090909090909
+ESBL-related beta-lactam,SZ,3,0.536585365853659
+ESBL-related beta-lactam,XM,2,0.4
+Carbapenemase,GY,1,0.172661870503597
+Carbapenemase,BJ,2,0.552631578947368
+Carbapenemase,HR,1,0.404761904761905
+Carbapenemase,SZ,2,0.348837209302326
+Carbapenemase,XA,1,0.25
+Carbapenemase,XM,1,0.255813953488372
