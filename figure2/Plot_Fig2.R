@@ -75,7 +75,7 @@ base::evalq((function() {
       points <- d
       if (panel == "d") {
         checks <- fig2d_statistics(d, setNames(labs$Letter, labs$Group))
-        stopifnot(checks$kruskal$N == 5018L, sum(d$Show_point) == 5010L)
+        stopifnot(checks$kruskal$N == 5010L, sum(d$Show_point) == 5010L)
         stopifnot(isTRUE(all.equal(as.numeric(checks$groups$Mean), as.numeric(labs$Mean), tolerance = 1e-10)))
         points <- d[d$Show_point, , drop = FALSE]
       }

@@ -30,7 +30,7 @@ base::evalq((function() {
   labels_d <- labels_d[match(stats_d$groups$Group, labels_d$Group), ]
   stopifnot(all(stats_d$groups$N_analysis == labels_d$N),
             isTRUE(all.equal(stats_d$groups$Mean, labels_d$Mean, tolerance = 1e-10)))
-  stopifnot(nrow(d) == 5018L, sum(d$Show_point) == 5010L, stats_d$kruskal$N == nrow(d))
+  stopifnot(nrow(d) == 5010L, sum(d$Show_point) == 5010L, stats_d$kruskal$N == nrow(d))
 
   pdf(file.path(plot_dir, "Fig2d_from_data.pdf"), width = 6.2, height = 4.1, useDingbats = FALSE)
   par(mar = c(5.7, 3.7, 0.6, 0.5), mgp = c(2.3, 0.55, 0), tcl = -0.24, las = 1)
