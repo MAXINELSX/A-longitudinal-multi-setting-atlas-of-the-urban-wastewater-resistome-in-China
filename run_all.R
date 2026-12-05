@@ -31,6 +31,8 @@ base::evalq((function() {
     "figuree1/plot_country_ARG_n_ge_10.R",
     "figuree2/redraw_Extended_Fig2.R",
     "figuree3/plot_ED3.R",
+    "figuree4/plot.R",
+    "figuree5/plot_abcde.R",
     "figureS2/03_plot_S2abcd.R",
     "figureS3/plot_FigS3.R",
     "figureS4/plot_S4.R",

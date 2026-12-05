@@ -26,7 +26,7 @@ Select a figure number to open its folder, which contains the plotting data and 
 | Additional figures | Folders |
 | --- | --- |
 | Supplementary figures | [S1](figureS1/) · [S2](figureS2/) · [S3](figureS3/) · [S4](figureS4/) · [S5](figureS5/) · [S6](figureS6/) · [S7](figureS7/) · [S8](figureS8/) · [S9](figureS9/) · [S10](figureS10/) · [S11](figureS11/) · [S12](figureS12/) · [S13](figureS13/) · [S14](figureS14/) |
-| Extended Data figures | [1](figuree1/) · [2](figuree2/) · [3](figuree3/) |
+| Extended Data figures | [1](figuree1/) · [2](figuree2/) · [3](figuree3/) · [4](figuree4/) · [5](figuree5/) |
 
 ### Public result files
 
@@ -43,7 +43,7 @@ Read **both workbooks** for the full set of coefficients, confidence intervals, 
 
 ## Running the analyses
 
-[run_all.R](run_all.R) redraws the main, Extended Data and supplementary figures from the supplied plotting inputs. It runs 32 R scripts in sequence. The Python analyses are separate.
+[run_all.R](run_all.R) redraws the main, Extended Data and supplementary figures from the supplied plotting inputs. It runs 34 R scripts in sequence. The Python analyses are separate.
 
 ### Software requirements
 
@@ -77,11 +77,15 @@ The script reads [Fig1bc_minimal.csv](figure1/Fig1bc_minimal.csv) and writes [Fi
 
 ### Other figure workflows
 
+- **Extended Data Fig. 4**. [Plotting script](figuree4/plot.R) and [saved network layouts](figuree4/inputdata.rds) redraw the four networks. The [manuscript image](figuree4/Extended_Data_Fig4_manuscript.png) includes additional layout edits.
+- **Extended Data Fig. 5**. The [plotting script](figuree5/plot_abcde.R) uses [city-level counts](figuree5/figure_counts.tsv) for panels a–e. Panel e displays the previously calculated significance letters. The script does not repeat the bootstrap analysis. The [manuscript image](figuree5/Extended_Data_Fig5_manuscript.png) is supplied separately.
 - [Fig. 1a](figure1/Fig1a_manuscript.png), [Fig. 3f](figure3/Fig3f_iTOL_manuscript.png) and [Supplementary Fig. S1](figureS1/FigS1_manuscript.png) are supplied as manuscript images. The batch script skips them. The [Fig. 3f iTOL folder](figure3/Fig3f_iTOL/) contains the tree and its annotations.
 - **Fig. 2** has a [combined script](figure2/Plot_Fig2.R) and individual panel scripts in subfolders `a` through `h`. The batch script runs both versions.
 - **Supplementary Figs. S3 and S10** are regenerated as multi-page PDFs. The PNG previews in [figureS3](figureS3/) and [figureS10](figureS10/) are supplied separately. The [alternative Top 9 version of Fig. S3](options/S3_Top9/) is outside the batch run.
 
 ## Reading the figure summaries
+
+The study sample IDs in the plotting inputs use the same pseudonyms (WW0001–WW2614) across figures. City and site codes are retained for grouped analyses. External reference IDs are unchanged.
 
 Both Fig. 3b and Fig. 3c report fractions on a 0–1 scale. Multiply by 100 to express them as percentages. The two panels use different denominators.
 
