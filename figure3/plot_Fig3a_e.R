@@ -145,48 +145,61 @@ base::evalq((function() {
   draw_b <- function(g,d) {
     type <- c("Multidrug","MLS","beta_lactam","Bacitracin","Aminoglycoside","Tetracycline",
               "Polymyxin","Others","Mupirocin","Chloramphenicol","Trimethoprim")
-    ctx <- c("Chromosome","Plasmid","Phage")
-    cc <- c(Chromosome="\u00237DA34D",Plasmid="\u00239A84D6",Phage="\u0023E39B76")
-    m1 <- xtabs(orf_count~arg_type+compartment,d)[type,ctx]
-    m2 <- xtabs(orf_count~compartment+setting,d)[ctx,sites]
+    ctx <- c("Chromosome","Plasmid","Phage","Unassigned")
+    cc <- c(Chromosome="#7DA34D", Plasmid="#9A84D6", Phage="#E39B76", Unassigned="#738291")
+    stopifnot(setequal(d$arg_type,type), setequal(d$compartment,ctx), setequal(d$setting,sites),
+              !anyDuplicated(d[c("arg_type","compartment","setting")]),
+              nrow(d)==length(type)*length(ctx)*length(sites),
+              all(is.finite(d$fraction_all)), all(d$fraction_all>=0),
+              abs(sum(d$fraction_all)-1)<1e-6)
+    m1 <- xtabs(fraction_all~arg_type+compartment,d)[type,ctx]
+    m2 <- xtabs(fraction_all~compartment+setting,d)[ctx,sites]
+    stopifnot(max(abs(colSums(m1)-rowSums(m2)))<1e-10, all(colSums(m2)>0))
+    # The reference panel uses three columns on a 1280 by 776 canvas.
+    k <- 385/1280
     total <- sum(m1)
-    ky <- 152.65/total
-    starts <- function(v,top,gap) head(c(top,top+cumsum(v*ky+gap)),-1)
-    y1 <- starts(rowSums(m1),4.10,7.32)
-    y2 <- starts(rowSums(m2),14.38,16.12)
-    y3 <- starts(colSums(m2),14.38,14.66)
+    ky <- 508.2/total
+    starts <- function(v,top,gap) top+c(0,head(cumsum(v*ky+gap),-1))
+    y1 <- starts(rowSums(m1),11.5,24.28)
+    y2 <- starts(rowSums(m2),45.5,53.6)
+    y3 <- starts(colSums(m2),45.5,48.65)
+    x <- c(96.5,625.5,1134.5)
+    width <- 44
     ribbon <- function(x1,x2,left,right,h,color) {
-      tt <- seq(0,1,length.out=48)
-
-      xx <- x1+(x2-x1)*(1.5*tt-1.5*tt^2+tt^3)
-      yy <- left+(right-left)*(3*tt^2-2*tt^3)
-      g$poly(c(xx,rev(xx)),c(yy,rev(yy+h)),adjustcolor(color,alpha.f=.44))
+      t <- seq(0,1,length.out=150)
+      xx <- x1+(x2-x1)*(1.5*t-1.5*t^2+t^3)
+      yy <- left+(right-left)*(3*t^2-2*t^3)
+      g$poly(k*c(xx,rev(xx)),k*c(yy,rev(yy+h)),adjustcolor(color,alpha.f=.44))
     }
-    links <- function(m,x1,x2,s,t,color) {
+    links <- function(m,x1,x2,a,b,color) {
       for(i in seq_len(nrow(m))) for(j in seq_len(ncol(m))) {
         h <- m[i,j]*ky
-        if(h>0) ribbon(x1,x2,s[i],t[j],h,color[i])
-        s[i] <- s[i]+h; t[j] <- t[j]+h
+        if(h>0) ribbon(x1+width,x2,a[i],b[j],h,color[i])
+        a[i] <- a[i]+h
+        b[j] <- b[j]+h
       }
     }
-    links(m1,666.2,812.2,y1,y2,arg_cols[arg_key(type)])
-    links(m2,825.4,965.2,y2,y3,cc[ctx])
-    block <- function(x,y,v,color) g$rect(x,y,x+13.2,y+v*ky,color,"\u0023555555",.32)
-    block(653,y1,rowSums(m1),arg_cols[arg_key(type)])
-    block(812.2,y2,rowSums(m2),cc)
-    block(965.2,y3,colSums(m2),site_cols[sites])
+    links(m1,x[1],x[2],y1,y2,arg_cols[arg_key(type)])
+    links(m2,x[2],x[3],y2,y3,cc[ctx])
+    block <- function(xx,yy,v,color) g$rect(k*xx,k*yy,k*(xx+width),k*(yy+v*ky),color,"#555555",.4)
+    block(x[1],y1,rowSums(m1),arg_cols[arg_key(type)])
+    block(x[2],y2,rowSums(m2),cc[ctx])
+    block(x[3],y3,colSums(m2),site_cols[sites])
     label <- function(v,n) sprintf("%s (%.1f%%)",n,100*v/total)
-    g$text(669.1,y1+rowSums(m1)*ky/2,label(rowSums(m1),type),7.15,align="left")
-    g$text(818.8,y2+rowSums(m2)*ky+8.4,label(rowSums(m2),ctx),7.6)
-    g$text(968.5,y3+colSums(m2)*ky+8.4,label(colSums(m2),c(sites[1:3],"Wet Market")),7.5)
-    for(j in 1:4) {
+    g$text(k*149.9,k*(y1+rowSums(m1)*ky/2),label(rowSums(m1),type),k*22.63,align="left")
+    g$text(k*647.5,k*(y2+rowSums(m2)*ky+27.7),label(rowSums(m2),ctx),k*25.86)
+    g$text(k*1145.5,k*(y3+colSums(m2)*ky+27.7),label(colSums(m2),c(sites[1:3],"Wet Market")),k*25.86)
+    # Keep the small bottom flows legible without changing their widths.
+    for(j in seq_along(sites)) {
       v <- m2[,j]
       mid <- y3[j]+(cumsum(v)-v/2)*ky
-
-      for (i in 2:3) mid[i] <- max(mid[i],mid[i-1]+7.0)
-      g$text(959.7,mid,sprintf("%.1f%%",100*v/sum(v)),6.25,"\u00232864B4",align="right")
+      gap <- 21.45
+      mid[4] <- min(max(mid[4],mid[3]+gap),y3[j]+sum(v)*ky+7.2)
+      for(i in 3:1) mid[i] <- min(mid[i],mid[i+1]-gap)
+      stopifnot(min(diff(mid))>=gap-1e-7)
+      g$text(k*1115.7,k*mid,sprintf("%.1f%%",100*v/sum(v)),k*19.39,"#2864B4",align="right")
     }
-    g$text(626,12,"b",24,align="left")
+    g$text(k*6.1,k*38.6,"b",k*77.58,align="left")
   }
 
   draw_c <- function(g,d,letters) {
@@ -197,12 +210,14 @@ base::evalq((function() {
     g$line(29.8,289,29.8,435.52);g$line(29.8,435.52,252,435.52)
     tick <- seq(0,1,.25)
     g$line(27.2,ypos(tick),29.8,ypos(tick))
-    g$text(25.5,ypos(tick),sprintf("%.2f",tick),6.4,align="right")
-    g$text(7,369,"Mobile ARG fraction",7.7,rot=90)
+    g$text(25.5,ypos(tick),sprintf("%.0f%%",100*tick),6.4,align="right")
+    g$text(6.5,369,"Mobile ARGs (%)",7.7,rot=90)
     for(i in 1:4) {
       q <- d[d$setting==sites[i],]
-      v <- q$mobile_orfs/q$classified_orfs
-      g$dot(center[i]+q$jitter_x,ypos(v),.86,adjustcolor(col[i],alpha.f=.72))
+      v <- q$mobile_fraction
+      # A deterministic horizontal offset separates overlapping sample points.
+      jitter_x <- 17.06*((seq_along(v)*((sqrt(5)-1)/2)) %% 1 - .5)
+      g$dot(center[i]+jitter_x,ypos(v),.86,adjustcolor(col[i],alpha.f=.72))
       density <- stats::density(v,from=min(v),to=max(v),n=410)
       lo <- center[i]+11.5
       g$poly(c(lo,lo+21*density$y/max(density$y),lo),
@@ -211,8 +226,8 @@ base::evalq((function() {
       g$line(m,ypos(stats[1]),m,ypos(stats[5]),"white",.7)
       g$rect(m-1.55,ypos(stats[4]),m+1.55,ypos(stats[2]),"white")
       g$line(m-2,ypos(stats[3]),m+2,ypos(stats[3]),col[i],.9)
-      g$text(center[i]+8,294.4,letters$letters[match(sites[i],letters$setting)],9.4,col[i])
-      g$text(center[i]+8,304.2,sprintf("%.2f",mean(v)),9.5,col[i])
+      g$text(center[i]+8,290.6,letters$letters[match(sites[i],letters$setting)],9.4,col[i])
+      g$text(center[i]+8,300.6,sprintf("%.1f%%",100*mean(v)),9.5,col[i])
       g$text(center[i]+8,441.4,sites[i],6.5)
     }
   }
@@ -305,10 +320,11 @@ base::evalq((function() {
     stopifnot(!anyDuplicated(dots[c("species", "setting", "city")]),
               setequal(dots$species, bars$species),
               all(dots$fraction >= 0 & dots$fraction <= 1),
-              all(flows$orf_count >= 0),
+              all(is.finite(flows$fraction_all) & flows$fraction_all >= 0),
               setequal(samples$setting, letters$setting),
-              all(samples$classified_orfs > 0 & samples$mobile_orfs >= 0 &
-                  samples$mobile_orfs <= samples$classified_orfs),
+              setequal(samples$setting, sites), !anyDuplicated(letters$setting),
+              all(is.finite(samples$mobile_fraction)), all(samples$mobile_fraction >= 0 &
+                  samples$mobile_fraction <= 1),
               !anyDuplicated(composition[c("setting", "species", "arg_type")]),
               all(composition$positive_mags <= composition$n_mags))
     panels <- list(a = function(g) draw_a(g, dots, bars),
@@ -316,7 +332,7 @@ base::evalq((function() {
                    c = function(g) draw_c(g, samples, letters),
                    d = function(g) draw_d(g, burden),
                    e = function(g) draw_e(g, composition))
-    bounds <- list(a = c(0, 0, 622, 272), b = c(624, 0, 1009, 234),
+    bounds <- list(a = c(0, 0, 622, 272), b = c(0, 0, 385, 385*776/1280),
                    c = c(0, 271, 258, 450), d = c(0, 443, 260, 724),
                    e = c(258, 273, 618, 717))
 
