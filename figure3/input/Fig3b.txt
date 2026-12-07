@@ -1,133 +1,177 @@
-arg_type	compartment	setting	orf_count
-Multidrug	Chromosome	Hospital	46235
-Multidrug	Chromosome	WWTP	214730
-Multidrug	Chromosome	Community	66631
-Multidrug	Chromosome	Wet market	67681
-Multidrug	Plasmid	Hospital	16790
-Multidrug	Plasmid	WWTP	64087
-Multidrug	Plasmid	Community	23587
-Multidrug	Plasmid	Wet market	18322
-Multidrug	Phage	Hospital	6072
-Multidrug	Phage	WWTP	28536
-Multidrug	Phage	Community	9163
-Multidrug	Phage	Wet market	9486
-MLS	Chromosome	Hospital	17576
-MLS	Chromosome	WWTP	61267
-MLS	Chromosome	Community	19640
-MLS	Chromosome	Wet market	20405
-MLS	Plasmid	Hospital	15876
-MLS	Plasmid	WWTP	49792
-MLS	Plasmid	Community	16232
-MLS	Plasmid	Wet market	18464
-MLS	Phage	Hospital	3462
-MLS	Phage	WWTP	11659
-MLS	Phage	Community	3714
-MLS	Phage	Wet market	4545
-beta_lactam	Chromosome	Hospital	15162
-beta_lactam	Chromosome	WWTP	49842
-beta_lactam	Chromosome	Community	15411
-beta_lactam	Chromosome	Wet market	12855
-beta_lactam	Plasmid	Hospital	15815
-beta_lactam	Plasmid	WWTP	40989
-beta_lactam	Plasmid	Community	12741
-beta_lactam	Plasmid	Wet market	10099
-beta_lactam	Phage	Hospital	1743
-beta_lactam	Phage	WWTP	6156
-beta_lactam	Phage	Community	1982
-beta_lactam	Phage	Wet market	1561
-Aminoglycoside	Chromosome	Hospital	9548
-Aminoglycoside	Chromosome	WWTP	23729
-Aminoglycoside	Chromosome	Community	8465
-Aminoglycoside	Chromosome	Wet market	7054
-Aminoglycoside	Plasmid	Hospital	15472
-Aminoglycoside	Plasmid	WWTP	39932
-Aminoglycoside	Plasmid	Community	13762
-Aminoglycoside	Plasmid	Wet market	12940
-Aminoglycoside	Phage	Hospital	3204
-Aminoglycoside	Phage	WWTP	9105
-Aminoglycoside	Phage	Community	3028
-Aminoglycoside	Phage	Wet market	2599
-Bacitracin	Chromosome	Hospital	15792
-Bacitracin	Chromosome	WWTP	69419
-Bacitracin	Chromosome	Community	19994
-Bacitracin	Chromosome	Wet market	24628
-Bacitracin	Plasmid	Hospital	1656
-Bacitracin	Plasmid	WWTP	6247
-Bacitracin	Plasmid	Community	2258
-Bacitracin	Plasmid	Wet market	1602
-Bacitracin	Phage	Hospital	398
-Bacitracin	Phage	WWTP	1976
-Bacitracin	Phage	Community	631
-Bacitracin	Phage	Wet market	560
-Tetracycline	Chromosome	Hospital	9044
-Tetracycline	Chromosome	WWTP	25725
-Tetracycline	Chromosome	Community	9828
-Tetracycline	Chromosome	Wet market	9548
-Tetracycline	Plasmid	Hospital	11070
-Tetracycline	Plasmid	WWTP	34413
-Tetracycline	Plasmid	Community	12342
-Tetracycline	Plasmid	Wet market	12202
-Tetracycline	Phage	Hospital	3147
-Tetracycline	Phage	WWTP	8495
-Tetracycline	Phage	Community	3106
-Tetracycline	Phage	Wet market	2982
-Polymyxin	Chromosome	Hospital	7871
-Polymyxin	Chromosome	WWTP	35564
-Polymyxin	Chromosome	Community	12783
-Polymyxin	Chromosome	Wet market	9958
-Polymyxin	Plasmid	Hospital	2695
-Polymyxin	Plasmid	WWTP	11256
-Polymyxin	Plasmid	Community	4035
-Polymyxin	Plasmid	Wet market	3133
-Polymyxin	Phage	Hospital	1378
-Polymyxin	Phage	WWTP	6224
-Polymyxin	Phage	Community	2091
-Polymyxin	Phage	Wet market	1766
-Mupirocin	Chromosome	Hospital	3733
-Mupirocin	Chromosome	WWTP	10734
-Mupirocin	Chromosome	Community	4830
-Mupirocin	Chromosome	Wet market	2202
-Mupirocin	Plasmid	Hospital	436
-Mupirocin	Plasmid	WWTP	970
-Mupirocin	Plasmid	Community	569
-Mupirocin	Plasmid	Wet market	242
-Mupirocin	Phage	Hospital	3265
-Mupirocin	Phage	WWTP	9678
-Mupirocin	Phage	Community	4252
-Mupirocin	Phage	Wet market	1914
-Chloramphenicol	Chromosome	Hospital	2152
-Chloramphenicol	Chromosome	WWTP	6155
-Chloramphenicol	Chromosome	Community	2181
-Chloramphenicol	Chromosome	Wet market	1997
-Chloramphenicol	Plasmid	Hospital	3335
-Chloramphenicol	Plasmid	WWTP	8988
-Chloramphenicol	Plasmid	Community	3312
-Chloramphenicol	Plasmid	Wet market	2965
-Chloramphenicol	Phage	Hospital	705
-Chloramphenicol	Phage	WWTP	1775
-Chloramphenicol	Phage	Community	593
-Chloramphenicol	Phage	Wet market	602
-Trimethoprim	Chromosome	Hospital	991
-Trimethoprim	Chromosome	WWTP	3222
-Trimethoprim	Chromosome	Community	1100
-Trimethoprim	Chromosome	Wet market	968
-Trimethoprim	Plasmid	Hospital	2661
-Trimethoprim	Plasmid	WWTP	7458
-Trimethoprim	Plasmid	Community	2431
-Trimethoprim	Plasmid	Wet market	2416
-Trimethoprim	Phage	Hospital	660
-Trimethoprim	Phage	WWTP	2270
-Trimethoprim	Phage	Community	612
-Trimethoprim	Phage	Wet market	628
-Others	Chromosome	Hospital	8852
-Others	Chromosome	WWTP	27118
-Others	Chromosome	Community	9081
-Others	Chromosome	Wet market	8285
-Others	Plasmid	Hospital	11306
-Others	Plasmid	WWTP	27415
-Others	Plasmid	Community	9884
-Others	Plasmid	Wet market	8945
-Others	Phage	Hospital	999
-Others	Phage	WWTP	2837
-Others	Phage	Community	975
-Others	Phage	Wet market	1042
+arg_type	compartment	setting	fraction_all
+Multidrug	Chromosome	Hospital	0.0258997887141
+Multidrug	Chromosome	WWTP	0.1197818941891
+Multidrug	Chromosome	Community	0.0369841444415
+Multidrug	Chromosome	Wet market	0.0377816476981
+Multidrug	Plasmid	Hospital	0.0093887632178
+Multidrug	Plasmid	WWTP	0.0357804285074
+Multidrug	Plasmid	Community	0.0131038130383
+Multidrug	Plasmid	Wet market	0.0101857138041
+Multidrug	Phage	Hospital	0.0033867636566
+Multidrug	Phage	WWTP	0.0159240896276
+Multidrug	Phage	Community	0.0050878828693
+Multidrug	Phage	Wet market	0.0052813174776
+Multidrug	Unassigned	Hospital	0.0008870358467
+Multidrug	Unassigned	WWTP	0.0046976976308
+Multidrug	Unassigned	Community	0.0006399922184
+Multidrug	Unassigned	Wet market	0.0012208487137
+MLS	Chromosome	Hospital	0.0098618490027
+MLS	Chromosome	WWTP	0.0342185822127
+MLS	Chromosome	Community	0.0109019745252
+MLS	Chromosome	Wet market	0.0113927457601
+MLS	Plasmid	Hospital	0.0089051766970
+MLS	Plasmid	WWTP	0.0278335821271
+MLS	Plasmid	Community	0.0090096313855
+MLS	Plasmid	Wet market	0.0103150386565
+MLS	Phage	Hospital	0.0019376621051
+MLS	Phage	WWTP	0.0065192989709
+MLS	Phage	Community	0.0020609075841
+MLS	Phage	Wet market	0.0025417307534
+MLS	Unassigned	Hospital	0.0002288055081
+MLS	Unassigned	WWTP	0.0013319354459
+MLS	Unassigned	Community	0.0001044546885
+MLS	Unassigned	Wet market	0.0003691837667
+beta_lactam	Chromosome	Hospital	0.0085188601506
+beta_lactam	Chromosome	WWTP	0.0278131333256
+beta_lactam	Chromosome	Community	0.0085415196333
+beta_lactam	Chromosome	Wet market	0.0071753186283
+beta_lactam	Plasmid	Hospital	0.0088908072689
+beta_lactam	Plasmid	WWTP	0.0228849721758
+beta_lactam	Plasmid	Community	0.0070725219507
+beta_lactam	Plasmid	Wet market	0.0056383424975
+beta_lactam	Phage	Hospital	0.0009837531509
+beta_lactam	Phage	WWTP	0.0034359513142
+beta_lactam	Phage	Community	0.0011020245971
+beta_lactam	Phage	Wet market	0.0008687977265
+beta_lactam	Unassigned	Hospital	0.0001503263242
+beta_lactam	Unassigned	WWTP	0.0010732857411
+beta_lactam	Unassigned	Community	0.0000735051512
+beta_lactam	Unassigned	Wet market	0.0001674591038
+Bacitracin	Chromosome	Hospital	0.0088897019283
+Bacitracin	Chromosome	WWTP	0.0387405306851
+Bacitracin	Chromosome	Community	0.0110882244195
+Bacitracin	Chromosome	Wet market	0.0137935455845
+Bacitracin	Plasmid	Hospital	0.0009273807793
+Bacitracin	Plasmid	WWTP	0.0034895603342
+Bacitracin	Plasmid	Community	0.0012567722838
+Bacitracin	Plasmid	Wet market	0.0008903518686
+Bacitracin	Phage	Hospital	0.0002216207941
+Bacitracin	Phage	WWTP	0.0011064459596
+Bacitracin	Phage	Community	0.0003509456465
+Bacitracin	Phage	Wet market	0.0003111533842
+Bacitracin	Unassigned	Hospital	0.0005167467394
+Bacitracin	Unassigned	WWTP	0.0027661148991
+Bacitracin	Unassigned	Community	0.0005946732530
+Bacitracin	Unassigned	Wet market	0.0006952592494
+Aminoglycoside	Chromosome	Hospital	0.0053708500677
+Aminoglycoside	Chromosome	WWTP	0.0132447439672
+Aminoglycoside	Chromosome	Community	0.0046965922901
+Aminoglycoside	Chromosome	Wet market	0.0039466186801
+Aminoglycoside	Plasmid	Hospital	0.0086962673200
+Aminoglycoside	Plasmid	WWTP	0.0222897462525
+Aminoglycoside	Plasmid	Community	0.0076379036773
+Aminoglycoside	Plasmid	Wet market	0.0072377703732
+Aminoglycoside	Phage	Hospital	0.0018094425933
+Aminoglycoside	Phage	WWTP	0.0050834615068
+Aminoglycoside	Phage	Community	0.0016784597300
+Aminoglycoside	Phage	Wet market	0.0014535229140
+Aminoglycoside	Unassigned	Hospital	0.0001663537632
+Aminoglycoside	Unassigned	WWTP	0.0009445135589
+Aminoglycoside	Unassigned	Community	0.0001470103023
+Aminoglycoside	Unassigned	Wet market	0.0002741244735
+Tetracycline	Chromosome	Hospital	0.0050602493538
+Tetracycline	Chromosome	WWTP	0.0143738494095
+Tetracycline	Chromosome	Community	0.0054581719766
+Tetracycline	Chromosome	Wet market	0.0053371371789
+Tetracycline	Plasmid	Hospital	0.0062230676850
+Tetracycline	Plasmid	WWTP	0.0192373481331
+Tetracycline	Plasmid	Community	0.0068591912112
+Tetracycline	Plasmid	Wet market	0.0068265836630
+Tetracycline	Phage	Hospital	0.0017768350450
+Tetracycline	Phage	WWTP	0.0047308578493
+Tetracycline	Phage	Community	0.0017282000578
+Tetracycline	Phage	Wet market	0.0016690643347
+Tetracycline	Unassigned	Hospital	0.0000961646339
+Tetracycline	Unassigned	WWTP	0.0005957785936
+Tetracycline	Unassigned	Community	0.0000508456685
+Tetracycline	Unassigned	Wet market	0.0001558530273
+Polymyxin	Chromosome	Hospital	0.0043926236199
+Polymyxin	Chromosome	WWTP	0.0198386534298
+Polymyxin	Chromosome	Community	0.0070968394443
+Polymyxin	Chromosome	Wet market	0.0055289137762
+Polymyxin	Plasmid	Hospital	0.0015060265934
+Polymyxin	Plasmid	WWTP	0.0062761240347
+Polymyxin	Plasmid	Community	0.0022416307753
+Polymyxin	Plasmid	Wet market	0.0017381481234
+Polymyxin	Phage	Hospital	0.0007660010490
+Polymyxin	Phage	WWTP	0.0034657955109
+Polymyxin	Phage	Community	0.0011644763421
+Polymyxin	Phage	Wet market	0.0009820951400
+Polymyxin	Unassigned	Hospital	0.0002531230018
+Polymyxin	Unassigned	WWTP	0.0012379814933
+Polymyxin	Unassigned	Community	0.0002293581784
+Polymyxin	Unassigned	Wet market	0.0003061793515
+Others	Chromosome	Hospital	0.0049817701698
+Others	Chromosome	WWTP	0.0151503511943
+Others	Chromosome	Community	0.0050453272554
+Others	Chromosome	Wet market	0.0046341405452
+Others	Plasmid	Hospital	0.0063485238452
+Others	Plasmid	WWTP	0.0153111782544
+Others	Plasmid	Community	0.0054968588983
+Others	Plasmid	Wet market	0.0049928235760
+Others	Phage	Hospital	0.0005620657048
+Others	Phage	WWTP	0.0015834004367
+Others	Phage	Community	0.0005416169033
+Others	Phage	Wet market	0.0005786458140
+Others	Unassigned	Hospital	0.0001271141712
+Others	Unassigned	WWTP	0.0006377815372
+Others	Unassigned	Community	0.0000735051512
+Others	Unassigned	Wet market	0.0001879079052
+Mupirocin	Chromosome	Hospital	0.0020940678027
+Mupirocin	Chromosome	WWTP	0.0059804454191
+Mupirocin	Chromosome	Community	0.0026926097479
+Mupirocin	Chromosome	Wet market	0.0012296914386
+Mupirocin	Plasmid	Hospital	0.0002453856174
+Mupirocin	Plasmid	WWTP	0.0005399588924
+Mupirocin	Plasmid	Community	0.0003177854280
+Mupirocin	Plasmid	Wet market	0.0001348515555
+Mupirocin	Phage	Hospital	0.0018298913948
+Mupirocin	Phage	WWTP	0.0053907461989
+Mupirocin	Phage	Community	0.0023704029574
+Mupirocin	Phage	Wet market	0.0010705223895
+Mupirocin	Unassigned	Hospital	0.0000149220984
+Mupirocin	Unassigned	WWTP	0.0001519843351
+Mupirocin	Unassigned	Community	0.0000044213625
+Mupirocin	Unassigned	Wet market	0.0000270808452
+Chloramphenicol	Chromosome	Hospital	0.0012092426372
+Chloramphenicol	Chromosome	WWTP	0.0034353986439
+Chloramphenicol	Chromosome	Community	0.0012120059887
+Chloramphenicol	Chromosome	Wet market	0.0011174993658
+Chloramphenicol	Plasmid	Hospital	0.0018746576898
+Chloramphenicol	Plasmid	WWTP	0.0050165883993
+Chloramphenicol	Plasmid	Community	0.0018381814494
+Chloramphenicol	Plasmid	Wet market	0.0016591162691
+Chloramphenicol	Phage	Hospital	0.0003940539307
+Chloramphenicol	Phage	WWTP	0.0009909378649
+Chloramphenicol	Phage	Community	0.0003304968451
+Chloramphenicol	Phage	Wet market	0.0003354708779
+Chloramphenicol	Unassigned	Hospital	0.0000513983388
+Chloramphenicol	Unassigned	WWTP	0.0002254894863
+Chloramphenicol	Unassigned	Community	0.0000607937340
+Chloramphenicol	Unassigned	Wet market	0.0000624517450
+Trimethoprim	Chromosome	Hospital	0.0005559863314
+Trimethoprim	Chromosome	WWTP	0.0017950731653
+Trimethoprim	Chromosome	Community	0.0006129113732
+Trimethoprim	Chromosome	Wet market	0.0005394062221
+Trimethoprim	Plasmid	Hospital	0.0014988418794
+Trimethoprim	Plasmid	WWTP	0.0041527647056
+Trimethoprim	Plasmid	Community	0.0013501735661
+Trimethoprim	Plasmid	Wet market	0.0013457522036
+Trimethoprim	Phage	Hospital	0.0003708417777
+Trimethoprim	Phage	WWTP	0.0012683783603
+Trimethoprim	Phage	Community	0.0003404449107
+Trimethoprim	Phage	Wet market	0.0003514983168
+Trimethoprim	Unassigned	Hospital	0.0000160274390
+Trimethoprim	Unassigned	WWTP	0.0001376149071
+Trimethoprim	Unassigned	Community	0.0000044213625
+Trimethoprim	Unassigned	Wet market	0.0000237648233
