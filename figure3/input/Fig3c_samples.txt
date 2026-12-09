@@ -1,4 +1,4 @@
-setting	
+setting  fraction
 Community	0.468242245
 Community	0.420417124
 Community	0.415311005
