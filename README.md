@@ -78,10 +78,10 @@ The script reads [Fig1bc_minimal.csv](figure1/Fig1bc_minimal.csv) and writes [Fi
 ### Other figure workflows
 
 - **Extended Data Fig. 4**. [Plotting script](figuree4/plot.R) and [saved network layouts](figuree4/inputdata.rds) redraw the four networks. The [manuscript image](figuree4/Extended_Data_Fig4_manuscript.png) includes additional layout edits.
-- **Extended Data Fig. 5**. The [plotting script](figuree5/plot_abcde.R) uses [city-level counts](figuree5/figure_counts.tsv) for panels a–e. Panel e displays the previously calculated significance letters. The script does not repeat the bootstrap analysis. The [manuscript image](figuree5/Extended_Data_Fig5_manuscript.png) is supplied separately.
-- [Fig. 1a](figure1/Fig1a_manuscript.png), [Fig. 3f](figure3/Fig3f_iTOL_manuscript.png) and [Supplementary Fig. S1](figureS1/FigS1_manuscript.png) are supplied as manuscript images. The batch script skips them. The [Fig. 3f iTOL folder](figure3/Fig3f_iTOL/) contains the tree and its annotations.
+- **Extended Data Fig. 5**. The [plotting script](figuree5/plot_abcde.R) uses [city-level counts](figuree5/figure_counts.tsv) for panels a–e. 
+- [Fig. 1a](figure1/Fig1a_manuscript.png), [Fig. 3f](figure3/Fig3f_iTOL_manuscript.png) and [Supplementary Fig. S1](figureS1/FigS1_manuscript.png) are supplied as manuscript images. The [Fig. 3f iTOL folder](figure3/Fig3f_iTOL/) contains the tree and its annotations.
 - **Fig. 2** has a [combined script](figure2/Plot_Fig2.R) and individual panel scripts in subfolders `a` through `h`. The batch script runs both versions.
-- **Supplementary Figs. S3 and S10** are regenerated as multi-page PDFs. The PNG previews in [figureS3](figureS3/) and [figureS10](figureS10/) are supplied separately. The [alternative Top 9 version of Fig. S3](options/S3_Top9/) is outside the batch run.
+- **Supplementary Figs. S3 and S10** are regenerated as multi-page PDFs. The PNG previews in [figureS3](figureS3/) and [figureS10](figureS10/) are supplied separately. 
 
 ## Reading the figure summaries
 
@@ -110,11 +110,9 @@ The Tier I scripts use Python 3.12 and the package versions in [requirements-tie
 
 ## Data availability
 
-The **figure folders** contain plotting tables, layout files and rendered figures. The [public result files](#public-result-files) include the Fig. 3 summaries and hospital model results. These files support figure reproduction. Repeating the full analysis from raw reads requires additional data.
+The **figure folders** contain plotting tables, layout files and rendered figures. The [public result files](#public-result-files) include the Fig. 3 summaries and hospital model results. These files support figure reproduction.
 
 The manuscript’s **Supplementary Data** include de-identified sample metadata, ARG abundance summaries, MAG annotations, wastewater–clinical comparison matrices and statistical results. Supplementary Data S1-3 lists accession numbers, available metadata and publication links for the public metagenomes reused in the study.
-
-The repository excludes raw wastewater sequencing reads, clinical genome resources and detailed site metadata. Some inputs needed to refit the models and repeat the Tier I analyses also require separate access. **Data requests** are subject to the approvals and data-use conditions described in the manuscript’s Data Availability statement. During peer review, editors and reviewers may request access through the editorial office.
 
 ## Contact
 
