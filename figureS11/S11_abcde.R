@@ -35,7 +35,7 @@ base::evalq((function() {
   }
 
   root <- figure_dir
-  data_dir <- file.path(root, "data")
+  data_dir <- file.path(root, "input")
   result_dir <- file.path(root, "results")
   dir.create(result_dir, recursive = TRUE, showWarnings = FALSE)
   read_input <- function(name) {
