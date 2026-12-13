@@ -1,0 +1,263 @@
+DATASET_COLORSTRIP
+SEPARATOR TAB
+DATASET_LABEL	Clinical relevance (as displayed)
+COLOR	#000000
+STRIP_WIDTH	18
+MARGIN	3
+BORDER_WIDTH	0
+SHOW_INTERNAL	0
+LEGEND_TITLE	Clinical relevance
+LEGEND_SHAPES	1	1
+LEGEND_COLORS	#D73027	#E6E6E6
+LEGEND_LABELS	Pathogen or clinically relevant	Other taxa
+DATA
+Escherichia_coli	#D73027	Pathogen or clinically relevant
+Klebsiella_pneumoniae	#D73027	Pathogen or clinically relevant
+Phocaeicola_vulgatus	#E6E6E6	Other taxa
+Bacteroides_uniformis	#E6E6E6	Other taxa
+Romboutsia_timonensis	#E6E6E6	Other taxa
+Ancrocorticia_sp039812645	#E6E6E6	Other taxa
+Aeromonas_caviae	#E6E6E6	Other taxa
+Acinetobacter_towneri	#E6E6E6	Other taxa
+Enterobacter_cloacae_P	#D73027	Pathogen or clinically relevant
+Bacteroides_graminisolvens	#E6E6E6	Other taxa
+Geopseudomonas_guangdongensis	#D73027	Pathogen or clinically relevant
+Acinetobacter_sp002165255	#E6E6E6	Other taxa
+Simplicispira_sedimenti	#E6E6E6	Other taxa
+Alicycliphilus_limosus	#E6E6E6	Other taxa
+Enterococcus_faecalis	#D73027	Pathogen or clinically relevant
+Acinetobacter_junii	#D73027	Pathogen or clinically relevant
+Lactococcus_lactis	#E6E6E6	Other taxa
+Acinetobacter_baumannii	#D73027	Pathogen or clinically relevant
+Acinetobacter_harbinensis	#E6E6E6	Other taxa
+Klebsiella_ornithinolytica	#D73027	Pathogen or clinically relevant
+Bifidobacterium_pseudocatenulatum	#E6E6E6	Other taxa
+Acinetobacter_bohemicus	#E6E6E6	Other taxa
+Acinetobacter_johnsonii	#D73027	Pathogen or clinically relevant
+Enterobacter_roggenkampii	#D73027	Pathogen or clinically relevant
+Acinetobacter_cumulans	#E6E6E6	Other taxa
+Macellibacteroides_fermentans	#E6E6E6	Other taxa
+Acinetobacter_guillouiae	#D73027	Pathogen or clinically relevant
+Acinetobacter_tandoii	#E6E6E6	Other taxa
+Acinetobacter_sp002135245	#E6E6E6	Other taxa
+Acinetobacter_albensis	#E6E6E6	Other taxa
+Staphylococcus_equorum	#D73027	Pathogen or clinically relevant
+Klebsiella_quasipneumoniae	#D73027	Pathogen or clinically relevant
+Geopseudomonas_sp004801855	#E6E6E6	Other taxa
+Acinetobacter_celticus	#E6E6E6	Other taxa
+Citrobacter_freundii	#D73027	Pathogen or clinically relevant
+Enterobacter_ludwigii	#D73027	Pathogen or clinically relevant
+Acinetobacter_brisouii_A	#E6E6E6	Other taxa
+Pseudomonas_aeruginosa	#D73027	Pathogen or clinically relevant
+Enterobacter_hormaechei_C	#D73027	Pathogen or clinically relevant
+Acinetobacter_pullicarnis	#E6E6E6	Other taxa
+Acinetobacter_kanungonis	#E6E6E6	Other taxa
+Klebsiella_michiganensis	#D73027	Pathogen or clinically relevant
+Klebsiella_variicola	#D73027	Pathogen or clinically relevant
+Enterobacter_cloacae	#D73027	Pathogen or clinically relevant
+Enterobacter_kobei	#D73027	Pathogen or clinically relevant
+Salmonella_enterica	#D73027	Pathogen or clinically relevant
+Klebsiella_electrica	#D73027	Pathogen or clinically relevant
+Enterobacter_soli	#D73027	Pathogen or clinically relevant
+Acinetobacter_sp008017255	#E6E6E6	Other taxa
+Klebsiella_aerogenes	#D73027	Pathogen or clinically relevant
+Acinetobacter_kookii	#E6E6E6	Other taxa
+Enterobacter_cloacae_I	#D73027	Pathogen or clinically relevant
+Acinetobacter_chengduensis	#E6E6E6	Other taxa
+Acinetobacter_brisouii	#E6E6E6	Other taxa
+Klebsiella_terrigena	#D73027	Pathogen or clinically relevant
+Acinetobacter_gerneri	#E6E6E6	Other taxa
+Acinetobacter_portensis	#E6E6E6	Other taxa
+Acinetobacter_nosocomialis	#D73027	Pathogen or clinically relevant
+Klebsiella_huaxiensis	#D73027	Pathogen or clinically relevant
+Acinetobacter_sp001696615	#E6E6E6	Other taxa
+Acinetobacter_sp028621895	#E6E6E6	Other taxa
+Enterobacter_intestinihominis	#D73027	Pathogen or clinically relevant
+Escherichia_ruysiae	#D73027	Pathogen or clinically relevant
+Enterobacter_bugandensis	#D73027	Pathogen or clinically relevant
+Staphylococcus_saprophyticus	#D73027	Pathogen or clinically relevant
+Acinetobacter_sp002296655	#E6E6E6	Other taxa
+Acinetobacter_piscicola_A	#E6E6E6	Other taxa
+Acinetobacter_schindleri	#D73027	Pathogen or clinically relevant
+Enterobacter_asburiae_B	#D73027	Pathogen or clinically relevant
+Enterobacter_vonholyi	#D73027	Pathogen or clinically relevant
+Metapseudomonas_otitidis	#D73027	Pathogen or clinically relevant
+Pseudomonas_pseudonitroreducens	#D73027	Pathogen or clinically relevant
+Acinetobacter_bouvetii	#E6E6E6	Other taxa
+Enterobacter_cloacae_M	#D73027	Pathogen or clinically relevant
+Pseudomonas_nitroreducens	#D73027	Pathogen or clinically relevant
+Pseudomonas_nicosulfuronedens	#D73027	Pathogen or clinically relevant
+Rhodopseudomonas_palustris_H	#D73027	Pathogen or clinically relevant
+Staphylococcus_ureilyticus	#D73027	Pathogen or clinically relevant
+Enterobacter_mori	#D73027	Pathogen or clinically relevant
+Proteus_mirabilis	#D73027	Pathogen or clinically relevant
+Acetoanaerobium_noterae	#E6E6E6	Other taxa
+Acinetobacter_chinensis	#E6E6E6	Other taxa
+Acinetobacter_gandensis	#E6E6E6	Other taxa
+Pseudomonas_panipatensis	#D73027	Pathogen or clinically relevant
+Stenotrophomonas_maltophilia	#D73027	Pathogen or clinically relevant
+Stenotrophomonas_maltophilia_O	#D73027	Pathogen or clinically relevant
+Acinetobacter_terrestris	#E6E6E6	Other taxa
+Pseudomonas_citronellolis	#D73027	Pathogen or clinically relevant
+Acinetobacter_sp002135205	#E6E6E6	Other taxa
+Acinetobacter_sp004331285	#E6E6E6	Other taxa
+Acinetobacter_venetianus	#E6E6E6	Other taxa
+Acinetobacter_faecalis	#E6E6E6	Other taxa
+Acinetobacter_ursingii	#D73027	Pathogen or clinically relevant
+Acinetobacter_soli	#D73027	Pathogen or clinically relevant
+Acinetobacter_seifertii	#D73027	Pathogen or clinically relevant
+Acinetobacter_radioresistens	#D73027	Pathogen or clinically relevant
+Acinetobacter_pittii	#D73027	Pathogen or clinically relevant
+Acinetobacter_bereziniae	#D73027	Pathogen or clinically relevant
+Acinetobacter_defluvii	#E6E6E6	Other taxa
+Staphylococcus_arlettae	#D73027	Pathogen or clinically relevant
+Acinetobacter_sichuanensis	#E6E6E6	Other taxa
+Acinetobacter_wuhouensis	#E6E6E6	Other taxa
+Acinetobacter_idrijaensis	#E6E6E6	Other taxa
+Acinetobacter_parvus	#D73027	Pathogen or clinically relevant
+Geopseudomonas_sp023544715	#E6E6E6	Other taxa
+Acinetobacter_towneri_A	#E6E6E6	Other taxa
+Acinetobacter_sp036659555	#E6E6E6	Other taxa
+Acinetobacter_modestus	#E6E6E6	Other taxa
+Legionella_pneumophila	#D73027	Pathogen or clinically relevant
+Acinetobacter_sp036666595	#E6E6E6	Other taxa
+Acinetobacter_sp013417555	#E6E6E6	Other taxa
+Acinetobacter_amyesii	#E6E6E6	Other taxa
+Acinetobacter_sp000632455	#E6E6E6	Other taxa
+Acinetobacter_sp003987695	#E6E6E6	Other taxa
+Halopseudomonas_aestusnigri	#D73027	Pathogen or clinically relevant
+Acinetobacter_sp030152605	#E6E6E6	Other taxa
+Halopseudomonas_neustonica	#D73027	Pathogen or clinically relevant
+Acinetobacter_lwoffii_Q	#D73027	Pathogen or clinically relevant
+Acinetobacter_lwoffii_P	#D73027	Pathogen or clinically relevant
+Acinetobacter_pseudolwoffii	#E6E6E6	Other taxa
+Acinetobacter_rudis_A	#E6E6E6	Other taxa
+Acinetobacter_nematophilus	#E6E6E6	Other taxa
+Acinetobacter_lanii	#E6E6E6	Other taxa
+Acinetobacter_sp012371325	#E6E6E6	Other taxa
+Thiopseudomonas_sp023228985	#D73027	Pathogen or clinically relevant
+Acinetobacter_tibetensis	#E6E6E6	Other taxa
+Acinetobacter_sp947626835	#E6E6E6	Other taxa
+Acinetobacter_sp002135415	#E6E6E6	Other taxa
+Rhodopseudomonas_faecalis	#D73027	Pathogen or clinically relevant
+Acinetobacter_tianfuensis	#E6E6E6	Other taxa
+Acinetobacter_sp003711395	#E6E6E6	Other taxa
+Acinetobacter_sp900771065	#E6E6E6	Other taxa
+Laribacter_hongkongensis	#E6E6E6	Other taxa
+Moraxella_A_sp002478835	#E6E6E6	Other taxa
+Streptococcus_suis_AA	#E6E6E6	Other taxa
+Ottowia_beijingensis	#E6E6E6	Other taxa
+Agathobacter_rectalis	#E6E6E6	Other taxa
+Pseudoxanthomonas_sp018060215	#E6E6E6	Other taxa
+Acidovorax_defluvii	#E6E6E6	Other taxa
+Moraxella_A_sp937889485	#E6E6E6	Other taxa
+Enterococcus_B_lactis	#E6E6E6	Other taxa
+Prevotella_sp018054505	#E6E6E6	Other taxa
+Megamonas_funiformis	#E6E6E6	Other taxa
+Paenacidovorax_caeni	#E6E6E6	Other taxa
+Paludibacter_sp034926015	#E6E6E6	Other taxa
+Limosilactobacillus_mucosae	#E6E6E6	Other taxa
+Azonexus_sp012839675	#E6E6E6	Other taxa
+Enterococcus_B_faecium	#E6E6E6	Other taxa
+Brooklawnia_sp937867175	#E6E6E6	Other taxa
+Bifidobacterium_longum	#E6E6E6	Other taxa
+Pseudomonas_E_fluvialis	#E6E6E6	Other taxa
+Azonexus_sp016790885	#E6E6E6	Other taxa
+Trichococcus_flocculiformis	#E6E6E6	Other taxa
+JAAYPI01_sp036734385	#E6E6E6	Other taxa
+Bacteroides_luti	#E6E6E6	Other taxa
+Bifidobacterium_sp959028125	#E6E6E6	Other taxa
+Pseudoxanthomonas_A_mexicana	#E6E6E6	Other taxa
+Aliarcobacter_cryaerophilus_A	#E6E6E6	Other taxa
+Acidovorax_sp036786185	#E6E6E6	Other taxa
+Bifidobacterium_adolescentis	#E6E6E6	Other taxa
+Bifidobacterium_bifidum	#E6E6E6	Other taxa
+Lachnospira_eligens_A	#E6E6E6	Other taxa
+Aliarcobacter_cibarius	#E6E6E6	Other taxa
+JAGOYM01_sp018059165	#E6E6E6	Other taxa
+Aeromonas_media	#E6E6E6	Other taxa
+Mediterraneibacter_faecis	#E6E6E6	Other taxa
+Melaminivora_jejuensis	#E6E6E6	Other taxa
+Thauera_sp003963015	#E6E6E6	Other taxa
+Phocaeicola_coprocola	#E6E6E6	Other taxa
+Simplicispira_metamorpha	#E6E6E6	Other taxa
+Brooklawnia_propionicigenes	#E6E6E6	Other taxa
+Rhodococcus_F_qingshengii	#E6E6E6	Other taxa
+Neisseria_suis	#E6E6E6	Other taxa
+Faecalibacillus_intestinalis	#E6E6E6	Other taxa
+Ligilactobacillus_salivarius	#E6E6E6	Other taxa
+Ottowia_sp018240925	#E6E6E6	Other taxa
+Proteocatella_sp009929415	#E6E6E6	Other taxa
+Comamonas_denitrificans	#E6E6E6	Other taxa
+Pseudomonas_E_sp937863915	#E6E6E6	Other taxa
+UBA7485_sp937872065	#E6E6E6	Other taxa
+Sphaerotilus_sulfidivorans	#E6E6E6	Other taxa
+JAGPMH01_sp018052945	#E6E6E6	Other taxa
+JAFIHK01_sp041441455	#E6E6E6	Other taxa
+Phocaeicola_massiliensis	#E6E6E6	Other taxa
+Ottowia_sp018060485	#E6E6E6	Other taxa
+Thauera_terpenica	#E6E6E6	Other taxa
+Enterococcus_I_aquimarinus	#E6E6E6	Other taxa
+Sulfurospirillum_sp001548035	#E6E6E6	Other taxa
+Enterococcus_B_hirae	#E6E6E6	Other taxa
+JAAYPI01_sp012519885	#E6E6E6	Other taxa
+Fluviibacter_sp023253415	#E6E6E6	Other taxa
+Anaerobutyricum_hallii	#E6E6E6	Other taxa
+Bacteroides_fragilis	#E6E6E6	Other taxa
+Amniculibacterium_aquaticum	#E6E6E6	Other taxa
+Azonexus_agitatus	#E6E6E6	Other taxa
+Brachymonas_sp017993135	#E6E6E6	Other taxa
+Brachymonas_sp018054915	#E6E6E6	Other taxa
+Limosilactobacillus_fermentum	#E6E6E6	Other taxa
+UBA412_sp023440975	#E6E6E6	Other taxa
+Clostridium_sp900540255	#E6E6E6	Other taxa
+Streptococcus_pasteurianus	#E6E6E6	Other taxa
+Tolumonas_sp008015085	#E6E6E6	Other taxa
+JAGOXX01_sp041441555	#E6E6E6	Other taxa
+Bifidobacterium_thermacidophilum	#E6E6E6	Other taxa
+Enterococcus_A_avium	#E6E6E6	Other taxa
+Propionivibrio_sp017995515	#E6E6E6	Other taxa
+Arachnia_caeni	#E6E6E6	Other taxa
+Micropruina_sp018055925	#E6E6E6	Other taxa
+Simplicispira_sp024710165	#E6E6E6	Other taxa
+Simplicispira_sp026647025	#E6E6E6	Other taxa
+Lactococcus_petauri	#E6E6E6	Other taxa
+Brachymonas_denitrificans	#E6E6E6	Other taxa
+Rivihabitans_sp937871815	#E6E6E6	Other taxa
+UBA10566_sp002399565	#E6E6E6	Other taxa
+Blautia_A_wexlerae	#E6E6E6	Other taxa
+Streptococcus_parauberis	#E6E6E6	Other taxa
+Ottowia_sp020848515	#E6E6E6	Other taxa
+Cloacibacterium_caeni_B	#E6E6E6	Other taxa
+Kluyvera_intermedia_A	#E6E6E6	Other taxa
+Blautia_A_sp003471165	#E6E6E6	Other taxa
+Paracoccus_sp018056045	#E6E6E6	Other taxa
+Pseudomonas_E_alcaligenes	#E6E6E6	Other taxa
+Blautia_A_obeum	#E6E6E6	Other taxa
+Ottowia_sp001897615	#E6E6E6	Other taxa
+Aliarcobacter_acticola	#E6E6E6	Other taxa
+Paludibacter_sp009929375	#E6E6E6	Other taxa
+Kaistella_chaponensis	#E6E6E6	Other taxa
+Thauera_phenylacetica	#E6E6E6	Other taxa
+Lactococcus_A_chungangensis	#E6E6E6	Other taxa
+Hyphomicrobium_B_sp016793445	#E6E6E6	Other taxa
+Lactococcus_A_raffinolactis	#E6E6E6	Other taxa
+Stenotrophomonas_koreensis	#E6E6E6	Other taxa
+RPQJ01_sp018059685	#E6E6E6	Other taxa
+Thiothrix_dubininis	#E6E6E6	Other taxa
+Moraxella_sp024227015	#E6E6E6	Other taxa
+Macellibacteroides_sp018054455	#E6E6E6	Other taxa
+Chordicoccus_sp002316215	#E6E6E6	Other taxa
+Ligilactobacillus_ruminis	#E6E6E6	Other taxa
+Simplicispira_sp017988165	#E6E6E6	Other taxa
+Bacteroides_thetaiotaomicron	#E6E6E6	Other taxa
+Enterococcus_I_lemanii	#E6E6E6	Other taxa
+Pseudomonas_E_sp036835505	#E6E6E6	Other taxa
+Propionivibrio_sp041441355	#E6E6E6	Other taxa
+Vagococcus_fluvialis	#E6E6E6	Other taxa
+UBA2334_sp937868695	#E6E6E6	Other taxa
+Aliarcobacter_sp017995775	#E6E6E6	Other taxa
+Pseudomonas_E_bubulae	#E6E6E6	Other taxa
+Pseudomonas_E_defluvii	#E6E6E6	Other taxa
+Flavobacterium_sp017995345	#E6E6E6	Other taxa
+JADJEI01_sp035328465	#E6E6E6	Other taxa

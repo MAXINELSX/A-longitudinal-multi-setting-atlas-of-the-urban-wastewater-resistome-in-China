@@ -1,0 +1,921 @@
+species	setting	city	fraction
+Escherichia coli	Hospital	BJ	0.0441388623596061
+Klebsiella pneumoniae	Hospital	BJ	0.0286906293377467
+Enterobacter roggenkampii	Hospital	BJ	0.0125795934725823
+Klebsiella quasipneumoniae	Hospital	BJ	0.012575377552992
+Enterobacter mori	Hospital	BJ	0.0111348353688955
+Citrobacter freundii	Hospital	BJ	0.009421732254663
+Acinetobacter johnsonii	Hospital	BJ	0.0060941927050262
+Pseudomonas aeruginosa	Hospital	BJ	0.0124702764997502
+Enterobacter cloacae	Hospital	BJ	0.0048491592799154
+Enterobacter hormaechei	Hospital	BJ	0.0073394313149856
+Acidovorax temperans	Hospital	BJ	0.0094400651827887
+Aquipseudomonas alcaligenes	Hospital	BJ	0.0161700147241663
+Bifidobacterium longum	Hospital	BJ	0.0068942415857563
+Enterococcus faecium	Hospital	BJ	0.0057192156718974
+Bifidobacterium adolescentis	Hospital	BJ	0.0065892527000981
+Citrobacter portucalensis	Hospital	BJ	0.0034569607480306
+Cloacibacterium caeni	Hospital	BJ	0.0079929085817456
+Aeromonas caviae	Hospital	BJ	0.0068246919782086
+Acinetobacter baumannii	Hospital	BJ	0.0147793001406531
+Moraxella osloensis	Hospital	BJ	0.0014722828629451
+Escherichia coli	Hospital	CQ	0.0473790292215362
+Klebsiella pneumoniae	Hospital	CQ	0.0293689198546719
+Enterobacter roggenkampii	Hospital	CQ	0.0061730974960429
+Klebsiella quasipneumoniae	Hospital	CQ	0.0249516770544917
+Enterobacter mori	Hospital	CQ	0.0071189935154813
+Citrobacter freundii	Hospital	CQ	0.0088022715655681
+Acinetobacter johnsonii	Hospital	CQ	0.0114397871413898
+Pseudomonas aeruginosa	Hospital	CQ	0.0242417036189664
+Enterobacter cloacae	Hospital	CQ	0.0067794538526692
+Enterobacter hormaechei	Hospital	CQ	0.0135928605606231
+Acidovorax temperans	Hospital	CQ	0.0102509065017852
+Aquipseudomonas alcaligenes	Hospital	CQ	0.0096172530400037
+Bifidobacterium longum	Hospital	CQ	0.0091392591158659
+Enterococcus faecium	Hospital	CQ	0.0138285995166592
+Bifidobacterium adolescentis	Hospital	CQ	0.003919376649475
+Citrobacter portucalensis	Hospital	CQ	0.0037424886225847
+Cloacibacterium caeni	Hospital	CQ	0.0066712071511218
+Aeromonas caviae	Hospital	CQ	0.0078011393151748
+Acinetobacter baumannii	Hospital	CQ	0.0079638203194975
+Moraxella osloensis	Hospital	CQ	0.0006166706656875
+Escherichia coli	Hospital	GY	0.0795034810364398
+Klebsiella pneumoniae	Hospital	GY	0.0434310790174483
+Enterobacter roggenkampii	Hospital	GY	0.0175221676084953
+Klebsiella quasipneumoniae	Hospital	GY	0.012517587255836
+Enterobacter mori	Hospital	GY	0.0098571701138027
+Citrobacter freundii	Hospital	GY	0.0137380680832405
+Acinetobacter johnsonii	Hospital	GY	0.0098983512803034
+Pseudomonas aeruginosa	Hospital	GY	0.0130944069442779
+Enterobacter cloacae	Hospital	GY	0.0070409060939107
+Enterobacter hormaechei	Hospital	GY	0.0161746030164465
+Acidovorax temperans	Hospital	GY	0.010031353506
+Aquipseudomonas alcaligenes	Hospital	GY	0.0045801734638369
+Bifidobacterium longum	Hospital	GY	0.0121777546912561
+Enterococcus faecium	Hospital	GY	0.0176121794613113
+Bifidobacterium adolescentis	Hospital	GY	0.0069870267937948
+Citrobacter portucalensis	Hospital	GY	0.0070098398100454
+Cloacibacterium caeni	Hospital	GY	0.003017749619214
+Aeromonas caviae	Hospital	GY	0.0041554384898581
+Acinetobacter baumannii	Hospital	GY	0.0052183421253414
+Moraxella osloensis	Hospital	GY	0.0037352603247704
+Escherichia coli	Hospital	GZ	0.0802895325364568
+Klebsiella pneumoniae	Hospital	GZ	0.047065822282113
+Enterobacter roggenkampii	Hospital	GZ	0.0023739694254278
+Klebsiella quasipneumoniae	Hospital	GZ	0.0134138125451873
+Enterobacter mori	Hospital	GZ	0
+Citrobacter freundii	Hospital	GZ	0.015643428150176
+Acinetobacter johnsonii	Hospital	GZ	0
+Pseudomonas aeruginosa	Hospital	GZ	0.0160635166197511
+Enterobacter cloacae	Hospital	GZ	0.0018700405185735
+Enterobacter hormaechei	Hospital	GZ	0.0061213967683463
+Acidovorax temperans	Hospital	GZ	0.0053694977291592
+Aquipseudomonas alcaligenes	Hospital	GZ	0.0040186227995381
+Bifidobacterium longum	Hospital	GZ	0.0104851075136238
+Enterococcus faecium	Hospital	GZ	0.0130382878167248
+Bifidobacterium adolescentis	Hospital	GZ	0.0078911515699811
+Citrobacter portucalensis	Hospital	GZ	0.0089983019014957
+Cloacibacterium caeni	Hospital	GZ	0.0093223519532822
+Aeromonas caviae	Hospital	GZ	0.0094915051351791
+Acinetobacter baumannii	Hospital	GZ	0.0011999220529753
+Moraxella osloensis	Hospital	GZ	0.0017506700645274
+Escherichia coli	Hospital	HF	0.0688711998181449
+Klebsiella pneumoniae	Hospital	HF	0.0431943410781465
+Enterobacter roggenkampii	Hospital	HF	0.0136068840564356
+Klebsiella quasipneumoniae	Hospital	HF	0.0171885809265772
+Enterobacter mori	Hospital	HF	0.0047050344718238
+Citrobacter freundii	Hospital	HF	0.0077860892861967
+Acinetobacter johnsonii	Hospital	HF	0.0058353009949374
+Pseudomonas aeruginosa	Hospital	HF	0.0112637153011797
+Enterobacter cloacae	Hospital	HF	0.0084657827707083
+Enterobacter hormaechei	Hospital	HF	0.0149288259348402
+Acidovorax temperans	Hospital	HF	0.0095995600160669
+Aquipseudomonas alcaligenes	Hospital	HF	0.0019818173939313
+Bifidobacterium longum	Hospital	HF	0.0145393311230361
+Enterococcus faecium	Hospital	HF	0.0171644790932003
+Bifidobacterium adolescentis	Hospital	HF	0.0106906367254474
+Citrobacter portucalensis	Hospital	HF	0.0028239868614779
+Cloacibacterium caeni	Hospital	HF	0.0040580756748917
+Aeromonas caviae	Hospital	HF	0.0042255606355425
+Acinetobacter baumannii	Hospital	HF	0.0044311033527494
+Moraxella osloensis	Hospital	HF	0.0025375104352082
+Escherichia coli	Hospital	HR	0.0613165695551431
+Klebsiella pneumoniae	Hospital	HR	0.0397342451830796
+Enterobacter roggenkampii	Hospital	HR	0.0020924524125205
+Klebsiella quasipneumoniae	Hospital	HR	0.0040830244647562
+Enterobacter mori	Hospital	HR	0.0001480604086467
+Citrobacter freundii	Hospital	HR	0.0054868608787731
+Acinetobacter johnsonii	Hospital	HR	0.0999064050712366
+Pseudomonas aeruginosa	Hospital	HR	0.0135140262182544
+Enterobacter cloacae	Hospital	HR	0.0004914004914004
+Enterobacter hormaechei	Hospital	HR	0.01019366857225
+Acidovorax temperans	Hospital	HR	0.0066261449420578
+Aquipseudomonas alcaligenes	Hospital	HR	0.0107401592562103
+Bifidobacterium longum	Hospital	HR	0.009814091638836
+Enterococcus faecium	Hospital	HR	0.0161216789798307
+Bifidobacterium adolescentis	Hospital	HR	0.0081377349735741
+Citrobacter portucalensis	Hospital	HR	0.0009409115413811
+Cloacibacterium caeni	Hospital	HR	0.0047530228896838
+Aeromonas caviae	Hospital	HR	0.0067307609159166
+Acinetobacter baumannii	Hospital	HR	0.0097385230246371
+Moraxella osloensis	Hospital	HR	0.0013906236256242
+Escherichia coli	Hospital	NJ	0.0533334629489774
+Klebsiella pneumoniae	Hospital	NJ	0.0299685924041563
+Enterobacter roggenkampii	Hospital	NJ	0.0008781644298406
+Klebsiella quasipneumoniae	Hospital	NJ	0.0059928323936215
+Enterobacter mori	Hospital	NJ	0
+Citrobacter freundii	Hospital	NJ	0.003545610341173
+Acinetobacter johnsonii	Hospital	NJ	0.0034499922516192
+Pseudomonas aeruginosa	Hospital	NJ	0.0244961749428045
+Enterobacter cloacae	Hospital	NJ	0.0039588401329583
+Enterobacter hormaechei	Hospital	NJ	0.0074160376049401
+Acidovorax temperans	Hospital	NJ	0.0096973050895774
+Aquipseudomonas alcaligenes	Hospital	NJ	0.0170842710917014
+Bifidobacterium longum	Hospital	NJ	0.0083654612511199
+Enterococcus faecium	Hospital	NJ	0.0132617707176709
+Bifidobacterium adolescentis	Hospital	NJ	0.0059916656185563
+Citrobacter portucalensis	Hospital	NJ	0.0001197604790419
+Cloacibacterium caeni	Hospital	NJ	0.0049598533458622
+Aeromonas caviae	Hospital	NJ	0.0103363662080717
+Acinetobacter baumannii	Hospital	NJ	0.0035530003132289
+Moraxella osloensis	Hospital	NJ	0.00142862086012
+Escherichia coli	Hospital	SZ	0.0564490687792565
+Klebsiella pneumoniae	Hospital	SZ	0.0366665262864746
+Enterobacter roggenkampii	Hospital	SZ	0.0016548210639626
+Klebsiella quasipneumoniae	Hospital	SZ	0.0108078939546367
+Enterobacter mori	Hospital	SZ	0.0164333468827965
+Citrobacter freundii	Hospital	SZ	0.010130161270828
+Acinetobacter johnsonii	Hospital	SZ	0.0015921597915606
+Pseudomonas aeruginosa	Hospital	SZ	0.0226141088303014
+Enterobacter cloacae	Hospital	SZ	0.0013971164801013
+Enterobacter hormaechei	Hospital	SZ	0.0083168421979333
+Acidovorax temperans	Hospital	SZ	0.0129897264003711
+Aquipseudomonas alcaligenes	Hospital	SZ	0.0102416319784645
+Bifidobacterium longum	Hospital	SZ	0.0072598214850595
+Enterococcus faecium	Hospital	SZ	0.0107146164590773
+Bifidobacterium adolescentis	Hospital	SZ	0.0055597603322274
+Citrobacter portucalensis	Hospital	SZ	0.0006017143781075
+Cloacibacterium caeni	Hospital	SZ	0.0130378121960399
+Aeromonas caviae	Hospital	SZ	0.0151355355821569
+Acinetobacter baumannii	Hospital	SZ	0.003745213407532
+Moraxella osloensis	Hospital	SZ	0.0009397583033681
+Escherichia coli	Hospital	XA	0.0737691272462714
+Klebsiella pneumoniae	Hospital	XA	0.0410199692269453
+Enterobacter roggenkampii	Hospital	XA	0.0006028418815718
+Klebsiella quasipneumoniae	Hospital	XA	0.0054018776662662
+Enterobacter mori	Hospital	XA	0.0006048409021081
+Citrobacter freundii	Hospital	XA	0.014927798136208
+Acinetobacter johnsonii	Hospital	XA	0.0175953603314845
+Pseudomonas aeruginosa	Hospital	XA	0.0124182413433265
+Enterobacter cloacae	Hospital	XA	0.0011869308093578
+Enterobacter hormaechei	Hospital	XA	0.0086739413497145
+Acidovorax temperans	Hospital	XA	0.0050731211705542
+Aquipseudomonas alcaligenes	Hospital	XA	0.0006631777690262
+Bifidobacterium longum	Hospital	XA	0.0165161906760843
+Enterococcus faecium	Hospital	XA	0.0226178934598509
+Bifidobacterium adolescentis	Hospital	XA	0.015740902521352
+Citrobacter portucalensis	Hospital	XA	0.0048642088970052
+Cloacibacterium caeni	Hospital	XA	0.0034404891217379
+Aeromonas caviae	Hospital	XA	0.0027883982211079
+Acinetobacter baumannii	Hospital	XA	0.0062145451409196
+Moraxella osloensis	Hospital	XA	0.0063819667424812
+Escherichia coli	Hospital	XM	0.0369831745066527
+Klebsiella pneumoniae	Hospital	XM	0.0194107549515798
+Enterobacter roggenkampii	Hospital	XM	0.0002662623289447
+Klebsiella quasipneumoniae	Hospital	XM	0.0018620484952241
+Enterobacter mori	Hospital	XM	0.0005337016921235
+Citrobacter freundii	Hospital	XM	0.004054377481538
+Acinetobacter johnsonii	Hospital	XM	0.0028011200698577
+Pseudomonas aeruginosa	Hospital	XM	0.0318687855592478
+Enterobacter cloacae	Hospital	XM	0.0008735070509647
+Enterobacter hormaechei	Hospital	XM	0.0109023070084923
+Acidovorax temperans	Hospital	XM	0.0153403758842274
+Aquipseudomonas alcaligenes	Hospital	XM	0.0076469106508969
+Bifidobacterium longum	Hospital	XM	0.0065104287396397
+Enterococcus faecium	Hospital	XM	0.0106876494858485
+Bifidobacterium adolescentis	Hospital	XM	0.0018266433151976
+Citrobacter portucalensis	Hospital	XM	0.0002597523142682
+Cloacibacterium caeni	Hospital	XM	0.0049880659388927
+Aeromonas caviae	Hospital	XM	0.0081367286630078
+Acinetobacter baumannii	Hospital	XM	0.0069077832449538
+Moraxella osloensis	Hospital	XM	0.0012538093057807
+Escherichia coli	Hospital	ZB	0.0582816590847799
+Klebsiella pneumoniae	Hospital	ZB	0.0394995378259207
+Enterobacter roggenkampii	Hospital	ZB	0.0039724068494226
+Klebsiella quasipneumoniae	Hospital	ZB	0.0084826813508112
+Enterobacter mori	Hospital	ZB	0.0064212581928569
+Citrobacter freundii	Hospital	ZB	0.0103285491242009
+Acinetobacter johnsonii	Hospital	ZB	0.0103893868855366
+Pseudomonas aeruginosa	Hospital	ZB	0.0205118376053128
+Enterobacter cloacae	Hospital	ZB	0.0031769791010441
+Enterobacter hormaechei	Hospital	ZB	0.0137117767638073
+Acidovorax temperans	Hospital	ZB	0.0121457845353641
+Aquipseudomonas alcaligenes	Hospital	ZB	0.0063833587169814
+Bifidobacterium longum	Hospital	ZB	0.0106063628328335
+Enterococcus faecium	Hospital	ZB	0.0131117907353827
+Bifidobacterium adolescentis	Hospital	ZB	0.0106316893924503
+Citrobacter portucalensis	Hospital	ZB	0.0103526056218678
+Cloacibacterium caeni	Hospital	ZB	0.0085816151632692
+Aeromonas caviae	Hospital	ZB	0.0043776137822382
+Acinetobacter baumannii	Hospital	ZB	0.0044756813643502
+Moraxella osloensis	Hospital	ZB	0.0006995387999634
+Escherichia coli	WWTP	BJ	0.0423334449836626
+Klebsiella pneumoniae	WWTP	BJ	0.0240192610654797
+Enterobacter roggenkampii	WWTP	BJ	0.0083837282376329
+Klebsiella quasipneumoniae	WWTP	BJ	0.009758633167415
+Enterobacter mori	WWTP	BJ	0.0144090172790161
+Citrobacter freundii	WWTP	BJ	0.004911254821181
+Acinetobacter johnsonii	WWTP	BJ	0.0121947293763621
+Pseudomonas aeruginosa	WWTP	BJ	0.018972174399423
+Enterobacter cloacae	WWTP	BJ	0.0032620493549142
+Enterobacter hormaechei	WWTP	BJ	0.0069251158640692
+Acidovorax temperans	WWTP	BJ	0.0132463245535272
+Aquipseudomonas alcaligenes	WWTP	BJ	0.0253510367238656
+Bifidobacterium longum	WWTP	BJ	0.0051952161952617
+Enterococcus faecium	WWTP	BJ	0.0037400781018111
+Bifidobacterium adolescentis	WWTP	BJ	0.0059487577468364
+Citrobacter portucalensis	WWTP	BJ	0.0026927822957552
+Cloacibacterium caeni	WWTP	BJ	0.0099094981375803
+Aeromonas caviae	WWTP	BJ	0.0080627838966016
+Acinetobacter baumannii	WWTP	BJ	0.0149215577944684
+Moraxella osloensis	WWTP	BJ	0.0031656650170096
+Escherichia coli	WWTP	CQ	0.0464669504116362
+Klebsiella pneumoniae	WWTP	CQ	0.0281818081528591
+Enterobacter roggenkampii	WWTP	CQ	0.0148441913535997
+Klebsiella quasipneumoniae	WWTP	CQ	0.0164347093869231
+Enterobacter mori	WWTP	CQ	0.0167568625617781
+Citrobacter freundii	WWTP	CQ	0.0065109185230133
+Acinetobacter johnsonii	WWTP	CQ	0.0171912552306135
+Pseudomonas aeruginosa	WWTP	CQ	0.0125186719749952
+Enterobacter cloacae	WWTP	CQ	0.0086404049105577
+Enterobacter hormaechei	WWTP	CQ	0.0080833454816885
+Acidovorax temperans	WWTP	CQ	0.0148954552373687
+Aquipseudomonas alcaligenes	WWTP	CQ	0.0124529294423207
+Bifidobacterium longum	WWTP	CQ	0.0093251198798586
+Enterococcus faecium	WWTP	CQ	0.008355352204784
+Bifidobacterium adolescentis	WWTP	CQ	0.0052060581060273
+Citrobacter portucalensis	WWTP	CQ	0.003108567635302
+Cloacibacterium caeni	WWTP	CQ	0.0079345741127516
+Aeromonas caviae	WWTP	CQ	0.0052486942896044
+Acinetobacter baumannii	WWTP	CQ	0.0057836708587059
+Moraxella osloensis	WWTP	CQ	0.0068580997277014
+Escherichia coli	WWTP	GY	0.0448580546163618
+Klebsiella pneumoniae	WWTP	GY	0.0192725218957159
+Enterobacter roggenkampii	WWTP	GY	0.0068349103476161
+Klebsiella quasipneumoniae	WWTP	GY	0.0050335636889594
+Enterobacter mori	WWTP	GY	0.0077509552058357
+Citrobacter freundii	WWTP	GY	0.0048332450516009
+Acinetobacter johnsonii	WWTP	GY	0.0379877487347358
+Pseudomonas aeruginosa	WWTP	GY	0.0148080990125526
+Enterobacter cloacae	WWTP	GY	0.0029372570517744
+Enterobacter hormaechei	WWTP	GY	0.0072835260463666
+Acidovorax temperans	WWTP	GY	0.0209967069839956
+Aquipseudomonas alcaligenes	WWTP	GY	0.0088479895024208
+Bifidobacterium longum	WWTP	GY	0.0067970893322556
+Enterococcus faecium	WWTP	GY	0.0059170586145053
+Bifidobacterium adolescentis	WWTP	GY	0.0034652511301699
+Citrobacter portucalensis	WWTP	GY	0.0020429371620782
+Cloacibacterium caeni	WWTP	GY	0.0073825856856698
+Aeromonas caviae	WWTP	GY	0.005694757595948
+Acinetobacter baumannii	WWTP	GY	0.0044301172015731
+Moraxella osloensis	WWTP	GY	0.0067461903829662
+Escherichia coli	WWTP	GZ	0.0542690456391053
+Klebsiella pneumoniae	WWTP	GZ	0.0398822236993586
+Enterobacter roggenkampii	WWTP	GZ	0.0381853169894374
+Klebsiella quasipneumoniae	WWTP	GZ	0.0406739785555791
+Enterobacter mori	WWTP	GZ	0.0247736800433988
+Citrobacter freundii	WWTP	GZ	0.005511975398154
+Acinetobacter johnsonii	WWTP	GZ	0.0014866840483416
+Pseudomonas aeruginosa	WWTP	GZ	0.0155702958705922
+Enterobacter cloacae	WWTP	GZ	0.0215937575205786
+Enterobacter hormaechei	WWTP	GZ	0.0076685841154295
+Acidovorax temperans	WWTP	GZ	0.0164342468569937
+Aquipseudomonas alcaligenes	WWTP	GZ	0.0161283943227803
+Bifidobacterium longum	WWTP	GZ	0.0054399827697277
+Enterococcus faecium	WWTP	GZ	0.0037262794285277
+Bifidobacterium adolescentis	WWTP	GZ	0.0041287691599917
+Citrobacter portucalensis	WWTP	GZ	0.0042206559411689
+Cloacibacterium caeni	WWTP	GZ	0.0119822487271429
+Aeromonas caviae	WWTP	GZ	0.0092489423240419
+Acinetobacter baumannii	WWTP	GZ	0.004345564486459
+Moraxella osloensis	WWTP	GZ	0.0035607856243314
+Escherichia coli	WWTP	HF	0.0623325677793039
+Klebsiella pneumoniae	WWTP	HF	0.0411936167833059
+Enterobacter roggenkampii	WWTP	HF	0.0272617565983302
+Klebsiella quasipneumoniae	WWTP	HF	0.0156314222702593
+Enterobacter mori	WWTP	HF	0.0338416881123338
+Citrobacter freundii	WWTP	HF	0.0152478957393993
+Acinetobacter johnsonii	WWTP	HF	0.0180458745813058
+Pseudomonas aeruginosa	WWTP	HF	0.00858882362675
+Enterobacter cloacae	WWTP	HF	0.0089885809182041
+Enterobacter hormaechei	WWTP	HF	0.0096036348496834
+Acidovorax temperans	WWTP	HF	0.0116528111986892
+Aquipseudomonas alcaligenes	WWTP	HF	0.0075012639634014
+Bifidobacterium longum	WWTP	HF	0.0118849773163426
+Enterococcus faecium	WWTP	HF	0.0076929312517611
+Bifidobacterium adolescentis	WWTP	HF	0.0095720827316729
+Citrobacter portucalensis	WWTP	HF	0.0055792321023319
+Cloacibacterium caeni	WWTP	HF	0.0066849266072702
+Aeromonas caviae	WWTP	HF	0.0052064138278556
+Acinetobacter baumannii	WWTP	HF	0.0058663932432889
+Moraxella osloensis	WWTP	HF	0.0070000346817151
+Escherichia coli	WWTP	HK	0.0551858416034087
+Klebsiella pneumoniae	WWTP	HK	0.043095105167217
+Enterobacter roggenkampii	WWTP	HK	0.0389771748291951
+Klebsiella quasipneumoniae	WWTP	HK	0.0377659784192558
+Enterobacter mori	WWTP	HK	0.0210144085852495
+Citrobacter freundii	WWTP	HK	0.0057909169232296
+Acinetobacter johnsonii	WWTP	HK	0.0034850680911313
+Pseudomonas aeruginosa	WWTP	HK	0.0130036919781909
+Enterobacter cloacae	WWTP	HK	0.0247480034672151
+Enterobacter hormaechei	WWTP	HK	0.0092061198860666
+Acidovorax temperans	WWTP	HK	0.0088436787056118
+Aquipseudomonas alcaligenes	WWTP	HK	0.0080526611181875
+Bifidobacterium longum	WWTP	HK	0.0108025515228537
+Enterococcus faecium	WWTP	HK	0.0043276504250506
+Bifidobacterium adolescentis	WWTP	HK	0.007978299430818
+Citrobacter portucalensis	WWTP	HK	0.0033580192635118
+Cloacibacterium caeni	WWTP	HK	0.0103697586908809
+Aeromonas caviae	WWTP	HK	0.0067210374983764
+Acinetobacter baumannii	WWTP	HK	0.005654988046745
+Moraxella osloensis	WWTP	HK	0.0057992911051755
+Escherichia coli	WWTP	HR	0.0550475408050085
+Klebsiella pneumoniae	WWTP	HR	0.0332447201955535
+Enterobacter roggenkampii	WWTP	HR	0.0142802009940318
+Klebsiella quasipneumoniae	WWTP	HR	0.0108253334083255
+Enterobacter mori	WWTP	HR	0.0249454709754155
+Citrobacter freundii	WWTP	HR	0.0103058446518316
+Acinetobacter johnsonii	WWTP	HR	0.0112412810067693
+Pseudomonas aeruginosa	WWTP	HR	0.0109330983775184
+Enterobacter cloacae	WWTP	HR	0.0033657785054026
+Enterobacter hormaechei	WWTP	HR	0.008595817601577
+Acidovorax temperans	WWTP	HR	0.0080735269381282
+Aquipseudomonas alcaligenes	WWTP	HR	0.0022972596806536
+Bifidobacterium longum	WWTP	HR	0.0083728579049544
+Enterococcus faecium	WWTP	HR	0.0089840570328354
+Bifidobacterium adolescentis	WWTP	HR	0.0088163324276972
+Citrobacter portucalensis	WWTP	HR	0.0045920570936111
+Cloacibacterium caeni	WWTP	HR	0.0062529377535283
+Aeromonas caviae	WWTP	HR	0.0074747918309908
+Acinetobacter baumannii	WWTP	HR	0.0042296659304938
+Moraxella osloensis	WWTP	HR	0.0063904098519073
+Escherichia coli	WWTP	NJ	0.0512512923306047
+Klebsiella pneumoniae	WWTP	NJ	0.0326891331131173
+Enterobacter roggenkampii	WWTP	NJ	0.0186868395573854
+Klebsiella quasipneumoniae	WWTP	NJ	0.0175441530900198
+Enterobacter mori	WWTP	NJ	0.0199060442487601
+Citrobacter freundii	WWTP	NJ	0.0051204931075434
+Acinetobacter johnsonii	WWTP	NJ	0.0181717117665378
+Pseudomonas aeruginosa	WWTP	NJ	0.0125533776979853
+Enterobacter cloacae	WWTP	NJ	0.012937929723262
+Enterobacter hormaechei	WWTP	NJ	0.006957567909763
+Acidovorax temperans	WWTP	NJ	0.0127355036257087
+Aquipseudomonas alcaligenes	WWTP	NJ	0.0063491129355697
+Bifidobacterium longum	WWTP	NJ	0.0110788702491747
+Enterococcus faecium	WWTP	NJ	0.0071677142467035
+Bifidobacterium adolescentis	WWTP	NJ	0.0089108309716158
+Citrobacter portucalensis	WWTP	NJ	0.0024504198932878
+Cloacibacterium caeni	WWTP	NJ	0.0062376019883567
+Aeromonas caviae	WWTP	NJ	0.0058018367974882
+Acinetobacter baumannii	WWTP	NJ	0.0038675290228454
+Moraxella osloensis	WWTP	NJ	0.0066479582450647
+Escherichia coli	WWTP	SZ	0.0451382493922368
+Klebsiella pneumoniae	WWTP	SZ	0.0326078073931546
+Enterobacter roggenkampii	WWTP	SZ	0.0311432950573972
+Klebsiella quasipneumoniae	WWTP	SZ	0.0291208422395154
+Enterobacter mori	WWTP	SZ	0.0232340177773667
+Citrobacter freundii	WWTP	SZ	0.005008284468095
+Acinetobacter johnsonii	WWTP	SZ	0.0069900978001865
+Pseudomonas aeruginosa	WWTP	SZ	0.012467701864654
+Enterobacter cloacae	WWTP	SZ	0.0156162809927149
+Enterobacter hormaechei	WWTP	SZ	0.0068721941284554
+Acidovorax temperans	WWTP	SZ	0.0136412968711455
+Aquipseudomonas alcaligenes	WWTP	SZ	0.0213653317124431
+Bifidobacterium longum	WWTP	SZ	0.0046323479672248
+Enterococcus faecium	WWTP	SZ	0.0022879492965135
+Bifidobacterium adolescentis	WWTP	SZ	0.003655737964148
+Citrobacter portucalensis	WWTP	SZ	0.0014921939100926
+Cloacibacterium caeni	WWTP	SZ	0.0124145752362504
+Aeromonas caviae	WWTP	SZ	0.0111325513241356
+Acinetobacter baumannii	WWTP	SZ	0.0043740737838741
+Moraxella osloensis	WWTP	SZ	0.0057606767951993
+Escherichia coli	WWTP	XA	0.0591098197667025
+Klebsiella pneumoniae	WWTP	XA	0.0328977068208726
+Enterobacter roggenkampii	WWTP	XA	0.0101516950253086
+Klebsiella quasipneumoniae	WWTP	XA	0.0124746045951889
+Enterobacter mori	WWTP	XA	0.0187002599938443
+Citrobacter freundii	WWTP	XA	0.0219326454956493
+Acinetobacter johnsonii	WWTP	XA	0.0194093753655613
+Pseudomonas aeruginosa	WWTP	XA	0.008580869549365
+Enterobacter cloacae	WWTP	XA	0.0067016299236394
+Enterobacter hormaechei	WWTP	XA	0.0092753543643546
+Acidovorax temperans	WWTP	XA	0.0087209453500829
+Aquipseudomonas alcaligenes	WWTP	XA	0.0004423486389205
+Bifidobacterium longum	WWTP	XA	0.0142347462265489
+Enterococcus faecium	WWTP	XA	0.0175508275593312
+Bifidobacterium adolescentis	WWTP	XA	0.0149539802752046
+Citrobacter portucalensis	WWTP	XA	0.0107913965500363
+Cloacibacterium caeni	WWTP	XA	0.0038793664825919
+Aeromonas caviae	WWTP	XA	0.0034455217136493
+Acinetobacter baumannii	WWTP	XA	0.0042979035065205
+Moraxella osloensis	WWTP	XA	0.0101888671852833
+Escherichia coli	WWTP	XM	0.061077396270478
+Klebsiella pneumoniae	WWTP	XM	0.0390414139822136
+Enterobacter roggenkampii	WWTP	XM	0.0259006232864298
+Klebsiella quasipneumoniae	WWTP	XM	0.026543890698138
+Enterobacter mori	WWTP	XM	0.0226780096917394
+Citrobacter freundii	WWTP	XM	0.0082779376237864
+Acinetobacter johnsonii	WWTP	XM	0.0055408493778226
+Pseudomonas aeruginosa	WWTP	XM	0.0149171657161695
+Enterobacter cloacae	WWTP	XM	0.007710900358705
+Enterobacter hormaechei	WWTP	XM	0.0077583189295033
+Acidovorax temperans	WWTP	XM	0.0117845771031495
+Aquipseudomonas alcaligenes	WWTP	XM	0.0174038238401616
+Bifidobacterium longum	WWTP	XM	0.0082275464887128
+Enterococcus faecium	WWTP	XM	0.00316490849879
+Bifidobacterium adolescentis	WWTP	XM	0.0074862296029408
+Citrobacter portucalensis	WWTP	XM	0.0036829270048685
+Cloacibacterium caeni	WWTP	XM	0.0125439855657994
+Aeromonas caviae	WWTP	XM	0.0098536538480094
+Acinetobacter baumannii	WWTP	XM	0.0024135372196873
+Moraxella osloensis	WWTP	XM	0.0032258536514911
+Escherichia coli	WWTP	ZB	0.0470088501221074
+Klebsiella pneumoniae	WWTP	ZB	0.0340506287391988
+Enterobacter roggenkampii	WWTP	ZB	0.0088767522535033
+Klebsiella quasipneumoniae	WWTP	ZB	0.0103045444410189
+Enterobacter mori	WWTP	ZB	0.0082016341392587
+Citrobacter freundii	WWTP	ZB	0.0107207457021576
+Acinetobacter johnsonii	WWTP	ZB	0.0151445165148745
+Pseudomonas aeruginosa	WWTP	ZB	0.0139316029769301
+Enterobacter cloacae	WWTP	ZB	0.0048622767049985
+Enterobacter hormaechei	WWTP	ZB	0.0123397583882231
+Acidovorax temperans	WWTP	ZB	0.0116412290729602
+Aquipseudomonas alcaligenes	WWTP	ZB	0.0098009779399874
+Bifidobacterium longum	WWTP	ZB	0.0116558142220015
+Enterococcus faecium	WWTP	ZB	0.0071140266769606
+Bifidobacterium adolescentis	WWTP	ZB	0.0123521767422432
+Citrobacter portucalensis	WWTP	ZB	0.0072269736604124
+Cloacibacterium caeni	WWTP	ZB	0.0092622811616842
+Aeromonas caviae	WWTP	ZB	0.0043108717825082
+Acinetobacter baumannii	WWTP	ZB	0.0033897982039357
+Moraxella osloensis	WWTP	ZB	0.0019776517847143
+Escherichia coli	Community	BJ	0.0473236411985854
+Klebsiella pneumoniae	Community	BJ	0.0304133780048611
+Enterobacter roggenkampii	Community	BJ	0.006801610265249
+Klebsiella quasipneumoniae	Community	BJ	0.0146544101945267
+Enterobacter mori	Community	BJ	0.0059615057881547
+Citrobacter freundii	Community	BJ	0.0036578531872359
+Acinetobacter johnsonii	Community	BJ	0.0078036329068095
+Pseudomonas aeruginosa	Community	BJ	0.0171503657148108
+Enterobacter cloacae	Community	BJ	0.0055056601495231
+Enterobacter hormaechei	Community	BJ	0.0072258432812778
+Acidovorax temperans	Community	BJ	0.0118949029411685
+Aquipseudomonas alcaligenes	Community	BJ	0.0243976860223758
+Bifidobacterium longum	Community	BJ	0.0079412896743576
+Enterococcus faecium	Community	BJ	0.0071388911322044
+Bifidobacterium adolescentis	Community	BJ	0.0068613933347739
+Citrobacter portucalensis	Community	BJ	0.0017709162694503
+Cloacibacterium caeni	Community	BJ	0.0096819472357232
+Aeromonas caviae	Community	BJ	0.0080658787341257
+Acinetobacter baumannii	Community	BJ	0.0168393506692124
+Moraxella osloensis	Community	BJ	0.0018303814790143
+Escherichia coli	Community	CQ	0.0443084203974489
+Klebsiella pneumoniae	Community	CQ	0.0315370812829979
+Enterobacter roggenkampii	Community	CQ	0.0315980854058134
+Klebsiella quasipneumoniae	Community	CQ	0.0334639230827694
+Enterobacter mori	Community	CQ	0.025907233751889
+Citrobacter freundii	Community	CQ	0.0102201876354576
+Acinetobacter johnsonii	Community	CQ	0.0151975557537045
+Pseudomonas aeruginosa	Community	CQ	0.0099866592982567
+Enterobacter cloacae	Community	CQ	0.0396964132306418
+Enterobacter hormaechei	Community	CQ	0.0077990528576937
+Acidovorax temperans	Community	CQ	0.0067173325735573
+Aquipseudomonas alcaligenes	Community	CQ	0.0070339912125052
+Bifidobacterium longum	Community	CQ	0.0092099818580069
+Enterococcus faecium	Community	CQ	0.0062419832919194
+Bifidobacterium adolescentis	Community	CQ	0.0061908784986724
+Citrobacter portucalensis	Community	CQ	0.0067641326965159
+Cloacibacterium caeni	Community	CQ	0.0040571404275816
+Aeromonas caviae	Community	CQ	0.0048332895401236
+Acinetobacter baumannii	Community	CQ	0.0053164228066296
+Moraxella osloensis	Community	CQ	0.0069600751902262
+Escherichia coli	Community	GY	0.0988872771988741
+Klebsiella pneumoniae	Community	GY	0.0450256867082676
+Enterobacter roggenkampii	Community	GY	0.0073755424774939
+Klebsiella quasipneumoniae	Community	GY	0.0089699587769106
+Enterobacter mori	Community	GY	0.0033050586787798
+Citrobacter freundii	Community	GY	0.0086733003298036
+Acinetobacter johnsonii	Community	GY	0.0123360239985304
+Pseudomonas aeruginosa	Community	GY	0.0126864668812977
+Enterobacter cloacae	Community	GY	0.0029756053487279
+Enterobacter hormaechei	Community	GY	0.0108676219568394
+Acidovorax temperans	Community	GY	0.0113946423443887
+Aquipseudomonas alcaligenes	Community	GY	0.0122459052901347
+Bifidobacterium longum	Community	GY	0.0133387274633492
+Enterococcus faecium	Community	GY	0.0108244039281779
+Bifidobacterium adolescentis	Community	GY	0.0086304608985646
+Citrobacter portucalensis	Community	GY	0.0049483654165969
+Cloacibacterium caeni	Community	GY	0.0045230787845307
+Aeromonas caviae	Community	GY	0.0051004125472675
+Acinetobacter baumannii	Community	GY	0.0037913143929854
+Moraxella osloensis	Community	GY	0.0048911800955249
+Escherichia coli	Community	GZ	0.026781259355646
+Klebsiella pneumoniae	Community	GZ	0.0158981130337656
+Enterobacter roggenkampii	Community	GZ	0.0285066939288712
+Klebsiella quasipneumoniae	Community	GZ	0.0121264261327051
+Enterobacter mori	Community	GZ	0.0042889525702404
+Citrobacter freundii	Community	GZ	0.0202509616214704
+Acinetobacter johnsonii	Community	GZ	0.0137495159898604
+Pseudomonas aeruginosa	Community	GZ	0.0154189276377436
+Enterobacter cloacae	Community	GZ	0.0112992094009332
+Enterobacter hormaechei	Community	GZ	0.0240446283075114
+Acidovorax temperans	Community	GZ	0.0117444572053902
+Aquipseudomonas alcaligenes	Community	GZ	0.0359025644340426
+Bifidobacterium longum	Community	GZ	0.0020357495789664
+Enterococcus faecium	Community	GZ	0.0028489359333027
+Bifidobacterium adolescentis	Community	GZ	0.0021069077344913
+Citrobacter portucalensis	Community	GZ	0.0011953430916984
+Cloacibacterium caeni	Community	GZ	0.016661554631053
+Aeromonas caviae	Community	GZ	0.025160794631513
+Acinetobacter baumannii	Community	GZ	0.001077191575542
+Moraxella osloensis	Community	GZ	0.0046125745943264
+Escherichia coli	Community	HF	0.0878733820582681
+Klebsiella pneumoniae	Community	HF	0.0469419103328128
+Enterobacter roggenkampii	Community	HF	0.0324478185332271
+Klebsiella quasipneumoniae	Community	HF	0.0172450018718029
+Enterobacter mori	Community	HF	0.0119815520218971
+Citrobacter freundii	Community	HF	0.029223167615194
+Acinetobacter johnsonii	Community	HF	0.0057817682987309
+Pseudomonas aeruginosa	Community	HF	0.0074101563341501
+Enterobacter cloacae	Community	HF	0.0096875130512761
+Enterobacter hormaechei	Community	HF	0.0160628761054217
+Acidovorax temperans	Community	HF	0.0083300053654783
+Aquipseudomonas alcaligenes	Community	HF	0.0089216233548999
+Bifidobacterium longum	Community	HF	0.0156438248932833
+Enterococcus faecium	Community	HF	0.0118125920180548
+Bifidobacterium adolescentis	Community	HF	0.0124003049633238
+Citrobacter portucalensis	Community	HF	0.0109600291677206
+Cloacibacterium caeni	Community	HF	0.0031808134104284
+Aeromonas caviae	Community	HF	0.0050879694900682
+Acinetobacter baumannii	Community	HF	0.0036289936161633
+Moraxella osloensis	Community	HF	0.0057845626454246
+Escherichia coli	Community	HR	0.0424783460729214
+Klebsiella pneumoniae	Community	HR	0.0326458829993028
+Enterobacter roggenkampii	Community	HR	0.029453077847755
+Klebsiella quasipneumoniae	Community	HR	0.006721588901356
+Enterobacter mori	Community	HR	0.0005957946589876
+Citrobacter freundii	Community	HR	0.021127284177763
+Acinetobacter johnsonii	Community	HR	0.0202667674780086
+Pseudomonas aeruginosa	Community	HR	0.0153586127710935
+Enterobacter cloacae	Community	HR	0.0070006062490927
+Enterobacter hormaechei	Community	HR	0.0204220543249054
+Acidovorax temperans	Community	HR	0.0093804119903673
+Aquipseudomonas alcaligenes	Community	HR	0.0116426642020778
+Bifidobacterium longum	Community	HR	0.0083119538947883
+Enterococcus faecium	Community	HR	0.005969418645073
+Bifidobacterium adolescentis	Community	HR	0.0076067159995201
+Citrobacter portucalensis	Community	HR	0.0061314146235974
+Cloacibacterium caeni	Community	HR	0.002171830426369
+Aeromonas caviae	Community	HR	0.00522595021424
+Acinetobacter baumannii	Community	HR	0.0051678166284806
+Moraxella osloensis	Community	HR	0.0037065316885611
+Escherichia coli	Community	NJ	0.0811152422708008
+Klebsiella pneumoniae	Community	NJ	0.0577678401565072
+Enterobacter roggenkampii	Community	NJ	0.0155137769818632
+Klebsiella quasipneumoniae	Community	NJ	0.0128332254289204
+Enterobacter mori	Community	NJ	0.0040554505192467
+Citrobacter freundii	Community	NJ	0.0104711973991931
+Acinetobacter johnsonii	Community	NJ	0.0074502086630028
+Pseudomonas aeruginosa	Community	NJ	0.0113796471013619
+Enterobacter cloacae	Community	NJ	0.0044725941790069
+Enterobacter hormaechei	Community	NJ	0.0177302803270246
+Acidovorax temperans	Community	NJ	0.0093572712045377
+Aquipseudomonas alcaligenes	Community	NJ	0.006374592460416
+Bifidobacterium longum	Community	NJ	0.0172581280211594
+Enterococcus faecium	Community	NJ	0.015807305356685
+Bifidobacterium adolescentis	Community	NJ	0.0133751825869918
+Citrobacter portucalensis	Community	NJ	0.0051926141349369
+Cloacibacterium caeni	Community	NJ	0.0034417856927287
+Aeromonas caviae	Community	NJ	0.0035676123649151
+Acinetobacter baumannii	Community	NJ	0.0039594872830118
+Moraxella osloensis	Community	NJ	0.0056103185391391
+Escherichia coli	Community	SZ	0.0580685091578171
+Klebsiella pneumoniae	Community	SZ	0.041069149196737
+Enterobacter roggenkampii	Community	SZ	0.0210661089000976
+Klebsiella quasipneumoniae	Community	SZ	0.0169162901135505
+Enterobacter mori	Community	SZ	0.0135692398390479
+Citrobacter freundii	Community	SZ	0.0096981734999408
+Acinetobacter johnsonii	Community	SZ	0.0074196353521584
+Pseudomonas aeruginosa	Community	SZ	0.0122361271926967
+Enterobacter cloacae	Community	SZ	0.0055906413818746
+Enterobacter hormaechei	Community	SZ	0.0091365870940277
+Acidovorax temperans	Community	SZ	0.0137266716263337
+Aquipseudomonas alcaligenes	Community	SZ	0.027531821817553
+Bifidobacterium longum	Community	SZ	0.0087113263794253
+Enterococcus faecium	Community	SZ	0.001882603605963
+Bifidobacterium adolescentis	Community	SZ	0.0074501326928542
+Citrobacter portucalensis	Community	SZ	0.0040877438960282
+Cloacibacterium caeni	Community	SZ	0.0115500820018998
+Aeromonas caviae	Community	SZ	0.0130393840049069
+Acinetobacter baumannii	Community	SZ	0.0083752315825911
+Moraxella osloensis	Community	SZ	0.0059910039181247
+Escherichia coli	Community	XA	0.0828934282399997
+Klebsiella pneumoniae	Community	XA	0.0469218351393027
+Enterobacter roggenkampii	Community	XA	0.0045162573992221
+Klebsiella quasipneumoniae	Community	XA	0.0074463899253142
+Enterobacter mori	Community	XA	0.0023327344997745
+Citrobacter freundii	Community	XA	0.017627214900569
+Acinetobacter johnsonii	Community	XA	0.0119102645510151
+Pseudomonas aeruginosa	Community	XA	0.0085941145789314
+Enterobacter cloacae	Community	XA	0.0026481762817031
+Enterobacter hormaechei	Community	XA	0.010691914085303
+Acidovorax temperans	Community	XA	0.0032001286051791
+Aquipseudomonas alcaligenes	Community	XA	0.0002431179281155
+Bifidobacterium longum	Community	XA	0.0201655294986571
+Enterococcus faecium	Community	XA	0.0230500607803902
+Bifidobacterium adolescentis	Community	XA	0.0198057593361105
+Citrobacter portucalensis	Community	XA	0.0058013168458772
+Cloacibacterium caeni	Community	XA	0.0009710349635491
+Aeromonas caviae	Community	XA	0.0039302987348118
+Acinetobacter baumannii	Community	XA	0.0026815886830194
+Moraxella osloensis	Community	XA	0.007909595674045
+Escherichia coli	Community	XM	0.0577111475583445
+Klebsiella pneumoniae	Community	XM	0.0445655080192468
+Enterobacter roggenkampii	Community	XM	0.0351829516698117
+Klebsiella quasipneumoniae	Community	XM	0.0258686085114268
+Enterobacter mori	Community	XM	0.02820899317359
+Citrobacter freundii	Community	XM	0.0143919087022828
+Acinetobacter johnsonii	Community	XM	0.0039963855004041
+Pseudomonas aeruginosa	Community	XM	0.0149370909343453
+Enterobacter cloacae	Community	XM	0.0078800182146937
+Enterobacter hormaechei	Community	XM	0.0082840619099966
+Acidovorax temperans	Community	XM	0.0082997871212003
+Aquipseudomonas alcaligenes	Community	XM	0.0147203078413561
+Bifidobacterium longum	Community	XM	0.0080034867173845
+Enterococcus faecium	Community	XM	0.0029281228316565
+Bifidobacterium adolescentis	Community	XM	0.0070047740925626
+Citrobacter portucalensis	Community	XM	0.0053117636803636
+Cloacibacterium caeni	Community	XM	0.0079746479142975
+Aeromonas caviae	Community	XM	0.0111202703180685
+Acinetobacter baumannii	Community	XM	0.0029305623524685
+Moraxella osloensis	Community	XM	0.0028563584413003
+Escherichia coli	Community	ZB	0.0675600766221465
+Klebsiella pneumoniae	Community	ZB	0.0459059697000902
+Enterobacter roggenkampii	Community	ZB	0.0198487385356429
+Klebsiella quasipneumoniae	Community	ZB	0.0093522839995412
+Enterobacter mori	Community	ZB	0.0012359605788885
+Citrobacter freundii	Community	ZB	0.0172662245949586
+Acinetobacter johnsonii	Community	ZB	0.0123475282957622
+Pseudomonas aeruginosa	Community	ZB	0.0139050104133782
+Enterobacter cloacae	Community	ZB	0.0080886657407578
+Enterobacter hormaechei	Community	ZB	0.0280828561416873
+Acidovorax temperans	Community	ZB	0.0079674390580472
+Aquipseudomonas alcaligenes	Community	ZB	0.0122468049784404
+Bifidobacterium longum	Community	ZB	0.0134791266740997
+Enterococcus faecium	Community	ZB	0.0114612705520746
+Bifidobacterium adolescentis	Community	ZB	0.0116354141361984
+Citrobacter portucalensis	Community	ZB	0.0103012288831734
+Cloacibacterium caeni	Community	ZB	0.005179341981093
+Aeromonas caviae	Community	ZB	0.0045520775269569
+Acinetobacter baumannii	Community	ZB	0.004426321658849
+Moraxella osloensis	Community	ZB	0.0026371377920094
+Escherichia coli	Wet market	BJ	0.0361616724128486
+Klebsiella pneumoniae	Wet market	BJ	0.0217546316002474
+Enterobacter roggenkampii	Wet market	BJ	0.0151737288563697
+Klebsiella quasipneumoniae	Wet market	BJ	0.0158664546878614
+Enterobacter mori	Wet market	BJ	0.0163856158028769
+Citrobacter freundii	Wet market	BJ	0.0032202396715814
+Acinetobacter johnsonii	Wet market	BJ	0.0089758532579407
+Pseudomonas aeruginosa	Wet market	BJ	0.0166037888281407
+Enterobacter cloacae	Wet market	BJ	0.0061708183706715
+Enterobacter hormaechei	Wet market	BJ	0.0060489289124336
+Acidovorax temperans	Wet market	BJ	0.0141531199075366
+Aquipseudomonas alcaligenes	Wet market	BJ	0.0159002898207094
+Bifidobacterium longum	Wet market	BJ	0.0049234639176247
+Enterococcus faecium	Wet market	BJ	0.0037794548593873
+Bifidobacterium adolescentis	Wet market	BJ	0.0047151167936862
+Citrobacter portucalensis	Wet market	BJ	0.0010759069393662
+Cloacibacterium caeni	Wet market	BJ	0.0100603542214831
+Aeromonas caviae	Wet market	BJ	0.0077182759017788
+Acinetobacter baumannii	Wet market	BJ	0.0168156209216298
+Moraxella osloensis	Wet market	BJ	0.0028501228041719
+Escherichia coli	Wet market	CQ	0.0327550276839131
+Klebsiella pneumoniae	Wet market	CQ	0.018173211260762
+Enterobacter roggenkampii	Wet market	CQ	0.0134164465061263
+Klebsiella quasipneumoniae	Wet market	CQ	0.005172711723981
+Enterobacter mori	Wet market	CQ	0.0071566320597143
+Citrobacter freundii	Wet market	CQ	0.0198134379082707
+Acinetobacter johnsonii	Wet market	CQ	0.0203376386846029
+Pseudomonas aeruginosa	Wet market	CQ	0.0116142278981661
+Enterobacter cloacae	Wet market	CQ	0.0069685312219359
+Enterobacter hormaechei	Wet market	CQ	0.0082431176121046
+Acidovorax temperans	Wet market	CQ	0.0135658195188025
+Aquipseudomonas alcaligenes	Wet market	CQ	0.0057544279061805
+Bifidobacterium longum	Wet market	CQ	0.0046749810555171
+Enterococcus faecium	Wet market	CQ	0.0052038579589666
+Bifidobacterium adolescentis	Wet market	CQ	0.000790706844015
+Citrobacter portucalensis	Wet market	CQ	0.0117038670814743
+Cloacibacterium caeni	Wet market	CQ	0.0044498952899556
+Aeromonas caviae	Wet market	CQ	0.002231214211099
+Acinetobacter baumannii	Wet market	CQ	0.0083635723150013
+Moraxella osloensis	Wet market	CQ	0.0099755345973562
+Escherichia coli	Wet market	GY	0.0581593602734485
+Klebsiella pneumoniae	Wet market	GY	0.0187228936530176
+Enterobacter roggenkampii	Wet market	GY	0.0061421627010249
+Klebsiella quasipneumoniae	Wet market	GY	0.0029457018644463
+Enterobacter mori	Wet market	GY	0.0017807179137411
+Citrobacter freundii	Wet market	GY	0.0202039144710642
+Acinetobacter johnsonii	Wet market	GY	0.014392142346923
+Pseudomonas aeruginosa	Wet market	GY	0.0079987260336409
+Enterobacter cloacae	Wet market	GY	0.0028960769078362
+Enterobacter hormaechei	Wet market	GY	0.0093039986089366
+Acidovorax temperans	Wet market	GY	0.0063825763727053
+Aquipseudomonas alcaligenes	Wet market	GY	0.0019855488207976
+Bifidobacterium longum	Wet market	GY	0.0049172551519133
+Enterococcus faecium	Wet market	GY	0.0114590123436399
+Bifidobacterium adolescentis	Wet market	GY	0.0042033973875113
+Citrobacter portucalensis	Wet market	GY	0.0086854616867477
+Cloacibacterium caeni	Wet market	GY	0.0013651097835504
+Aeromonas caviae	Wet market	GY	0.0042143953855245
+Acinetobacter baumannii	Wet market	GY	0.0048723960227539
+Moraxella osloensis	Wet market	GY	0.0061024051052798
+Escherichia coli	Wet market	GZ	0.0663943426231542
+Klebsiella pneumoniae	Wet market	GZ	0.0086918778134506
+Enterobacter roggenkampii	Wet market	GZ	0
+Klebsiella quasipneumoniae	Wet market	GZ	0.0027954663664965
+Enterobacter mori	Wet market	GZ	0.0003663003663003
+Citrobacter freundii	Wet market	GZ	0.0184555043256036
+Acinetobacter johnsonii	Wet market	GZ	0.0010042205781703
+Pseudomonas aeruginosa	Wet market	GZ	0.007669611614369
+Enterobacter cloacae	Wet market	GZ	0
+Enterobacter hormaechei	Wet market	GZ	0.0098298286282185
+Acidovorax temperans	Wet market	GZ	0.005525229157786
+Aquipseudomonas alcaligenes	Wet market	GZ	0
+Bifidobacterium longum	Wet market	GZ	0
+Enterococcus faecium	Wet market	GZ	0.011829489503968
+Bifidobacterium adolescentis	Wet market	GZ	0
+Citrobacter portucalensis	Wet market	GZ	0.0178983569845296
+Cloacibacterium caeni	Wet market	GZ	0.008786324479614
+Aeromonas caviae	Wet market	GZ	0.008079302541399
+Acinetobacter baumannii	Wet market	GZ	0.0045685536327032
+Moraxella osloensis	Wet market	GZ	0.0171256171962084
+Escherichia coli	Wet market	HF	0.063923717102033
+Klebsiella pneumoniae	Wet market	HF	0.0378266783357865
+Enterobacter roggenkampii	Wet market	HF	0.0250302039202146
+Klebsiella quasipneumoniae	Wet market	HF	0.0098279204227845
+Enterobacter mori	Wet market	HF	0.0081996063327599
+Citrobacter freundii	Wet market	HF	0.0222351550109142
+Acinetobacter johnsonii	Wet market	HF	0.0085853924901853
+Pseudomonas aeruginosa	Wet market	HF	0.0057761013170742
+Enterobacter cloacae	Wet market	HF	0.0158465608473557
+Enterobacter hormaechei	Wet market	HF	0.0128349835051998
+Acidovorax temperans	Wet market	HF	0.007702801326985
+Aquipseudomonas alcaligenes	Wet market	HF	0.0025546870429593
+Bifidobacterium longum	Wet market	HF	0.0088462392614634
+Enterococcus faecium	Wet market	HF	0.0091887139847662
+Bifidobacterium adolescentis	Wet market	HF	0.0059394103734287
+Citrobacter portucalensis	Wet market	HF	0.0093187706361615
+Cloacibacterium caeni	Wet market	HF	0.0030969635049396
+Aeromonas caviae	Wet market	HF	0.0040515417694571
+Acinetobacter baumannii	Wet market	HF	0.0040057252544534
+Moraxella osloensis	Wet market	HF	0.0052181025106529
+Escherichia coli	Wet market	HK	0.068591580923018
+Klebsiella pneumoniae	Wet market	HK	0.040256756905896
+Enterobacter roggenkampii	Wet market	HK	0.029871038295975
+Klebsiella quasipneumoniae	Wet market	HK	0.0198266164288603
+Enterobacter mori	Wet market	HK	0.0005689516773428
+Citrobacter freundii	Wet market	HK	0.004219838806075
+Acinetobacter johnsonii	Wet market	HK	0.0177228982651702
+Pseudomonas aeruginosa	Wet market	HK	0.0078072689383996
+Enterobacter cloacae	Wet market	HK	0.0069828736237708
+Enterobacter hormaechei	Wet market	HK	0.0083029805588964
+Acidovorax temperans	Wet market	HK	0.0071225756230372
+Aquipseudomonas alcaligenes	Wet market	HK	0.010362133253553
+Bifidobacterium longum	Wet market	HK	0.0091767682291901
+Enterococcus faecium	Wet market	HK	0.0047569049222666
+Bifidobacterium adolescentis	Wet market	HK	0.0061785738883785
+Citrobacter portucalensis	Wet market	HK	0.0060877159291821
+Cloacibacterium caeni	Wet market	HK	0.0058336559921317
+Aeromonas caviae	Wet market	HK	0.00657914579043
+Acinetobacter baumannii	Wet market	HK	0.0060948000324001
+Moraxella osloensis	Wet market	HK	0.00669982354896
+Escherichia coli	Wet market	HR	0.0101179593601847
+Klebsiella pneumoniae	Wet market	HR	0.0087308101112374
+Enterobacter roggenkampii	Wet market	HR	0.0008364279398762
+Klebsiella quasipneumoniae	Wet market	HR	0.0008499061913696
+Enterobacter mori	Wet market	HR	0.001105216622458
+Citrobacter freundii	Wet market	HR	0.0030995831280491
+Acinetobacter johnsonii	Wet market	HR	0.0010813439434129
+Pseudomonas aeruginosa	Wet market	HR	0.0065447458349871
+Enterobacter cloacae	Wet market	HR	0
+Enterobacter hormaechei	Wet market	HR	0.0013528176850993
+Acidovorax temperans	Wet market	HR	0.0030655184356275
+Aquipseudomonas alcaligenes	Wet market	HR	0
+Bifidobacterium longum	Wet market	HR	0.0010351297146923
+Enterococcus faecium	Wet market	HR	0.0012831295421707
+Bifidobacterium adolescentis	Wet market	HR	0.0021792499622609
+Citrobacter portucalensis	Wet market	HR	0.0003315649867374
+Cloacibacterium caeni	Wet market	HR	0.0007632572081688
+Aeromonas caviae	Wet market	HR	0.0030895155293018
+Acinetobacter baumannii	Wet market	HR	0.0007755095938945
+Moraxella osloensis	Wet market	HR	0.0004182139699381
+Escherichia coli	Wet market	NJ	0.0621003767857274
+Klebsiella pneumoniae	Wet market	NJ	0.0440825522191304
+Enterobacter roggenkampii	Wet market	NJ	0.0129210231110291
+Klebsiella quasipneumoniae	Wet market	NJ	0.0066671179280402
+Enterobacter mori	Wet market	NJ	0.0065655487736623
+Citrobacter freundii	Wet market	NJ	0.0077819005084114
+Acinetobacter johnsonii	Wet market	NJ	0.0126605472909239
+Pseudomonas aeruginosa	Wet market	NJ	0.0056640796663347
+Enterobacter cloacae	Wet market	NJ	0.0071063489501752
+Enterobacter hormaechei	Wet market	NJ	0.0098426915361151
+Acidovorax temperans	Wet market	NJ	0.0051504734182586
+Aquipseudomonas alcaligenes	Wet market	NJ	0.0009971886719789
+Bifidobacterium longum	Wet market	NJ	0.0145061388284444
+Enterococcus faecium	Wet market	NJ	0.013754370850744
+Bifidobacterium adolescentis	Wet market	NJ	0.0113399208779641
+Citrobacter portucalensis	Wet market	NJ	0.0055661667420201
+Cloacibacterium caeni	Wet market	NJ	0.0022261404168415
+Aeromonas caviae	Wet market	NJ	0.0020739438134647
+Acinetobacter baumannii	Wet market	NJ	0.0037448268187932
+Moraxella osloensis	Wet market	NJ	0.0067746390577459
+Escherichia coli	Wet market	SZ	0.0280560016618515
+Klebsiella pneumoniae	Wet market	SZ	0.0090403078712077
+Enterobacter roggenkampii	Wet market	SZ	0.000342249582261
+Klebsiella quasipneumoniae	Wet market	SZ	0.0019301182186465
+Enterobacter mori	Wet market	SZ	0.0014687527689013
+Citrobacter freundii	Wet market	SZ	0.0018673317432692
+Acinetobacter johnsonii	Wet market	SZ	0.0057051090700027
+Pseudomonas aeruginosa	Wet market	SZ	0.0144798602071128
+Enterobacter cloacae	Wet market	SZ	0.0007704274948347
+Enterobacter hormaechei	Wet market	SZ	0.0069051320574687
+Acidovorax temperans	Wet market	SZ	0.0053187565818655
+Aquipseudomonas alcaligenes	Wet market	SZ	0.0085935597055287
+Bifidobacterium longum	Wet market	SZ	0.0004823561542867
+Enterococcus faecium	Wet market	SZ	0.0056072169526505
+Bifidobacterium adolescentis	Wet market	SZ	0.0002011863549034
+Citrobacter portucalensis	Wet market	SZ	0.0023873117299686
+Cloacibacterium caeni	Wet market	SZ	0.0036000906363457
+Aeromonas caviae	Wet market	SZ	0.0065524000211845
+Acinetobacter baumannii	Wet market	SZ	0.0052226209450459
+Moraxella osloensis	Wet market	SZ	0.0059347369682005
+Escherichia coli	Wet market	XA	0.0305953280780152
+Klebsiella pneumoniae	Wet market	XA	0.0195692331540204
+Enterobacter roggenkampii	Wet market	XA	0.0051080122114783
+Klebsiella quasipneumoniae	Wet market	XA	0.0064764027203962
+Enterobacter mori	Wet market	XA	0.0157692767475962
+Citrobacter freundii	Wet market	XA	0.0107719678263924
+Acinetobacter johnsonii	Wet market	XA	0.0192178372660692
+Pseudomonas aeruginosa	Wet market	XA	0.0045031173438608
+Enterobacter cloacae	Wet market	XA	0.0163640004233793
+Enterobacter hormaechei	Wet market	XA	0.0104900982984432
+Acidovorax temperans	Wet market	XA	0.003606863029701
+Aquipseudomonas alcaligenes	Wet market	XA	1.78234056963605e-05
+Bifidobacterium longum	Wet market	XA	0.0078504795170133
+Enterococcus faecium	Wet market	XA	0.0088886472753149
+Bifidobacterium adolescentis	Wet market	XA	0.0087244819422374
+Citrobacter portucalensis	Wet market	XA	0.0056684106959955
+Cloacibacterium caeni	Wet market	XA	0.0024869935364494
+Aeromonas caviae	Wet market	XA	0.0008265639298369
+Acinetobacter baumannii	Wet market	XA	0.0029410585584866
+Moraxella osloensis	Wet market	XA	0.0057721336946376
+Escherichia coli	Wet market	XM	0.044397912662212
+Klebsiella pneumoniae	Wet market	XM	0.0249241887109931
+Enterobacter roggenkampii	Wet market	XM	0.0153657036818191
+Klebsiella quasipneumoniae	Wet market	XM	0.0080387763928478
+Enterobacter mori	Wet market	XM	0.0103972863720901
+Citrobacter freundii	Wet market	XM	0.0084712343322776
+Acinetobacter johnsonii	Wet market	XM	0.0173207819467116
+Pseudomonas aeruginosa	Wet market	XM	0.0059983680902505
+Enterobacter cloacae	Wet market	XM	0.005525565990177
+Enterobacter hormaechei	Wet market	XM	0.0064051512554705
+Acidovorax temperans	Wet market	XM	0.0065108712578661
+Aquipseudomonas alcaligenes	Wet market	XM	0.012490983958235
+Bifidobacterium longum	Wet market	XM	0.0032901944075466
+Enterococcus faecium	Wet market	XM	0.0032761426127009
+Bifidobacterium adolescentis	Wet market	XM	0.0037665303821977
+Citrobacter portucalensis	Wet market	XM	0.0048627142449867
+Cloacibacterium caeni	Wet market	XM	0.0048470574732041
+Aeromonas caviae	Wet market	XM	0.0083107918632272
+Acinetobacter baumannii	Wet market	XM	0.0093430230514614
+Moraxella osloensis	Wet market	XM	0.0086609333584777
+Escherichia coli	Wet market	ZB	0.0217148045712524
+Klebsiella pneumoniae	Wet market	ZB	0.0139102032537127
+Enterobacter roggenkampii	Wet market	ZB	0.0026115605022747
+Klebsiella quasipneumoniae	Wet market	ZB	0.0036750047607891
+Enterobacter mori	Wet market	ZB	0.0013308679257353
+Citrobacter freundii	Wet market	ZB	0.0098144574958735
+Acinetobacter johnsonii	Wet market	ZB	0.0280935201900742
+Pseudomonas aeruginosa	Wet market	ZB	0.0111571130942787
+Enterobacter cloacae	Wet market	ZB	0.0026101140477568
+Enterobacter hormaechei	Wet market	ZB	0.0059728415354913
+Acidovorax temperans	Wet market	ZB	0.0140108223095412
+Aquipseudomonas alcaligenes	Wet market	ZB	0.0081673864177141
+Bifidobacterium longum	Wet market	ZB	0.0025825331827585
+Enterococcus faecium	Wet market	ZB	0.0033827598165644
+Bifidobacterium adolescentis	Wet market	ZB	0.0033015487241484
+Citrobacter portucalensis	Wet market	ZB	0.0069813279819042
+Cloacibacterium caeni	Wet market	ZB	0.0052330146417331
+Aeromonas caviae	Wet market	ZB	0.0031805205375405
+Acinetobacter baumannii	Wet market	ZB	0.0056347487757139
+Moraxella osloensis	Wet market	ZB	0.0052922281285268

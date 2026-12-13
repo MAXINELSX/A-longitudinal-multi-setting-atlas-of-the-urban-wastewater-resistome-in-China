@@ -142,76 +142,37 @@ base::evalq((function() {
     squares(g,577,69,arg_label(legend_types),arg_cols[legend_types],8.45,6.8,7.3)
   }
 
-  b_types <- c("Multidrug","MLS","beta_lactam","Bacitracin","Aminoglycoside","Tetracycline",
+  prepare_b <- function(d) {
+    required <- c("arg_type", "compartment", "setting", "orf_percentage")
+    if (!all(required %in% names(d)))
+      stop("Fig3b.txt requires: ", paste(required, collapse = ", "))
+    for (nm in required[1:3]) d[[nm]] <- trimws(as.character(d[[nm]]))
+    d$orf_percentage <- suppressWarnings(as.numeric(
+      sub("%$", "", trimws(as.character(d$orf_percentage)))))
+    type <- c("Multidrug","MLS","beta_lactam","Bacitracin","Aminoglycoside","Tetracycline",
               "Polymyxin","Others","Mupirocin","Chloramphenicol","Trimethoprim")
-  b_compartments <- c("Chromosome","Plasmid","Phage")
-
-  read_b <- function(root) {
-    # The repository table is the source. The identical copy in input/
-    # lets the figure3 folder run on its own.
-    path <- file.path(root, "..", "Fig3b.txt")
-    if (!file.exists(path)) path <- file.path(root, "input", "Fig3b.txt")
-    if (!file.exists(path)) stop("Missing Fig3b.txt in the repository root or figure3/input.")
-    lines <- readLines(path, encoding = "UTF-8", warn = FALSE)
-    lines <- lines[nzchar(trimws(lines))]
-    if (length(lines) < 2L) stop("Empty Fig3b.txt: ", path)
-    lines[1L] <- sub("^\ufeff", "", lines[1L])
-    # Columns are padded with spaces or separated by tabs. Keep the single
-    # space in 'Wet market' intact.
-    lines <- gsub("[[:blank:]]{2,}|\t", "\t", trimws(lines))
-    d <- read.delim(text = paste(lines, collapse = "\n"), colClasses = "character",
-                    check.names = FALSE, quote = "", comment.char = "",
-                    fill = FALSE, row.names = NULL, strip.white = TRUE)
-    required <- c("ARG_type", "Display_ARG_type", "Genetic_compartment",
-                  "Setting", "Fraction_of_all_classified_ORFs")
-    if (anyDuplicated(names(d)) || !setequal(required, names(d)))
-      stop("Fig3b.txt must use the five fraction-table columns: ",
-           paste(required, collapse = ", "))
-    d <- d[required]
-    if (anyNA(d) || any(!nzchar(unlist(d[1:4], use.names = FALSE))))
-      stop("Missing labels or fractions in Fig3b.txt.")
-    if (anyDuplicated(d[c("ARG_type", "Genetic_compartment", "Setting")]))
-      stop("Duplicate ARG type, compartment and setting in Fig3b.txt.")
-    if (anyDuplicated(unique(d[c("ARG_type", "Display_ARG_type")])$ARG_type))
-      stop("One ARG_type is mapped to more than one display category in Fig3b.txt.")
-
-    share <- suppressWarnings(as.numeric(d$Fraction_of_all_classified_ORFs))
-    if (any(!is.finite(share) | share < 0 | share > 1))
-      stop("Fig3b.txt fractions must be finite numbers between zero and one.")
-    # Each published fraction is rounded to six decimal places. draw_b scales
-    # the plot by the sum of the supplied fractions to absorb rounding error.
-    if (abs(sum(share) - 1) > nrow(d) * 0.5e-6 + 1e-12)
-      stop("Fig3b.txt fractions must sum to one within rounding precision.")
-
-    # Combine detailed types using their supplied labels, including 'Others'.
-    flows <- stats::aggregate(list(share = share),
-                             by = list(arg_type = d$Display_ARG_type,
-                                       compartment = d$Genetic_compartment,
-                                       setting = d$Setting), FUN = sum)
-    if (!setequal(flows$arg_type, b_types) ||
-        !setequal(flows$compartment, b_compartments) ||
-        !setequal(flows$setting, sites) ||
-        nrow(flows) != length(b_types) * length(b_compartments) * length(sites))
-      stop("Incomplete or unexpected Fig3b.txt display groups.")
-    if (any(tapply(flows$share, flows$setting, sum) <= 0))
-      stop("Fig3b.txt requires a positive total for each setting.")
-    flows
+    ctx <- c("Chromosome","Plasmid","Phage")
+    if (!setequal(d$arg_type, type) || !setequal(d$compartment, ctx) ||
+        !setequal(d$setting, sites) ||
+        nrow(d) != length(type) * length(ctx) * length(sites) ||
+        anyDuplicated(d[c("arg_type", "compartment", "setting")]))
+      stop("Fig3b.txt must contain one row for every ARG, compartment and setting.")
+    if (any(!is.finite(d$orf_percentage) | d$orf_percentage < 0 |
+            d$orf_percentage > 100))
+      stop("Invalid orf_percentage: expected percentages between 0 and 100.")
+    group_total <- ave(d$orf_percentage, d$arg_type, d$setting, FUN = sum)
+    if (any(abs(group_total - 100) > 0.020001))
+      stop("Percentages must sum to 100 within each ARG and setting.")
+    d$share <- d$orf_percentage / group_total /
+      (length(type) * length(sites))
+    d
   }
 
   prepare_c <- function(d) {
-    required <- c("setting", "mobile_orfs", "classified_orfs")
-    if (!all(required %in% names(d)))
-      stop("Fig3c_samples.txt requires: ", paste(required, collapse = ", "))
+    if (!all(c("setting", "fraction") %in% names(d)))
+      stop("Fig3c_samples.txt requires: setting, fraction")
     d$setting <- trimws(as.character(d$setting))
-    for (nm in required[2:3]) {
-      x <- suppressWarnings(as.numeric(as.character(d[[nm]])))
-      if (any(!is.finite(x) | x < 0 | x != floor(x)))
-        stop("Expected non-negative whole counts in ", nm, ".")
-      d[[nm]] <- x
-    }
-    if (any(d$classified_orfs == 0 | d$mobile_orfs > d$classified_orfs))
-      stop("Invalid numerator or denominator in Fig3c_samples.txt.")
-    d$fraction <- d$mobile_orfs / d$classified_orfs
+    d$fraction <- suppressWarnings(as.numeric(as.character(d$fraction)))
     if (!setequal(d$setting, sites) ||
         any(!is.finite(d$fraction) | d$fraction < 0 | d$fraction > 1))
       stop("Invalid Fig3c_samples.txt: expected four settings and fractions in [0, 1].")
@@ -229,18 +190,23 @@ base::evalq((function() {
   }
 
   draw_b <- function(g,d) {
-    type <- b_types
-    ctx <- b_compartments
+    type <- c("Multidrug","MLS","beta_lactam","Bacitracin","Aminoglycoside","Tetracycline",
+              "Polymyxin","Others","Mupirocin","Chloramphenicol","Trimethoprim")
+    ctx <- c("Chromosome","Plasmid","Phage")
     cc <- c(Chromosome="\u00237DA34D",Plasmid="\u00239A84D6",Phage="\u0023E39B76")
     m1 <- xtabs(share~arg_type+compartment,d)[type,ctx]
     m2 <- xtabs(share~compartment+setting,d)[ctx,sites]
-    # Fit the ribbons to a common height. Only the geometry needs rescaling.
-    ky <- 152.65 / sum(m1)
-    starts <- function(v, top, gap)
-      top + head(c(0, cumsum(v * ky + gap)), -1)
-    y1 <- starts(rowSums(m1), 4.10, 7.32)
-    y2 <- starts(rowSums(m2), 14.38, 16.12)
-    y3 <- starts(colSums(m2), 14.38, 14.66)
+    total <- sum(m1)
+    top <- 16
+    bottom <- 216
+    ky <- 144/total
+    starts <- function(v) {
+      gap <- (bottom - top - total * ky)/(length(v) - 1)
+      head(c(top,top+cumsum(v*ky+gap)),-1)
+    }
+    y1 <- starts(rowSums(m1))
+    y2 <- starts(rowSums(m2))
+    y3 <- starts(colSums(m2))
     ribbon <- function(x1,x2,left,right,h,color) {
       tt <- seq(0,1,length.out=48)
 
@@ -261,16 +227,10 @@ base::evalq((function() {
     block(653,y1,rowSums(m1),arg_cols[arg_key(type)])
     block(812.2,y2,rowSums(m2),cc)
     block(965.2,y3,colSums(m2),site_cols[sites])
-    # The file already reports fractions of the overall total. Sum them
-    # directly. At the published six-decimal precision, a tenth of a
-    # percentage point has three remaining decimals. Use half-up rounding.
-    label <- function(v, n) {
-      tenths <- round(v * 1000, digits = 3)
-      sprintf("%s (%.1f%%)", n, floor(tenths + 0.5) / 10)
-    }
+    label <- function(v,n) sprintf("%s (%.1f%%)",n,100*v/total)
     g$text(669.1,y1+rowSums(m1)*ky/2,label(rowSums(m1),type),7.15,align="left")
     g$text(818.8,y2+rowSums(m2)*ky+8.4,label(rowSums(m2),ctx),7.6)
-    g$text(968.5,y3+colSums(m2)*ky+8.4,label(colSums(m2),c(sites[1:3],"Wet Market")),7.6)
+    g$text(968.5,y3+colSums(m2)*ky+8.4,label(colSums(m2),c(sites[1:3],"Wet Market")),7.2)
     for(j in 1:4) {
       v <- m2[,j]
       mid <- y3[j]+(cumsum(v)-v/2)*ky
@@ -289,8 +249,8 @@ base::evalq((function() {
     g$line(29.8,289,29.8,435.52);g$line(29.8,435.52,252,435.52)
     tick <- seq(0,1,.25)
     g$line(27.2,ypos(tick),29.8,ypos(tick))
-    g$text(25.5,ypos(tick),sprintf("%.2f",tick),6.4,align="right")
-    g$text(7,369,"Mobile ARG fraction",7.7,rot=90)
+    g$text(25.5,ypos(tick),sprintf("%.0f%%",100*tick),6.4,align="right")
+    g$text(7,369,"Mobile ARGs (%)",7.7,rot=90)
     for(i in 1:4) {
       q <- d[d$setting==sites[i],]
       v <- q$fraction
@@ -302,12 +262,12 @@ base::evalq((function() {
                ypos(c(density$x[1],density$x,tail(density$x,1))),adjustcolor(col[i],alpha.f=.83))
       }
       stats <- boxplot.stats(v)$stats; m <- center[i]+5.7
-      g$line(m,ypos(stats[1]),m,ypos(stats[5]),"white",.70)
-      g$rect(m-1.55,ypos(stats[4]),m+1.55,ypos(stats[2]),"white")
+      g$line(m,ypos(stats[1]),m,ypos(stats[5]),col[i],.55)
+      g$rect(m-1.55,ypos(stats[4]),m+1.55,ypos(stats[2]),"white",col[i],.55)
       g$line(m-2,ypos(stats[3]),m+2,ypos(stats[3]),col[i],.9)
       if (!is.null(letters))
-        g$text(center[i]+8,294.4,letters$letters[match(sites[i],letters$setting)],9.4,col[i])
-      g$text(center[i]+8,304.2,sprintf("%.2f",mean(v)),9.5,col[i])
+        g$text(center[i]+8,288,letters$letters[match(sites[i],letters$setting)],9.4,col[i])
+      g$text(center[i]+8,298,sprintf("%.2f%%",100*mean(v)),9.5,col[i])
       g$text(center[i]+8,441.4,sites[i],6.5)
     }
   }
@@ -416,7 +376,7 @@ base::evalq((function() {
       panels$a <- function(g) draw_a(g, dots, bars)
     }
     if ("b" %in% panel_names) {
-      flows <- read_b(root)
+      flows <- prepare_b(read_table("b"))
       panels$b <- function(g) draw_b(g, flows)
     }
     if ("c" %in% panel_names) {

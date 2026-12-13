@@ -1,0 +1,51 @@
+row	species	setting	mean_burden	letters	hospital_comparison
+1	Escherichia coli	Community	26.6118421052632	a	Same
+1	Escherichia coli	Hospital	26.628	a	Same
+1	Escherichia coli	WWTP	27.3261363636364	a	Same
+1	Escherichia coli	Wet market	27.3083333333333	a	Same
+2	Klebsiella pneumoniae	Community	23.1261682242991	ab	Same
+2	Klebsiella pneumoniae	Hospital	24.0684931506849	a	Same
+2	Klebsiella pneumoniae	WWTP	22.2565597667638	bc	Different
+2	Klebsiella pneumoniae	Wet market	22.0425531914894	c	Different
+3	Enterobacter cloacae_P	Community	22.2272727272727	a	Same
+3	Enterobacter cloacae_P	Hospital	20.5454545454545	a	Same
+3	Enterobacter cloacae_P	WWTP	20.1438848920863	a	Same
+3	Enterobacter cloacae_P	Wet market	20	a	Same
+4	Acinetobacter baumannii	Community	13.1666666666667	a	Same
+4	Acinetobacter baumannii	Hospital	14	a	Same
+4	Acinetobacter baumannii	WWTP	12.741935483871	a	Same
+4	Acinetobacter baumannii	Wet market	12.0666666666667	a	Same
+5	Klebsiella ornithinolytica	Community	25.75	ab	Same
+5	Klebsiella ornithinolytica	Hospital	24	a	Same
+5	Klebsiella ornithinolytica	WWTP	28.8571428571429	b	Different
+5	Klebsiella ornithinolytica	Wet market	30.875	b	Different
+6	Enterobacter roggenkampii	Community	18.125	a	Same
+6	Enterobacter roggenkampii	Hospital	16.5	a	Same
+6	Enterobacter roggenkampii	WWTP	19.2666666666667	a	Same
+6	Enterobacter roggenkampii	Wet market	17.8333333333333	a	Same
+7	Enterobacter ludwigii	Community	18.8	a	Not tested
+7	Enterobacter ludwigii	WWTP	31	a	Not tested
+7	Enterobacter ludwigii	Wet market	21.1666666666667	a	Not tested
+8	Klebsiella quasipneumoniae	Community	22.4	a	Not tested
+8	Klebsiella quasipneumoniae	WWTP	16.5	a	Not tested
+8	Klebsiella quasipneumoniae	Wet market	17	a	Not tested
+9	Enterobacter hormaechei_C	Community	23.2	a	Same
+9	Enterobacter hormaechei_C	Hospital	19.3333333333333	a	Same
+10	Enterobacter cloacae	Community	22.5	a	Not tested
+10	Enterobacter cloacae	WWTP	20.25	a	Not tested
+10	Enterobacter cloacae	Wet market	23	a	Not tested
+11	Klebsiella michiganensis	Community	24	a	Same
+11	Klebsiella michiganensis	Hospital	25.6	a	Same
+12	Enterobacter kobei	Community	22	a	Same
+12	Enterobacter kobei	Hospital	26	a	Same
+12	Enterobacter kobei	Wet market	23.3333333333333	a	Same
+13	Klebsiella variicola	Community	21	a	Same
+13	Klebsiella variicola	Hospital	24	a	Same
+13	Klebsiella variicola	Wet market	30.5	a	Same
+14	Pseudomonas aeruginosa	Community	37	a	Same
+14	Pseudomonas aeruginosa	Hospital	28	a	Same
+14	Pseudomonas aeruginosa	WWTP	30	a	Same
+14	Pseudomonas aeruginosa	Wet market	37	a	Same
+15	Enterobacter cloacae_I	Community	22	a	Same
+15	Enterobacter cloacae_I	Hospital	16	a	Same
+15	Enterobacter cloacae_I	WWTP	17	a	Same
