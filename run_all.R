@@ -11,7 +11,7 @@ base::evalq((function() {
     script <- file.path(caller$owd, script)
   figure_dir <- dirname(normalizePath(script, winslash = "/", mustWork = TRUE))
 
-  scripts <- c(
+  other_scripts <- c(
     "figure2/Plot_Fig2.R",
     "figure1/plot_Fig1bc.R",
     "figure1/plot_Fig1d_300perm_SD.R",
@@ -30,25 +30,40 @@ base::evalq((function() {
     "figure6/plot_Figure6.R",
     "figuree1/plot_country_ARG_n_ge_10.R",
     "figuree2/redraw_Extended_Fig2.R",
-    "figuree3/plot_ED3.R",
-    "figuree4/plot.R",
-    "figuree5/plot_abcde.R",
-    "figureS2/03_plot_S2abcd.R",
-    "figureS3/plot_FigS3.R",
-    "figureS4/plot_S4.R",
-    "figureS5/plot_Figure_S5.R",
-    "figureS6/plot_S6.R",
-    "figureS7/replot_S7.R",
-    "figureS8/redraw_FigS8.R",
-    "figureS9/plot_Figure_S9.R",
-    "figureS10/plot_FigS10.R",
-    "figureS11/S11_abcde.R",
-    "figureS12/plot_WWTP.R",
-    "figureS13/redraw_FigS13.R",
-    "figureS14/S14_plot.R"
+    "figuree3/plot_ED3.R"
   )
+  supplementary <- c(
+    "figureS2/plot_FigS2.R",
+    "figureS3/03_plot_S3abcd.R",
+    "figureS4/plot_FigS4.R",
+    "figureS5/plot_S5.R",
+    "figureS6/plot_Figure_S6.R",
+    "figureS7/plot_S7.R",
+    "figureS8/plot_Figure_S8.R",
+    "figureS9/replot_S9.R",
+    "figureS10/redraw_FigS10.R",
+    "figureS11/plot_FigS11.R",
+    "figureS12/S12_abcde.R",
+    "figureS13/plot_FigS13_WWTP.R",
+    "figureS14/redraw_FigS14.R",
+    "figureS15/S15_plot.R"
+  )
+
+  # This bundle runs on its own or in a complete checkout of the figure repository.
+  use_other <- !("--supplementary-only" %in% commandArgs(trailingOnly = TRUE)) &&
+    any(file.exists(file.path(figure_dir, other_scripts)))
+  scripts <- if (use_other) c(other_scripts, supplementary) else supplementary
+  missing <- scripts[!file.exists(file.path(figure_dir, scripts))]
+  if (length(missing)) stop("Missing plotting scripts\n", paste(missing, collapse = "\n"))
+
+  message("S1 is supplied as manuscript artwork.")
+  grDevices::pdf(NULL)
+  device <- grDevices::dev.cur()
+  on.exit(if (device %in% grDevices::dev.list()) grDevices::dev.off(device), add = TRUE)
   for (entry in scripts) {
+    message("[Plot] ", entry)
     base::source(file.path(figure_dir, entry), local = new.env(), encoding = "UTF-8")
   }
+  message("Completed ", length(scripts), " plotting scripts.")
   invisible(NULL)
 })(), envir = base::new.env(parent = base::as.environment("package:stats")))

@@ -1,0 +1,49 @@
+"panel"	"order"	"predictor"	"predictor_class"	"importance_pct"	"stars"	"class_pct"
+"a"	1	"PM10"	"Air pollution"	3.8530723591085998	"***"	7.3047343687660202
+"a"	2	"PM2.5"	"Air pollution"	3.4516620096574302	"***"	7.3047343687660202
+"a"	3	"City"	"Context factors"	14.312750541377101	"***"	22.966067987288199
+"a"	4	"Month"	"Context factors"	8.6533174459111208	"***"	22.966067987288199
+"a"	5	"Peptide"	"Digital prescriptions"	4.93938538862266	"***"	39.568746620061603
+"a"	6	"Quinolone"	"Digital prescriptions"	3.6921320660578001	"***"	39.568746620061603
+"a"	7	"Beta-lactam"	"Digital prescriptions"	3.5155784801839798	"***"	39.568746620061603
+"a"	8	"Tetracycline"	"Digital prescriptions"	3.4555122013412198	"***"	39.568746620061603
+"a"	9	"Aminoglycoside"	"Digital prescriptions"	3.4046834405463202	"***"	39.568746620061603
+"a"	10	"NSAIDs"	"Digital prescriptions"	3.3745498125705802	"***"	39.568746620061603
+"a"	11	"Non NSAIDs"	"Digital prescriptions"	3.24778708880836	"***"	39.568746620061603
+"a"	12	"Phenol"	"Digital prescriptions"	3.1786543871355502	"***"	39.568746620061603
+"a"	13	"Other antibiotics"	"Digital prescriptions"	2.93243669693299	"***"	39.568746620061603
+"a"	14	"Antihistamine"	"Digital prescriptions"	2.7987877837362598	"**"	39.568746620061603
+"a"	15	"Macrolide"	"Digital prescriptions"	2.7835460665985501	"**"	39.568746620061603
+"a"	16	"Sulfonamide"	"Digital prescriptions"	2.2456932075272902	"**"	39.568746620061603
+"a"	17	"Air temperature"	"Meteorological factors"	3.16202081298138	"***"	5.5528404790597499
+"a"	18	"Precipitation"	"Meteorological factors"	2.3908196660783698	"***"	5.5528404790597499
+"a"	19	"pH"	"Physicochemical parameters"	5.8953551033413101	"***"	17.6386215856223
+"a"	20	"CODCr"	"Physicochemical parameters"	4.3913640388263504	"***"	17.6386215856223
+"a"	21	"NH3-N"	"Physicochemical parameters"	4.16475634816174	"***"	17.6386215856223
+"a"	22	"TSS"	"Physicochemical parameters"	3.18714609529294	"***"	17.6386215856223
+"a"	23	"Emigration"	"Population migration"	3.7170231493219301	"***"	6.9689889592021199
+"a"	24	"Immigration"	"Population migration"	3.25196580988018	"***"	6.9689889592021199
+"b"	1	"PM10"	"Air pollution"	4.0269956064160404	"***"	7.6598876352672702
+"b"	2	"PM2.5"	"Air pollution"	3.6328920288512299	"***"	7.6598876352672702
+"b"	3	"City"	"Context factors"	14.000764991348699	"***"	21.5704757532828
+"b"	4	"Month"	"Context factors"	7.5697107619340596	"***"	21.5704757532828
+"b"	5	"Peptide"	"Digital prescriptions"	4.6349060067003904	"***"	42.427971257049201
+"b"	6	"Quinolone"	"Digital prescriptions"	4.2249834199312604	"***"	42.427971257049201
+"b"	7	"Tetracycline"	"Digital prescriptions"	3.7666873266262102	"***"	42.427971257049201
+"b"	8	"Antihistamine"	"Digital prescriptions"	3.7278628953383701	"***"	42.427971257049201
+"b"	9	"NSAIDs"	"Digital prescriptions"	3.6670838952774001	"***"	42.427971257049201
+"b"	10	"Non NSAIDs"	"Digital prescriptions"	3.6278308167647202	"***"	42.427971257049201
+"b"	11	"Other antibiotics"	"Digital prescriptions"	3.5062877308958198	"***"	42.427971257049201
+"b"	12	"Aminoglycoside"	"Digital prescriptions"	3.3352913769269201	"***"	42.427971257049201
+"b"	13	"Macrolide"	"Digital prescriptions"	3.1855125211521802	"**"	42.427971257049201
+"b"	14	"Beta-lactam"	"Digital prescriptions"	2.9801767119944498	"***"	42.427971257049201
+"b"	15	"Phenol"	"Digital prescriptions"	2.9427136539553702	"***"	42.427971257049201
+"b"	16	"Sulfonamide"	"Digital prescriptions"	2.8286349014860899	"***"	42.427971257049201
+"b"	17	"Air temperature"	"Meteorological factors"	3.0862291503888901	"***"	5.7110584558895798
+"b"	18	"Precipitation"	"Meteorological factors"	2.6248293055006902	"**"	5.7110584558895798
+"b"	19	"pH"	"Physicochemical parameters"	5.9779546667533197	"***"	18.7993794285217
+"b"	20	"CODCr"	"Physicochemical parameters"	4.8148671844549398	"***"	18.7993794285217
+"b"	21	"NH3-N"	"Physicochemical parameters"	4.5474072834647501	"***"	18.7993794285217
+"b"	22	"TSS"	"Physicochemical parameters"	3.4591502938486598	"***"	18.7993794285217
+"b"	23	"Emigration"	"Population migration"	1.9339919129996701	"*"	3.8312274699895399
+"b"	24	"Immigration"	"Population migration"	1.89723555698987	"*"	3.8312274699895399
