@@ -12,7 +12,7 @@ This repository accompanies the manuscript. It includes the figures, the R scrip
 
 ### Analysis and plotting scripts
 
-Select a figure number to open its folder, which contains the plotting data and scripts.
+Select a figure number to open its folder. Each folder contains the figure files and, where available, the R scripts and plotting inputs.
 
 | Figure | Topic | View | R scripts |
 | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ Select a figure number to open its folder, which contains the plotting data and 
 
 | Additional figures | Folders |
 | --- | --- |
-| Supplementary figures | [S1](figureS1/) · [S2](figureS2/) · [S3](figureS3/) · [S4](figureS4/) · [S5](figureS5/) · [S6](figureS6/) · [S7](figureS7/) · [S8](figureS8/) · [S9](figureS9/) · [S10](figureS10/) · [S11](figureS11/) · [S12](figureS12/) · [S13](figureS13/) · [S14](figureS14/) |
+| Supplementary figures | [S1](figureS1/) · [S2](figureS2/) · [S3](figureS3/) · [S4](figureS4/) · [S5](figureS5/) · [S6](figureS6/) · [S7](figureS7/) · [S8](figureS8/) · [S9](figureS9/) · [S10](figureS10/) · [S11](figureS11/) · [S12](figureS12/) · [S13](figureS13/) · [S14](figureS14/) · [S15](figureS15/) |
 | Extended Data figures | [1](figuree1/) · [2](figuree2/) · [3](figuree3/) · [4](figuree4/) · [5](figuree5/) |
 
 ### Public result files
@@ -43,7 +43,7 @@ Read **both workbooks** for the full set of coefficients, confidence intervals, 
 
 ## Running the analyses
 
-[run_all.R](run_all.R) redraws the main, Extended Data and supplementary figures from the supplied plotting inputs. It runs 34 R scripts in sequence. The Python analyses are separate.
+[run_all.R](run_all.R) runs the plotting scripts for **Figs. 1–6**, **Extended Data Figs. 1–3** and **Supplementary Figs. S2–S15**. Extended Data Figs. 4 and 5 have separate commands below. Fig. 1a, Fig. 3f and Supplementary Fig. S1 are supplied as manuscript images. The [Tier I Python analyses](#tier-i-sensitivity-and-internal-consistency) run separately.
 
 ### Software requirements
 
@@ -52,19 +52,34 @@ For the full figure set, install the following packages in R.
 ```r
 install.packages(c(
   "ape", "cowplot", "data.table", "dplyr", "ggplot2", "ggrepel",
-  "lme4", "patchwork", "png", "qpdf", "ragg", "readr", "rsvg",
-  "scales", "systemfonts"
+  "lme4", "patchwork", "png", "qpdf", "ragg", "readr", "readxl",
+  "rsvg", "scales", "systemfonts"
 ))
 ```
 
-Several scripts use Cairo for PDF output. [Supplementary Fig. S11](figureS11/S11_abcde.R) checks for the Arial font.
+Several scripts use Cairo for PDF output. The [Supplementary Fig. S12 script](figureS12/S12_abcde.R) checks that Arial is installed.
 
 ### Redraw the figures
 
-Keep the repository folders together and run the following command from the repository root. The scripts write to their respective figure folders and **can overwrite existing plots**. R may also create `Rplots.pdf` in the working directory.
+Run these commands from the repository root with the folder structure intact. The scripts write to their respective figure folders and **can overwrite existing plots**.
+
+To redraw the main figures, Extended Data Figs. 1–3 and Supplementary Figs. S2–S15, run the batch script.
 
 ```sh
 Rscript run_all.R
+```
+
+To redraw only Supplementary Figs. S2–S15, use the supplementary option.
+
+```sh
+Rscript run_all.R --supplementary-only
+```
+
+To redraw Extended Data Figs. 4 and 5, run their scripts individually.
+
+```sh
+Rscript figuree4/plot.R
+Rscript figuree5/plot_abcde.R
 ```
 
 To redraw only Fig. 1b,c, run the individual script from the same directory.
@@ -77,11 +92,13 @@ The script reads [Fig1bc_minimal.csv](figure1/Fig1bc_minimal.csv) and writes [Fi
 
 ### Other figure workflows
 
-- **Extended Data Fig. 4**. [Plotting script](figuree4/plot.R) and [saved network layouts](figuree4/inputdata.rds) redraw the four networks. The [manuscript image](figuree4/Extended_Data_Fig4_manuscript.png) includes additional layout edits.
-- **Extended Data Fig. 5**. The [plotting script](figuree5/plot_abcde.R) uses [city-level counts](figuree5/figure_counts.tsv) for panels a–e. 
-- [Fig. 1a](figure1/Fig1a_manuscript.png), [Fig. 3f](figure3/Fig3f_iTOL_manuscript.png) and [Supplementary Fig. S1](figureS1/FigS1_manuscript.png) are supplied as manuscript images. The [Fig. 3f iTOL folder](figure3/Fig3f_iTOL/) contains the tree and its annotations.
-- **Fig. 2** has a [combined script](figure2/Plot_Fig2.R) and individual panel scripts in subfolders `a` through `h`. The batch script runs both versions.
-- **Supplementary Figs. S3 and S10** are regenerated as multi-page PDFs. The PNG previews in [figureS3](figureS3/) and [figureS10](figureS10/) are supplied separately. 
+- The [combined script for Fig. 2](figure2/Plot_Fig2.R) and the individual panel scripts in subfolders `a` through `h` both run in the batch.
+- The manuscript images for [Fig. 1a](figure1/Fig1a_manuscript.png), [Fig. 3f](figure3/Fig3f_iTOL_manuscript.png) and [Supplementary Fig. S1](figureS1/FigS1_manuscript.png) are available directly. The [Fig. 3f iTOL folder](figure3/Fig3f_iTOL/) contains the tree and its annotations.
+- The [Extended Data Fig. 4 script](figuree4/plot.R) uses [saved network layouts](figuree4/inputdata.rds) to redraw the four networks. The [manuscript image](figuree4/Extended_Data_Fig4_manuscript.png) includes additional layout edits.
+- The [Extended Data Fig. 5 script](figuree5/plot_abcde.R) uses [city-level counts](figuree5/figure_counts.tsv) for panels a–e.
+- The [Supplementary Fig. S2 script](figureS2/plot_FigS2.R) reads the [exported rarefaction curve coordinates](figureS2/input/Genus_Species_rarefaction.xlsx) with `readxl`. Panel a shows species and panel b shows genera. The [R output](figureS2/figures/) and [manuscript artwork](figureS2/manuscript/) are stored separately.
+- The scripts for [Supplementary Fig. S4](figureS4/plot_FigS4.R) and [Supplementary Fig. S11](figureS11/plot_FigS11.R) each generate a two-page PDF and one PNG per page.
+- The [Supplementary Fig. S12 script](figureS12/S12_abcde.R) reads two [hospital-quarter tables](figureS12/input/) and writes [panels a–e and the combined figure](figureS12/results/).
 
 ## Reading the figure summaries
 
@@ -112,11 +129,11 @@ The Tier I scripts use Python 3.12 and the package versions in [requirements-tie
 
 The **figure folders** contain plotting tables, layout files and rendered figures. The [public result files](#public-result-files) include the Fig. 3 summaries and hospital model results. These files support figure reproduction.
 
-The manuscript’s **Supplementary Data** include de-identified sample metadata, ARG abundance summaries, MAG annotations, wastewater–clinical comparison matrices and statistical results. Supplementary Data S1-3 lists accession numbers, available metadata and publication links for the public metagenomes reused in the study.
+The manuscript’s **Supplementary Data** include de-identified sample metadata, ARG abundance summaries, MAG annotations, wastewater–clinical comparison matrices and statistical results. Supplementary Data S1-1 lists the sample ID, city, wastewater setting, site ID and collection date for each of the 2,614 study samples. Supplementary Data S1-3 lists accession numbers, available metadata and publication links for the public metagenomes reused in the study.
 
 ## Contact
 
-For scientific questions or data-access requests, contact the corresponding authors at [tangsong@nieh.chinacdc.cn](mailto:tangsong@nieh.chinacdc.cn).
+For scientific questions or data-access requests, contact the corresponding authors at tangsong@nieh.chinacdc.cn[tangsong@nieh.chinacdc.cn](mailto:tangsong@nieh.chinacdc.cn).
 
 ## License
 
