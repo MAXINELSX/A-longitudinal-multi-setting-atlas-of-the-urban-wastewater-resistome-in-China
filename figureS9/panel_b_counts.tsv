@@ -1,0 +1,29 @@
+ARG_type	log10_n_contigs
+Multidrug	5.73
+MLS	5.35
+beta_lactam	5.27
+Bacitracin	5.17
+Aminoglycoside	5.15
+Tetracycline	5.14
+Polymyxin	4.97
+Mupirocin	4.63
+Chloramphenicol	4.55
+Trimethoprim	4.41
+Other peptide antibiotics	4.39
+Sulfonamide	4.37
+Florfenicol	4.25
+Quinolone	4.15
+Rifamycin	4.07
+Fosfomycin	4.01
+Vancomycin	3.71
+Streptothricin	3.54
+Pleuromutilin/Tiamulin	3.35
+Bleomycin	3.22
+Novobiocin	2.96
+Defensin	2.70
+Antibacterial fatty acid	2.57
+Fusidic acid	2.04
+Bicyclomycin	1.65
+Tunicamycin	1.65
+Tetracenomycin C	1.15
+Edeine	0.00

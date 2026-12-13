@@ -1,0 +1,85 @@
+ARG_type	Carrier	fraction
+Multidrug	Phage	0.097616083367916259
+Multidrug	Plasmid	0.19812606630700419
+Multidrug	Chromosome	0.70425785032507959
+MLS	Phage	0.10071398237604841
+MLS	Plasmid	0.41739657430017341
+MLS	Chromosome	0.4818894433237782
+beta_lactam	Phage	0.063013237664656691
+beta_lactam	Plasmid	0.42613991001210333
+beta_lactam	Chromosome	0.51084685232324001
+Bacitracin	Phage	0.024654362187563849
+Bacitracin	Plasmid	0.080971191173465906
+Bacitracin	Chromosome	0.89437444663897026
+Aminoglycoside	Phage	0.12468760840784714
+Aminoglycoside	Plasmid	0.53626574347429012
+Aminoglycoside	Chromosome	0.33904664811786278
+Tetracycline	Phage	0.11955997368613405
+Tetracycline	Plasmid	0.50317959213507779
+Tetracycline	Chromosome	0.37726043417878807
+Polymyxin	Phage	0.12299008423533991
+Polymyxin	Plasmid	0.20271629234745187
+Polymyxin	Chromosome	0.67429362341720822
+Mupirocin	Phage	0.4466959125409094
+Mupirocin	Plasmid	0.051760555207390389
+Mupirocin	Chromosome	0.50154353225170023
+Chloramphenicol	Phage	0.1065744141681615
+Chloramphenicol	Plasmid	0.5337262606417813
+Chloramphenicol	Chromosome	0.35969932519005721
+Trimethoprim	Phage	0.16578373325023371
+Trimethoprim	Plasmid	0.58674820816453721
+Trimethoprim	Chromosome	0.24746805858522905
+Other peptide antibiotics	Phage	0.066634300279160091
+Other peptide antibiotics	Plasmid	0.20641663632317839
+Other peptide antibiotics	Chromosome	0.72694906339766152
+Sulfonamide	Phage	0.016213433988161621
+Sulfonamide	Plasmid	0.69516170541305655
+Sulfonamide	Chromosome	0.28862486059878184
+Florfenicol	Phage	0.03882172654520688
+Florfenicol	Plasmid	0.75889664566660986
+Florfenicol	Chromosome	0.2022816277881832
+Quinolone	Phage	0.11071707213277537
+Quinolone	Plasmid	0.65642953400950421
+Quinolone	Chromosome	0.23285339385772041
+Rifamycin	Phage	0.017307528348537812
+Rifamycin	Plasmid	0.28646943473441894
+Rifamycin	Chromosome	0.69622303691704324
+Fosfomycin	Phage	0.023478346650882904
+Fosfomycin	Plasmid	0.32790766498964191
+Fosfomycin	Chromosome	0.64861398835947515
+Vancomycin	Phage	0.12836519703472493
+Vancomycin	Plasmid	0.47210300429184548
+Vancomycin	Chromosome	0.39953179867342958
+Streptothricin	Phage	0.11595466434176112
+Streptothricin	Plasmid	0.50479511769834351
+Streptothricin	Chromosome	0.37925021795989539
+Pleuromutilin/Tiamulin	Phage	0.025277161862527715
+Pleuromutilin/Tiamulin	Plasmid	0.45321507760532148
+Pleuromutilin/Tiamulin	Chromosome	0.52150776053215075
+Bleomycin	Phage	0.00060606060606060606
+Bleomycin	Plasmid	0.64606060606060611
+Bleomycin	Chromosome	0.35333333333333333
+Novobiocin	Phage	0.010869565217391304
+Novobiocin	Plasmid	0.028260869565217391
+Novobiocin	Chromosome	0.96086956521739131
+Defensin	Phage	0.027944111776447105
+Defensin	Plasmid	0.065868263473053898
+Defensin	Chromosome	0.90618762475049897
+Antibacterial fatty acid	Phage	0.0026737967914438501
+Antibacterial fatty acid	Plasmid	0
+Antibacterial fatty acid	Chromosome	0.99732620320855614
+Fusidic acid	Phage	0.03669724770642202
+Fusidic acid	Plasmid	0.42201834862385323
+Fusidic acid	Chromosome	0.54128440366972475
+Bicyclomycin	Phage	0.022222222222222223
+Bicyclomycin	Plasmid	0.15555555555555556
+Bicyclomycin	Chromosome	0.82222222222222219
+Tunicamycin	Phage	0.066666666666666666
+Tunicamycin	Plasmid	0.066666666666666666
+Tunicamycin	Chromosome	0.8666666666666667
+Tetracenomycin C	Phage	0.071428571428571425
+Tetracenomycin C	Plasmid	0
+Tetracenomycin C	Chromosome	0.9285714285714286
+Edeine	Phage	0
+Edeine	Plasmid	0
+Edeine	Chromosome	1
