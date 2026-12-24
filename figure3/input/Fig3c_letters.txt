@@ -1,5 +1,0 @@
-setting	letters
-Hospital	a
-WWTP	b
-Community	b
-Wet market	b
