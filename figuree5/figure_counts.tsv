@@ -1,0 +1,309 @@
+panel	row_city	column_city	count	Community	Hospital	Wet market	WWTP
+a	BJ	GY	1	2	0	0	0
+a	BJ	HF	8	1	1	6	0
+a	BJ	NJ	32	38	0	0	0
+a	BJ	XA	1	0	1	0	0
+a	BJ	ZB	3	0	4	0	0
+a	CQ	HF	2	1	0	1	0
+a	CQ	NJ	3	3	0	0	0
+a	CQ	ZB	5	0	5	0	0
+a	GY	GY	1	0	1	0	0
+a	GY	ZB	2	0	2	0	0
+a	HK	HF	1	1	0	0	0
+a	HK	NJ	4	4	0	0	0
+a	HK	ZB	2	0	2	0	0
+a	HR	GY	1	0	1	0	0
+a	HR	NJ	2	4	0	0	0
+a	HF	GY	1	4	1	0	0
+a	HF	HR	1	2	0	0	0
+a	HF	HF	6	4	0	5	0
+a	HF	NJ	11	13	0	0	0
+a	HF	ZB	10	1	10	0	0
+a	NJ	HF	2	1	0	2	0
+a	NJ	NJ	9	9	0	0	0
+a	NJ	ZB	1	0	1	0	0
+a	SZ	NJ	2	3	0	0	0
+a	SZ	XA	0	0	1	0	0
+a	SZ	ZB	1	0	1	0	0
+a	XA	GY	0	1	0	0	0
+a	XA	NJ	4	4	0	0	0
+a	ZB	GY	0	2	0	0	0
+a	ZB	HF	4	0	0	4	0
+a	ZB	NJ	4	4	0	2	0
+a	ZB	ZB	2	0	2	0	0
+b	BJ	BJ	94				
+b	CQ	BJ	48				
+b	GZ	BJ	54				
+b	GY	BJ	64				
+b	HK	BJ	57				
+b	HR	BJ	55				
+b	HF	BJ	79				
+b	NJ	BJ	68				
+b	SZ	BJ	73				
+b	XA	BJ	60				
+b	ZB	BJ	59				
+b	BJ	CQ	99				
+b	CQ	CQ	48				
+b	GZ	CQ	55				
+b	GY	CQ	66				
+b	HK	CQ	57				
+b	HR	CQ	56				
+b	HF	CQ	83				
+b	NJ	CQ	68				
+b	SZ	CQ	74				
+b	XA	CQ	62				
+b	ZB	CQ	58				
+b	BJ	GZ	90				
+b	CQ	GZ	48				
+b	GZ	GZ	53				
+b	GY	GZ	62				
+b	HK	GZ	56				
+b	HR	GZ	54				
+b	HF	GZ	76				
+b	NJ	GZ	65				
+b	SZ	GZ	72				
+b	XA	GZ	60				
+b	ZB	GZ	57				
+b	BJ	GY	106				
+b	CQ	GY	51				
+b	GZ	GY	57				
+b	GY	GY	67				
+b	HK	GY	60				
+b	HR	GY	57				
+b	HF	GY	86				
+b	NJ	GY	72				
+b	SZ	GY	77				
+b	XA	GY	66				
+b	ZB	GY	60				
+b	BJ	HK	99				
+b	CQ	HK	50				
+b	GZ	HK	55				
+b	GY	HK	65				
+b	HK	HK	58				
+b	HR	HK	57				
+b	HF	HK	82				
+b	NJ	HK	71				
+b	SZ	HK	76				
+b	XA	HK	64				
+b	ZB	HK	58				
+b	BJ	HR	98				
+b	CQ	HR	50				
+b	GZ	HR	56				
+b	GY	HR	65				
+b	HK	HR	59				
+b	HR	HR	57				
+b	HF	HR	83				
+b	NJ	HR	71				
+b	SZ	HR	76				
+b	XA	HR	65				
+b	ZB	HR	58				
+b	BJ	HF	104				
+b	CQ	HF	51				
+b	GZ	HF	57				
+b	GY	HF	67				
+b	HK	HF	61				
+b	HR	HF	57				
+b	HF	HF	86				
+b	NJ	HF	73				
+b	SZ	HF	77				
+b	XA	HF	66				
+b	ZB	HF	60				
+b	BJ	NJ	103				
+b	CQ	NJ	51				
+b	GZ	NJ	57				
+b	GY	NJ	66				
+b	HK	NJ	60				
+b	HR	NJ	57				
+b	HF	NJ	85				
+b	NJ	NJ	72				
+b	SZ	NJ	77				
+b	XA	NJ	66				
+b	ZB	NJ	59				
+b	BJ	SZ	99				
+b	CQ	SZ	49				
+b	GZ	SZ	57				
+b	GY	SZ	66				
+b	HK	SZ	60				
+b	HR	SZ	57				
+b	HF	SZ	82				
+b	NJ	SZ	70				
+b	SZ	SZ	77				
+b	XA	SZ	63				
+b	ZB	SZ	58				
+b	BJ	XA	106				
+b	CQ	XA	51				
+b	GZ	XA	57				
+b	GY	XA	67				
+b	HK	XA	61				
+b	HR	XA	59				
+b	HF	XA	88				
+b	NJ	XA	74				
+b	SZ	XA	79				
+b	XA	XA	67				
+b	ZB	XA	62				
+b	BJ	XM	102				
+b	CQ	XM	50				
+b	GZ	XM	56				
+b	GY	XM	64				
+b	HK	XM	58				
+b	HR	XM	56				
+b	HF	XM	84				
+b	NJ	XM	71				
+b	SZ	XM	76				
+b	XA	XM	64				
+b	ZB	XM	59				
+b	BJ	ZB	104				
+b	CQ	ZB	51				
+b	GZ	ZB	57				
+b	GY	ZB	67				
+b	HK	ZB	61				
+b	HR	ZB	58				
+b	HF	ZB	87				
+b	NJ	ZB	73				
+b	SZ	ZB	78				
+b	XA	ZB	66				
+b	ZB	ZB	61				
+c	BJ	BJ	747	38	38	37	89
+c	CQ	BJ	634				
+c	CQ	CQ	875	39	37	42	111
+c	GZ	BJ	497				
+c	GZ	CQ	530				
+c	GZ	GZ	568	10	7	6	55
+c	GY	BJ	616				
+c	GY	CQ	701				
+c	GY	GZ	525				
+c	GY	GY	872	54	54	52	139
+c	HK	BJ	536				
+c	HK	CQ	566				
+c	HK	GZ	480				
+c	HK	GY	561				
+c	HK	HK	631	0	0	18	112
+c	HR	BJ	553				
+c	HR	CQ	580				
+c	HR	GZ	474				
+c	HR	GY	579				
+c	HR	HK	504				
+c	HR	HR	649	11	11	13	84
+c	HF	BJ	623				
+c	HF	CQ	709				
+c	HF	GZ	537				
+c	HF	GY	712				
+c	HF	HK	571				
+c	HF	HR	584				
+c	HF	HF	890	42	41	40	130
+c	NJ	BJ	586				
+c	NJ	CQ	668				
+c	NJ	GZ	511				
+c	NJ	GY	668				
+c	NJ	HK	545				
+c	NJ	HR	551				
+c	NJ	HF	676				
+c	NJ	NJ	778	47	25	47	118
+c	SZ	BJ	602				
+c	SZ	CQ	661				
+c	SZ	GZ	532				
+c	SZ	GY	682				
+c	SZ	HK	552				
+c	SZ	HR	552				
+c	SZ	HF	672				
+c	SZ	NJ	632				
+c	SZ	SZ	812	41	43	43	113
+c	XA	BJ	618				
+c	XA	CQ	709				
+c	XA	GZ	514				
+c	XA	GY	723				
+c	XA	HK	555				
+c	XA	HR	569				
+c	XA	HF	718				
+c	XA	NJ	673				
+c	XA	SZ	663				
+c	XA	XA	900	54	56	55	140
+c	XM	BJ	591				
+c	XM	CQ	653				
+c	XM	GZ	531				
+c	XM	GY	660				
+c	XM	HK	558				
+c	XM	HR	554				
+c	XM	HF	659				
+c	XM	NJ	615				
+c	XM	SZ	665				
+c	XM	XA	654				
+c	XM	XM	807	45	43	43	137
+c	ZB	BJ	605				
+c	ZB	CQ	679				
+c	ZB	GZ	517				
+c	ZB	GY	707				
+c	ZB	HK	553				
+c	ZB	HR	574				
+c	ZB	HF	698				
+c	ZB	NJ	643				
+c	ZB	SZ	665				
+c	ZB	XA	714				
+c	ZB	XM	649				
+c	ZB	ZB	858	35	56	42	121
+d	BJ	BJ	115				
+d	CQ	BJ	53				
+d	CQ	CQ	54				
+d	GZ	BJ	54				
+d	GZ	CQ	40				
+d	GZ	GZ	58				
+d	GY	BJ	66				
+d	GY	CQ	42				
+d	GY	GZ	49				
+d	GY	GY	75				
+d	HK	BJ	61				
+d	HK	CQ	42				
+d	HK	GZ	44				
+d	HK	GY	52				
+d	HK	HK	67				
+d	HR	BJ	59				
+d	HR	CQ	39				
+d	HR	GZ	45				
+d	HR	GY	48				
+d	HR	HK	49				
+d	HR	HR	62				
+d	HF	BJ	88				
+d	HF	CQ	50				
+d	HF	GZ	51				
+d	HF	GY	66				
+d	HF	HK	58				
+d	HF	HR	57				
+d	HF	HF	95				
+d	NJ	BJ	70				
+d	NJ	CQ	47				
+d	NJ	GZ	53				
+d	NJ	GY	57				
+d	NJ	HK	57				
+d	NJ	HR	57				
+d	NJ	HF	69				
+d	NJ	NJ	80				
+d	SZ	BJ	77				
+d	SZ	CQ	45				
+d	SZ	GZ	51				
+d	SZ	GY	59				
+d	SZ	HK	55				
+d	SZ	HR	57				
+d	SZ	HF	75				
+d	SZ	NJ	67				
+d	SZ	SZ	82				
+d	XA	BJ	67				
+d	XA	CQ	48				
+d	XA	GZ	48				
+d	XA	GY	55				
+d	XA	HK	50				
+d	XA	HR	51				
+d	XA	HF	64				
+d	XA	NJ	62				
+d	XA	SZ	60				
+d	XA	XA	68				
+d	ZB	BJ	63				
+d	ZB	CQ	43				
+d	ZB	GZ	43				
+d	ZB	GY	53				
+d	ZB	HK	49				
+d	ZB	HR	49				
+d	ZB	HF	62				
+d	ZB	NJ	57				
+d	ZB	SZ	57				
+d	ZB	XA	54				
+d	ZB	ZB	64				
